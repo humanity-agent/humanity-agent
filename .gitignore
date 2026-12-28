@@ -1,0 +1,6 @@
+node_modules/
+.wrangler/
+*.log
+# working material kept out of the repository
+/art/
+/copy/

@@ -1,0 +1,17 @@
+name = "humanity-agent-site"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+routes = [
+  { pattern = "humanity-agent.org", custom_domain = true },
+]
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*", "/googled904bdb398cd17e4.html", "/BingSiteAuth.xml"]
+not_found_handling = "404-page"
+
+[[kv_namespaces]]
+binding = "LIST"
+id = "2dd766659b4c41f5a372a0d520eadbc5"

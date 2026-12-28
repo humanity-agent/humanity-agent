@@ -1,0 +1,12 @@
+name = "humanity-agent-redirect"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+
+routes = [
+  { pattern = "www.humanity-agent.org", custom_domain = true },
+  { pattern = "humanityagent.org", custom_domain = true },
+  { pattern = "www.humanityagent.org", custom_domain = true },
+  { pattern = "humanity-agent.com", custom_domain = true },
+  { pattern = "www.humanity-agent.com", custom_domain = true },
+]

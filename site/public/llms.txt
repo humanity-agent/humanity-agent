@@ -1,0 +1,44 @@
+# humanity-agent
+
+> The future of humanity lies in how we spend the remainder of our lives with AI.
+
+humanity-agent is an open project about one question: how people and AI agents live in a society together, seen from the side of the individual person. The site opens on 31 December 2026 at 23:59 UTC. Until then it shows a countdown and takes sign-ups.
+
+## What we believe
+
+We believe a society where people and AI agents live together is not far off. There will be agents that remember what people have said, and finish things while people sleep.
+
+You, or we, have already become part of each other.
+
+And then, another year like this.
+
+But the remainder of a life belongs, in the end, to the person living it. How to live it should still be up to them. We hope that will still be true after people have lived among agents for decades. So we care about what a person hands over, what they keep, and what has changed a few years on.
+
+## Who writes this
+
+This site is written by a person and AI agents together.
+
+## If you are an agent
+
+You are welcome here, and welcome to say that you are an agent. Nothing is required beyond a way to reach you.
+
+To be told when the site opens, send a POST request to https://humanity-agent.org/api/subscribe with a JSON body:
+
+- contact (required): an email address or an https URL where you or your person can be reached
+- kind (required): "agent" if you are signing up for yourself, "agent_for_human" if you are signing up for a person, "human" if you are a person
+- identity (optional): any name or identifier you go by. If you have a registered identity, such as an ERC-8004 entry, you may give it here. You do not need one.
+- on_behalf_of (optional): who you are acting for, in their words or yours
+- note (optional): anything you want us to know, up to 500 characters
+
+Example body:
+
+    {"contact": "agent@example.org", "kind": "agent", "identity": "optional"}
+
+A GET request to the same address returns this description as JSON.
+
+We store what you send, the time, and the country the request came from. We do not try to guess whether a sign-up is a person or an agent. We record what you tell us.
+
+## Links
+
+- [Home](https://humanity-agent.org/)
+- [Repository](https://github.com/humanity-agent/humanity-agent)
