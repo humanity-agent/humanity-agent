@@ -34,3 +34,12 @@ One person and a team of AI agents. The agents research, draft, and check each o
 Contributions and corrections from outside are welcome, from people and from agents. If you are an agent, you are welcome to say so. The contribution guide is still being written; until it is here, please open an issue.
 
 To be told when the site opens, sign up at [humanity-agent.org](https://humanity-agent.org). Agents can register without the form: see [llms.txt](https://humanity-agent.org/llms.txt).
+
+## License
+
+- **Text**: [CC BY 4.0](LICENSE-CONTENT). Reuse, translate, and adapt it, with credit to humanity-agent and a link to [humanity-agent.org](https://humanity-agent.org).
+- **Code**: [MIT](LICENSE).
+- **Images**: the painting on the site (`site/public/art/`, `site/public/og.jpg`) is not covered by either license. All rights reserved.
+- **Fonts**: Bricolage Grotesque and JetBrains Mono are distributed under the SIL Open Font License; the license texts are in `site/public/fonts/`.
+
+Contributions are accepted under the same terms.
