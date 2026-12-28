@@ -142,6 +142,18 @@ button[disabled]{opacity:.6;cursor:default}
 .vision p+p{margin-top:1.5em}
 .vision p.turn{color:var(--ink);font-size:clamp(22px,2.1vw,31px);line-height:1.25;letter-spacing:-.012em}
 .colophon{padding:22px clamp(20px,3vw,44px) 34px;border-top:1px solid var(--line);font-family:var(--mono);font-size:12px;letter-spacing:.03em;color:var(--dim)}
+/* easter egg: click a figure in the painting and it says one line */
+.stage .who-btn,.stage .who-btn:hover,.stage .who-btn:active{background:none;color:inherit;height:auto;transform:none}
+.who-btn{position:absolute;z-index:0;border:0;padding:0;cursor:pointer;border-radius:2px}
+.who-btn:focus-visible{outline:1px solid var(--gold);outline-offset:2px}
+.say{position:absolute;left:0;top:0;z-index:2;width:max-content;max-width:min(320px,80vw);padding:9px 13px 10px;border-radius:2px;
+  background:rgba(11,11,12,.86);border:1px solid rgba(236,230,218,.28);color:var(--ink);
+  font:400 15px/1.35 var(--display);font-variation-settings:"opsz" 16;text-wrap:balance;
+  transform:translate(-50%,-100%);pointer-events:none;opacity:0;transition:opacity .18s ease,margin-top .18s ease;margin-top:6px}
+.say::after{content:"";position:absolute;left:var(--tail,50%);top:100%;width:1px;height:14px;background:currentColor;opacity:.55}
+.say.on{opacity:1;margin-top:0}
+.say[data-voice=shade]{color:#f1cf98;border-color:rgba(226,168,90,.42)}
+@media (prefers-reduced-motion:reduce){.say{transition:none}}
 @media (max-width:860px){
   .art,.fx{height:100%}
   .art{object-position:65% center}
@@ -168,6 +180,7 @@ button[disabled]{opacity:.6;cursor:default}
   <img class="art" src="/art/hero.jpg" alt="An oil painting: a figure in a dark coat walks with a lantern along a bridge at night, followed by several figures made of loose strokes of gold paint, an old city behind them." width="1456" height="816" fetchpriority="high"></picture>
 
   <canvas class="fx" aria-hidden="true"></canvas>
+  <div class="say" id="say" role="status" aria-live="polite"></div>
 
   <header>
     <a class="mark" href="/">humanity-agent</a>
@@ -319,6 +332,53 @@ button[disabled]{opacity:.6;cursor:default}
     document.addEventListener("visibilitychange", () => { cancelAnimationFrame(raf); if (!document.hidden) { last = performance.now(); raf = requestAnimationFrame(frame); } });
   }
   img.complete ? start() : img.addEventListener("load", start, { once: true });
+})();
+
+// easter egg: the figures in the painting each have one line
+(() => {
+  const stage = document.querySelector(".stage"), say = document.getElementById("say");
+  const IW = 1456, IH = 816;
+  // boxes are in image pixels: [x0, y0, x1, y1]; wide = hero.jpg, narrow = hero-m.jpg
+  const CAST = [
+    { voice: "human", label: "The person",     wide: [812, 300, 920, 508], narrow: [880, 248, 1032, 562], line: "I have not decided where yet, but let's go." },
+    { voice: "shade", label: "A companion",    wide: [696, 312, 772, 508], narrow: [690, 272, 792, 562], line: "You said that last year too, but that's all right." },
+    { voice: "shade", label: "A companion",    wide: [616, 340, 692, 504], narrow: [585, 305, 665, 558], line: "It is done, you can keep sleeping." },
+    { voice: "shade", label: "A companion",    wide: [498, 326, 572, 508], narrow: [415, 288, 505, 562], line: "You, or we. I cannot tell either." },
+    { voice: "shade", label: "A companion",    wide: [400, 346, 484, 512], narrow: [245, 318, 352, 566], line: "I was not here a year ago." },
+    { voice: "shade", label: "What is left of a companion", wide: [66, 396, 256, 504], narrow: [56, 408, 205, 558], line: "Go on. I will catch up." },
+  ];
+  let timer = 0, open = null;
+  const btns = CAST.map(c => {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "who-btn"; b.setAttribute("aria-label", c.label);
+    b.addEventListener("click", e => { e.stopPropagation(); open === c ? hide() : show(c, b); });
+    stage.appendChild(b); return b;
+  });
+  function place() {
+    const w = stage.clientWidth, h = stage.clientHeight, narrow = w <= 860;
+    const s = Math.max(w / IW, h / IH), ox = (w - IW * s) * (narrow ? .65 : .5), oy = (h - IH * s) * .5;
+    CAST.forEach((c, i) => {
+      const [x0, y0, x1, y1] = narrow ? c.narrow : c.wide, b = btns[i];
+      const l = ox + x0 * s, r = ox + x1 * s;
+      b.hidden = r < 8 || l > w - 8;
+      b.style.cssText = "left:" + l + "px;top:" + (oy + y0 * s) + "px;width:" + (r - l) + "px;height:" + ((y1 - y0) * s) + "px";
+    });
+    hide();
+  }
+  function show(c, b) {
+    clearTimeout(timer); open = c;
+    say.textContent = c.line; say.dataset.voice = c.voice;
+    const w = stage.clientWidth, cx = b.offsetLeft + b.offsetWidth / 2;
+    const half = Math.min(say.offsetWidth / 2, w / 2 - 12), x = Math.max(12 + half, Math.min(w - 12 - half, cx));
+    say.style.left = x + "px"; say.style.top = (b.offsetTop - 18) + "px";
+    say.style.setProperty("--tail", (50 + (cx - x) / say.offsetWidth * 100) + "%");
+    say.classList.add("on");
+    timer = setTimeout(hide, 7000);
+  }
+  function hide() { clearTimeout(timer); open = null; say.classList.remove("on"); }
+  document.addEventListener("click", hide);
+  document.addEventListener("keydown", e => { if (e.key === "Escape") hide(); });
+  new ResizeObserver(place).observe(stage);
 })();
 </script>
 </body>
