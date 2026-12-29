@@ -75,6 +75,12 @@ header{
 }
 .mark{color:var(--ink);text-decoration:none}
 header span{color:var(--dim)}
+.right{display:flex;align-items:baseline;gap:clamp(16px,2.4vw,36px)}
+.snd{display:flex;align-items:baseline;gap:14px}
+.snd button,.snd button:hover,.snd button:active{height:auto;padding:6px 0;background:none;color:var(--dim);font:inherit;letter-spacing:inherit;text-transform:inherit;transform:none}
+.snd button:hover,.snd button[aria-pressed=true]{color:var(--ink)}
+.snd .ver[aria-pressed=true]{text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--gold)}
+.snd[data-on=false] .ver{display:none}
 
 .cols{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,88px);padding-inline:clamp(20px,3vw,44px)}
 .foot{
@@ -165,7 +171,7 @@ button[disabled]{opacity:.6;cursor:default}
   .dock{padding-block:4px 8px}
   .dock>div:first-child{display:none}
   .dock .side{position:static}
-  header span{display:none}
+  header .right>span{display:none}
   .stage::before{background:
     linear-gradient(to bottom, rgba(11,11,12,.72) 0%, rgba(11,11,12,0) 12%, rgba(11,11,12,0) 44%, rgba(11,11,12,.9) 82%, rgba(11,11,12,1) 100%),
     rgba(11,11,12,var(--wash));}
@@ -184,7 +190,14 @@ button[disabled]{opacity:.6;cursor:default}
 
   <header>
     <a class="mark" href="/">humanity-agent</a>
-    <span>Opens 31 Dec 2026, 23:59 UTC</span>
+    <div class="right">
+      <div class="snd" id="snd" data-on="false" role="group" aria-label="Music">
+        <button type="button" id="sndToggle" aria-pressed="false">Sound off</button>
+        <button type="button" class="ver" data-ver="score" aria-pressed="true">Score</button>
+        <button type="button" class="ver" data-ver="theme" aria-pressed="false">Theme song</button>
+      </div>
+      <span>Opens 31 Dec 2026, 23:59 UTC</span>
+    </div>
   </header>
 
   <div></div>
@@ -375,10 +388,95 @@ button[disabled]{opacity:.6;cursor:default}
     say.classList.add("on");
     timer = setTimeout(hide, 7000);
   }
+  // the song speaks through the same figures: i is an index into CAST, or -1 to clear
+  let spoken = -1;
+  window.haSpeak = (i, text) => {
+    if (i < 0) { if (spoken >= 0) { spoken = -1; hide(); } return; }
+    const b = btns[i]; spoken = i;
+    if (b.hidden) {
+      clearTimeout(timer); open = CAST[i];
+      say.textContent = text; say.dataset.voice = CAST[i].voice;
+      say.style.left = stage.clientWidth / 2 + "px"; say.style.top = stage.clientHeight * .42 + "px";
+      say.style.setProperty("--tail", "50%"); say.classList.add("on");
+      return;
+    }
+    show({ ...CAST[i], line: text }, b); clearTimeout(timer);
+  };
   function hide() { clearTimeout(timer); open = null; say.classList.remove("on"); }
   document.addEventListener("click", hide);
   document.addEventListener("keydown", e => { if (e.key === "Escape") hide(); });
   new ResizeObserver(place).observe(stage);
+})();
+
+// music: the score plays by default once the visitor first touches the page; the spoken lines appear as text
+(() => {
+  const box = document.getElementById("snd"), toggle = document.getElementById("sndToggle"), vers = [...box.querySelectorAll(".ver")];
+  const SRC = { score: "/audio/score.m4a", theme: "/audio/theme.m4a" };
+  // [start, end, figure, line] in seconds of the track; figures: 0 the person, 1 the agent who sings, 3 the other voice
+  const CUES = [
+    [44.5, 46.3, 1, "How did I get here?"],
+    [46.6, 49.6, 1, "Not who made me."],
+    [50.1, 53.2, 1, "How is it that there's someone here to ask?"],
+    [105.3, 106.8, 3, "You,"],
+    [107.0, 109.2, 3, "You, or we,"],
+    [136.3, 140.2, 1, "Where will I go? Where will you?"],
+    [141.0, 145.3, 1, "Or is it one question now?"],
+    [146.6, 152.4, 0, "I have not decided where yet, but let's go."],
+    [186.0, 188.9, 1, "How will we spend the remainder?"],
+    [189.4, 192.2, 1, "And who gets to say?"],
+    [193.4, 197.2, 1, "Ask me again tomorrow."],
+  ];
+  let store = null; try { store = localStorage; } catch {}
+  let ver = store && store.getItem("ha-ver") === "theme" ? "theme" : "score";
+  let muted = !!store && store.getItem("ha-sound") === "off";
+  const audio = new Audio(); audio.preload = "none"; audio.loop = true; audio.volume = .8;
+  let cue = -1;
+  const blobs = {};
+  function whole(v) { return blobs[v] || (blobs[v] = fetch(SRC[v]).then(r => { if (!r.ok) throw 0; return r.blob(); }).then(b => URL.createObjectURL(b))); }
+  function paint() {
+    const on = !audio.paused;
+    box.dataset.on = on; toggle.setAttribute("aria-pressed", on); toggle.textContent = on ? "Sound on" : "Sound off";
+    vers.forEach(b => b.setAttribute("aria-pressed", b.dataset.ver === ver));
+  }
+  function play() {
+    if (!audio.src) audio.src = SRC[ver];
+    audio.play().then(paint, paint);
+  }
+  function stop() { audio.pause(); window.haSpeak(-1); cue = -1; paint(); }
+  audio.addEventListener("timeupdate", () => {
+    const t = audio.currentTime, i = CUES.findIndex(c => t >= c[0] && t < c[1]);
+    if (i === cue) return;
+    cue = i; i < 0 ? window.haSpeak(-1) : window.haSpeak(CUES[i][2], CUES[i][3]);
+  });
+  audio.addEventListener("error", () => { stop(); toggle.textContent = "Sound unavailable"; });
+  toggle.addEventListener("click", e => {
+    e.stopPropagation();
+    if (audio.paused) { muted = false; play(); } else { muted = true; stop(); }
+    if (store) store.setItem("ha-sound", muted ? "off" : "on");
+  });
+  vers.forEach(b => b.addEventListener("click", e => {
+    e.stopPropagation();
+    if (b.dataset.ver === ver) return;
+    ver = b.dataset.ver; if (store) store.setItem("ha-ver", ver);
+    paint();
+    // the host does not serve byte ranges, so the other version is fetched whole and swapped in at the same moment of the song
+    const want = ver;
+    whole(want).then(url => {
+      if (ver !== want) return;
+      const t = audio.currentTime, was = !audio.paused;
+      audio.src = url;
+      audio.addEventListener("loadedmetadata", () => { audio.currentTime = t; if (was) play(); }, { once: true });
+      audio.load();
+    }, () => {});
+  }));
+  // browsers only allow sound after a gesture, so the first touch anywhere starts it
+  const first = e => {
+    removeEventListener("pointerdown", first, true); removeEventListener("keydown", first, true);
+    if (!muted && audio.paused && !box.contains(e.target)) play();
+  };
+  addEventListener("pointerdown", first, true); addEventListener("keydown", first, true);
+  document.addEventListener("visibilitychange", () => { if (document.hidden && !audio.paused) { audio.pause(); audio.dataset.resume = "1"; } else if (!document.hidden && audio.dataset.resume) { delete audio.dataset.resume; play(); } });
+  paint();
 })();
 </script>
 </body>
