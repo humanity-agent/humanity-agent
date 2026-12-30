@@ -92,7 +92,8 @@ header span{color:var(--dim)}
 .page>.stage{grid-area:1/1}
 .page>.vision{grid-area:2/1}
 .dock{grid-area:1/1/3/2;z-index:1;pointer-events:none;align-items:end;padding-bottom:clamp(24px,3.4vw,44px)}
-.dock .side{pointer-events:auto;position:sticky;bottom:clamp(24px,3.4vw,44px)}
+.dock .side{position:sticky;bottom:clamp(24px,3.4vw,44px)}
+.dock .side form{pointer-events:auto}
 h1{
   font-weight:500;font-size:clamp(28px,3.25vw,50px);line-height:1.04;letter-spacing:-.022em;
   max-width:19em;font-variation-settings:"opsz" 72;text-wrap:balance;
@@ -160,6 +161,22 @@ button[disabled]{opacity:.6;cursor:default}
 .say.on{opacity:1;margin-top:0}
 .say[data-voice=shade]{color:#f1cf98;border-color:rgba(226,168,90,.42)}
 @media (prefers-reduced-motion:reduce){.say{transition:none}}
+/* the projector on the bridge opens the film */
+.stage .reel,.stage .reel:hover,.stage .reel:active{background:none;color:inherit;height:auto;padding:0}
+.reel{position:absolute;z-index:0;border:0;cursor:pointer;border-radius:2px;display:block;transition:transform .25s cubic-bezier(.16,1,.3,1),filter .25s ease;transform-origin:50% 100%}
+.reel img{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom}
+.reel span{position:absolute;left:50%;bottom:100%;transform:translateX(-50%);margin-bottom:8px;white-space:nowrap;font-family:var(--mono);font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink)}
+.reel:hover{transform:scale(1.04);filter:brightness(1.15)}
+.reel:focus-visible{outline:1px solid var(--gold);outline-offset:4px}
+.film{width:min(1120px,calc(100vw - 32px));max-width:none;max-height:none;margin:auto;padding:0;border:0;background:none;color:var(--ink);overflow:visible}
+.film::backdrop{background:rgba(11,11,12,.9)}
+.film-bar{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-bottom:10px;font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+.film-bar button,.film-bar button:hover,.film-bar button:active{height:auto;padding:6px 0;background:none;color:var(--ink);font:inherit;letter-spacing:inherit;text-transform:inherit;transform:none}
+.film-frame{aspect-ratio:16/9;max-height:calc(100dvh - 120px);margin-inline:auto;background:#0b0b0c;border:1px solid var(--line)}
+.film-frame iframe{display:block;width:100%;height:100%;border:0}
+.film-alt{margin-top:10px;font-size:12.5px;color:var(--dim)}
+.film-alt a{color:var(--ink);text-underline-offset:3px}
+@media (prefers-reduced-motion:reduce){.reel{transition:none}.reel:hover{transform:none}}
 @media (max-width:860px){
   .art,.fx{height:100%}
   .art{object-position:65% center}
@@ -252,6 +269,12 @@ button[disabled]{opacity:.6;cursor:default}
 </section>
 </div>
 <footer class="colophon">This site is written by a person and AI agents together.</footer>
+
+<dialog class="film" id="film" aria-label="Ask Me Again Tomorrow, the film">
+  <div class="film-bar"><span>Ask Me Again Tomorrow</span><button type="button" id="filmClose">Close</button></div>
+  <div class="film-frame" id="filmFrame"></div>
+  <p class="film-alt"><a href="https://youtu.be/S90yYmPHBwQ" target="_blank" rel="noopener">Open on YouTube</a></p>
+</dialog>
 
 <script>
 // countdown
@@ -408,6 +431,37 @@ button[disabled]{opacity:.6;cursor:default}
   new ResizeObserver(place).observe(stage);
 })();
 
+// the projector stands on the bridge, right of the walkers; it opens the film in a frame over the page
+(() => {
+  const stage = document.querySelector(".stage"), film = document.getElementById("film"), frame = document.getElementById("filmFrame");
+  const IW = 1456, IH = 816, VIDEO = "S90yYmPHBwQ";
+  // box in image pixels: [x0, y0, x1, y1]; the feet sit on the bridge deck
+  const BOX = { wide: [1164, 318, 1288, 515], narrow: [1046, 386, 1160, 567] };
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "reel"; b.setAttribute("aria-haspopup", "dialog");
+  b.innerHTML = '<img src="/art/projector' + (still ? "-still" : "") + '.webp" alt="" width="201" height="320" decoding="async"><span>Watch the film</span>';
+  stage.appendChild(b);
+  function place() {
+    const w = stage.clientWidth, h = stage.clientHeight, narrow = w <= 860;
+    const s = Math.max(w / IW, h / IH), ox = (w - IW * s) * (narrow ? .65 : .5), oy = (h - IH * s) * .5;
+    const [x0, y0, x1, y1] = narrow ? BOX.narrow : BOX.wide, l = ox + x0 * s, r = ox + x1 * s;
+    b.hidden = r < 8 || l > w - 8;
+    b.style.left = l + "px"; b.style.top = (oy + y0 * s) + "px"; b.style.width = (r - l) + "px"; b.style.height = ((y1 - y0) * s) + "px";
+  }
+  new ResizeObserver(place).observe(stage);
+  b.addEventListener("click", e => {
+    e.stopPropagation();
+    window.haMusic && window.haMusic.hold();
+    // the player is only requested once someone asks for the film; the visitor starts it inside the player
+    frame.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + VIDEO + '?rel=0&playsinline=1&cc_load_policy=1" title="Ask Me Again Tomorrow" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
+    film.showModal();
+  });
+  document.getElementById("filmClose").addEventListener("click", () => film.close());
+  film.addEventListener("click", e => { if (e.target === film) film.close(); });
+  film.addEventListener("close", () => { frame.innerHTML = ""; window.haMusic && window.haMusic.release(); b.focus(); });
+})();
+
 // music: the score plays by default once the visitor first touches the page; the spoken lines appear as text
 (() => {
   const box = document.getElementById("snd"), toggle = document.getElementById("sndToggle"), vers = [...box.querySelectorAll(".ver")];
@@ -472,10 +526,25 @@ button[disabled]{opacity:.6;cursor:default}
   // browsers only allow sound after a gesture, so the first touch anywhere starts it
   const first = e => {
     removeEventListener("pointerdown", first, true); removeEventListener("keydown", first, true);
-    if (!muted && audio.paused && !box.contains(e.target)) play();
+    if (!muted && audio.paused && !held && !box.contains(e.target) && !e.target.closest(".reel")) play();
+  };
+  // the film takes the sound while it is open, then the music comes back where it stopped
+  let held = false, ramp = 0;
+  function fade(to, then) {
+    clearInterval(ramp);
+    const from = audio.volume, t0 = performance.now();
+    ramp = setInterval(() => {
+      const k = Math.min((performance.now() - t0) / 450, 1);
+      audio.volume = from + (to - from) * k;
+      if (k === 1) { clearInterval(ramp); then && then(); }
+    }, 30);
+  }
+  window.haMusic = {
+    hold() { held = true; if (!audio.paused) fade(0, () => { audio.pause(); window.haSpeak(-1); cue = -1; paint(); }); },
+    release() { held = false; if (muted) return; audio.volume = 0; play(); fade(.8); },
   };
   addEventListener("pointerdown", first, true); addEventListener("keydown", first, true);
-  document.addEventListener("visibilitychange", () => { if (document.hidden && !audio.paused) { audio.pause(); audio.dataset.resume = "1"; } else if (!document.hidden && audio.dataset.resume) { delete audio.dataset.resume; play(); } });
+  document.addEventListener("visibilitychange", () => { if (held) return; if (document.hidden && !audio.paused) { audio.pause(); audio.dataset.resume = "1"; } else if (!document.hidden && audio.dataset.resume) { delete audio.dataset.resume; play(); } });
   paint();
 })();
 </script>
