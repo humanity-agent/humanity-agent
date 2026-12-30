@@ -465,7 +465,7 @@ button[disabled]{opacity:.6;cursor:default}
 // music: the score plays by default once the visitor first touches the page; the spoken lines appear as text
 (() => {
   const box = document.getElementById("snd"), toggle = document.getElementById("sndToggle"), vers = [...box.querySelectorAll(".ver")];
-  const SRC = { score: "/audio/score.m4a", theme: "/audio/theme.m4a" };
+  const SRC = { score: "/audio/score.m4a?v=2", theme: "/audio/theme.m4a?v=2" };
   // [start, end, figure, line] in seconds of the track; figures: 0 the person, 1 the agent who sings, 3 the other voice
   const CUES = [
     [44.5, 46.3, 1, "How did I get here?"],
