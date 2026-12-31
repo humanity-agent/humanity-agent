@@ -1,0 +1,39 @@
+---
+import { getCollection, render } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { editUrl, newUrl, issueUrl, day } from "../lib/site";
+
+const all = (await getCollection("events")).sort((a, b) => b.data.date.localeCompare(a.data.date));
+const years = [...new Set(all.map(e => e.data.date.slice(0, 4)))];
+const rendered = await Promise.all(all.map(async e => ({ e, Content: (await render(e)).Content })));
+const label = (e: (typeof all)[number]) => e.data.end ? `${day(e.data.date)} to ${day(e.data.end)}` : /^\d{4}-\d{2}-\d{2}$/.test(e.data.dateLabel) ? day(e.data.date) : e.data.dateLabel;
+---
+<Base title="Events" path="/events/" view="50% 62%" description="Dated acts by courts, legislatures, standards bodies and institutions that changed how people and AI agents deal with one another, each with its primary source.">
+  <div class="shelf">
+    <aside class="rail">
+      <h1>Events</h1>
+      <p class="lede">{all.length} dated acts that changed how people and AI agents deal with one another: laws, rulings, standards, positions. Each links to the record kept by whoever acted.</p>
+      <nav class="index" aria-label="Years">
+        {years.map(y => <a href={`#y${y}`}><span>{y}</span><small>{all.filter(e => e.data.date.startsWith(y)).length}</small></a>)}
+      </nav>
+      <p class="change">Law makes up more than half of this list, because governments and courts keep records that are easy to check. Recent years were searched more closely than early ones. <a href={newUrl("events")}>Add an event</a> or <a href={issueUrl}>tell us what is missing</a>.</p>
+    </aside>
+    <div>
+      {years.map(y => (
+        <section class="group" id={`y${y}`} aria-label={y}>
+          <h2>{y}</h2>
+          {rendered.filter(r => r.e.data.date.startsWith(y)).map(({ e, Content }) => (
+            <article class="entry" id={e.id}>
+              <header>
+                <h3><a href={`#${e.id}`}>{e.data.title}</a></h3>
+                <a class="edit" href={editUrl(`content/events/${e.id}.md`)}>Edit</a>
+              </header>
+              <p class="meta"><b>{label(e)}</b>  {e.data.who}  ({e.data.kind.toLowerCase()})</p>
+              <div class="body"><Content /></div>
+            </article>
+          ))}
+        </section>
+      ))}
+    </div>
+  </div>
+</Base>

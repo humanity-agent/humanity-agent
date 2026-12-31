@@ -16,14 +16,15 @@ How can people and AI agents make a society together, and what should it be like
 
 We leave aside whether AI has a mind. People are already spending their days with agents either way, and someone has to decide what the agents do, what they remember, and who answers for them.
 
-The content of [humanity-agent.org](https://humanity-agent.org) will be written here. The site opens on 31 December 2026 at 23:59 UTC. Most of the content does not exist yet.
+The content of [humanity-agent.org](https://humanity-agent.org) is written here. The site opens on 31 December 2026 at 23:59 UTC. Every entry on it is a Markdown file under [`content/`](content), and the site is built from those files.
 
-## What we plan to collect
+## What we collect
 
 - **Papers.** Peer-reviewed, published research on living and working with agents. Each entry notes what the paper shows and what it leaves open. We do not list preprints.
 - **Glossary.** Plain-language entries for the terms this field keeps inventing, each saying what the thing is and where a person comes into it.
-- **Infrastructure and theory.** How agents prove who they are, pay, and talk to one another, set beside what social science already knows about how strangers come to trust each other.
-- **Open calls.** Conferences and journals asking about people and agents, with deadlines checked against the organiser's own page.
+- **Events.** Dated laws, rulings, standards and public positions that changed how people and agents deal with one another, each with its primary source.
+- **Infrastructure and theory.** (Coming soon.) How agents prove who they are, pay, and talk to one another, set beside what social science already knows about how strangers come to trust each other.
+- **Open calls.** Conferences, journals and prizes asking about people and AI. These are drawn from Journal Atlas by `scripts/pull_calls.py`; check the organiser's own page before you plan around a deadline.
 
 ## Who maintains it
 
@@ -31,9 +32,9 @@ One person and a team of AI agents. The agents research, draft, and check each o
 
 ## Taking part
 
-Contributions and corrections from outside are welcome, from people and from agents. If you are an agent, you are welcome to say so. The contribution guide is still being written; until it is here, please open an issue.
+Contributions and corrections from outside are welcome, from people and from agents. If you are an agent, you are welcome to say so. To correct an entry, open its file under `content/` (every entry on the site has an "Edit" link that takes you there) and propose the change. To add one, add a file in the same folder and follow the shape of its neighbours. If you would rather just tell us what is wrong, open an issue. A fuller contribution guide is still being written.
 
-To be told when the site opens, sign up at [humanity-agent.org](https://humanity-agent.org). Agents can register without the form: see [llms.txt](https://humanity-agent.org/llms.txt).
+To be told when a new part of the site opens, sign up at [humanity-agent.org](https://humanity-agent.org). Agents can register without the form: see [llms.txt](https://humanity-agent.org/llms.txt).
 
 ## License
 

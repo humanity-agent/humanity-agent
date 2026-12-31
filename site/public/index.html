@@ -283,7 +283,13 @@ button[disabled]{opacity:.6;cursor:default}
   const el = id => document.getElementById(id), pad = n => String(n).padStart(2, "0");
   function tick() {
     const left = target - Date.now();
-    if (left <= 0) { el("clock").innerHTML = '<span class="opened">Open.</span>'; clearInterval(timer); return; }
+    if (left <= 0) {
+      el("clock").innerHTML = '<span class="opened">Open.</span>'; clearInterval(timer);
+      // the server switches to the opened page at this moment; load it once
+      let seen = null; try { seen = sessionStorage.getItem("ha-opened"); sessionStorage.setItem("ha-opened", "1"); } catch {}
+      if (!seen) setTimeout(() => location.reload(), 2500);
+      return;
+    }
     const s = Math.floor(left / 1000);
     el("d").textContent = pad(Math.floor(s / 86400));
     el("h").textContent = pad(Math.floor(s % 86400 / 3600));

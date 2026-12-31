@@ -4,3 +4,9 @@ node_modules/
 # working material kept out of the repository
 /art/
 /copy/
+/collect/
+
+# build output and local prototypes
+site/dist/
+site/.astro/
+/lobby/

@@ -1,0 +1,39 @@
+---
+import { getCollection, render } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { editUrl, newUrl, issueUrl } from "../lib/site";
+
+const all = (await getCollection("glossary")).sort((a, b) => a.data.order - b.data.order);
+const groups = [...new Set(all.map(e => e.data.group))];
+const rendered = await Promise.all(all.map(async e => ({ e, Content: (await render(e)).Content })));
+const anchor = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+---
+<Base title="Glossary" path="/glossary/" view="32% 48%" description="Plain-language entries for the terms that work on people and AI agents keeps inventing. Each says what the thing is and where a person comes into it.">
+  <div class="shelf">
+    <aside class="rail">
+      <h1>Glossary</h1>
+      <p class="lede">{all.length} terms that work on people and AI agents keeps inventing. Each entry says what the thing is, where a person comes into it, and what was read to write it.</p>
+      <nav class="index" aria-label="Groups">
+        {groups.map(g => <a href={`#${anchor(g)}`}><span>{g}</span><small>{all.filter(e => e.data.group === g).length}</small></a>)}
+      </nav>
+      <p class="change">Each term is one file. Use "Edit" beside a term to correct it, <a href={newUrl("glossary")}>add a term</a>, or <a href={issueUrl}>tell us what is wrong</a>. Whether a term is established, emerging or contested is our reading of the sources.</p>
+    </aside>
+    <div>
+      {groups.map(g => (
+        <section class="group" id={anchor(g)} aria-label={g}>
+          <h2>{g}</h2>
+          {rendered.filter(r => r.e.data.group === g).map(({ e, Content }) => (
+            <article class="entry" id={e.id}>
+              <header>
+                <h3><a href={`#${e.id}`}>{e.data.title}</a></h3>
+                <a class="edit" href={editUrl(`content/glossary/${e.id}.md`)}>Edit</a>
+              </header>
+              <p class="meta"><b>{e.data.status}</b>{e.data.variants && e.data.variants !== "none" ? `  also: ${e.data.variants}` : ""}</p>
+              <div class="body"><Content /></div>
+            </article>
+          ))}
+        </section>
+      ))}
+    </div>
+  </div>
+</Base>

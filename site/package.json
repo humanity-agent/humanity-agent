@@ -1,0 +1,13 @@
+{
+  "name": "humanity-agent-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts/stamp-home.mjs",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "astro": "^5.0.0"
+  }
+}

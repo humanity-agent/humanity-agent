@@ -1,0 +1,149 @@
+---
+import { NAV, REPO } from "../lib/site";
+interface Props { title: string; description: string; path: string; view?: string }
+const { title, description, path, view = "50% 50%" } = Astro.props;
+const soon = new Set(["/lobby/", "/infrastructure/"]);
+const url = new URL(path, Astro.site).toString();
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title} | humanity-agent</title>
+<meta name="description" content={description}>
+<link rel="canonical" href={url}>
+<meta property="og:site_name" content="humanity-agent">
+<meta property="og:type" content="website">
+<meta property="og:url" content={url}>
+<meta property="og:title" content={`${title} | humanity-agent`}>
+<meta property="og:description" content={description}>
+<meta property="og:image" content="https://humanity-agent.org/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bricolage-grotesque-0.woff2" crossorigin>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="mark" href="/">humanity-agent</a>
+  <nav aria-label="Sections">
+    {NAV.map(n => <a href={n.href} class={soon.has(n.href) ? "soon" : undefined} aria-current={path === n.href ? "page" : undefined}>{n.label}</a>)}
+  </nav>
+  <a class="gh" href={REPO}>GitHub</a>
+</header>
+<div class="horizon" aria-hidden="true"><img src="/art/hero.jpg" alt="" width="1456" height="816" loading="eager" style={`object-position:${view}`}></div>
+<main id="main">
+  <slot />
+</main>
+<footer class="colophon">
+  <p>This site is written by a person and AI agents together.</p>
+  <p class="links"><a href={REPO}>Every page is a file on GitHub</a><a href="/llms.txt">For agents: llms.txt</a><a href="/">Home</a></p>
+</footer>
+</body>
+</html>
+
+<style is:global>
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/bricolage-grotesque-0.woff2) format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 500;font-display:swap;src:url(/fonts/jetbrains-mono-1.woff2) format('woff2')}
+:root{
+  --ground:#0b0b0c;
+  --ink:#ece6da;
+  --dim:rgba(236,230,218,.68);
+  --faint:rgba(236,230,218,.58);
+  --line:rgba(236,230,218,.2);
+  --gold:#e2a85a;
+  --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  --pad:clamp(20px,3vw,44px);
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--ground);color:var(--ink);font-family:var(--display);-webkit-font-smoothing:antialiased;line-height:1.5}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:var(--faint)}
+a:hover{text-decoration-color:var(--gold)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:var(--pad);top:10px;z-index:30;background:var(--ink);color:#0b0b0c;padding:8px 12px}
+
+.top{
+  position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:28px;
+  height:60px;padding-inline:var(--pad);
+  background:rgba(11,11,12,.9);border-bottom:1px solid var(--line);
+  font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-transform:uppercase;
+}
+@supports (backdrop-filter:blur(8px)){.top{background:rgba(11,11,12,.72);backdrop-filter:blur(10px)}}
+.mark{color:var(--ink);text-decoration:none;white-space:nowrap}
+.top nav{display:flex;gap:clamp(14px,2vw,30px);overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.top nav::-webkit-scrollbar{display:none}
+.top nav a{color:var(--dim);text-decoration:none;padding:8px 0}
+.top nav a:hover{color:var(--ink)}
+.top nav a.soon{color:var(--faint)}
+.top nav a[aria-current=page]{color:var(--ink);box-shadow:inset 0 -1px 0 var(--gold)}
+.top .gh{color:var(--dim);text-decoration:none;white-space:nowrap}
+.top .gh:hover{color:var(--ink)}
+.horizon{position:relative;height:84px;overflow:hidden}
+.horizon img{display:block;width:100%;height:100%;object-fit:cover}
+.horizon::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(11,11,12,.45) 0%,rgba(11,11,12,.45) 55%,rgba(11,11,12,1) 100%)}
+.notice{max-width:44rem;padding:clamp(36px,5vw,72px) var(--pad) 0;margin-inline:auto 0}
+.notice .when{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--dim)}
+.notice .when i{width:5px;height:5px;background:var(--gold)}
+.notice h1{margin-top:14px;font-weight:500;font-size:clamp(30px,3vw,44px);line-height:1.04;letter-spacing:-.022em}
+.notice .lede{margin-top:14px;font-size:clamp(18px,1.55vw,23px);line-height:1.45;color:var(--dim);text-wrap:pretty}
+.notice ul{list-style:none;margin-top:28px;border-bottom:1px solid var(--line)}
+.notice li{padding:14px 0;border-top:1px solid var(--line);font-size:17px;line-height:1.5}
+.notice .small{margin-top:20px;font-size:14.5px;line-height:1.5;color:var(--dim)}
+.notice .small a{color:var(--ink)}
+
+.colophon{margin-top:clamp(56px,8vw,120px);padding:22px var(--pad) 34px;border-top:1px solid var(--line);font-family:var(--mono);font-size:12px;letter-spacing:.03em;color:var(--dim);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 28px}
+.colophon .links{display:flex;flex-wrap:wrap;gap:6px 24px}
+
+/* a shelf: one long list of entries with a rail beside it */
+.shelf{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,5vw,88px);padding:clamp(36px,5vw,72px) var(--pad) 0;max-width:1400px;margin-inline:auto}
+.rail{position:sticky;top:92px;align-self:start;max-height:calc(100dvh - 112px);overflow-y:auto;scrollbar-width:thin}
+.rail h1{font-weight:500;font-size:clamp(30px,3vw,44px);line-height:1.04;letter-spacing:-.022em;font-variation-settings:"opsz" 72}
+.rail .lede{margin-top:14px;color:var(--dim);font-size:15.5px;line-height:1.5;text-wrap:pretty}
+.rail .index{margin-top:26px;display:grid;gap:2px;font-size:14.5px}
+.rail .index a{display:flex;justify-content:space-between;gap:12px;padding:5px 0;color:var(--dim);text-decoration:none}
+.rail .index a:hover{color:var(--ink)}
+.rail .index small{font-family:var(--mono);font-size:11.5px;color:var(--faint);font-variant-numeric:tabular-nums}
+.rail .change{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);font-size:13.5px;color:var(--dim);line-height:1.5}
+.rail .change a{color:var(--ink)}
+
+.group{padding-top:8px}
+.group+.group{margin-top:clamp(44px,6vw,84px);padding-top:clamp(28px,3vw,40px);border-top:1px solid var(--line)}
+.group>h2{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--gold);margin-bottom:clamp(20px,2.4vw,32px)}
+.entry{max-width:46rem}
+.entry+.entry{margin-top:clamp(34px,4vw,54px)}
+.entry header{display:flex;align-items:baseline;justify-content:space-between;gap:18px}
+.entry h3{font-weight:500;font-size:clamp(21px,1.9vw,27px);line-height:1.15;letter-spacing:-.012em;text-wrap:balance}
+.entry h3 a{text-decoration:none}
+.entry h3 a:hover{text-decoration:underline;text-decoration-color:var(--gold)}
+.entry .edit{flex:none;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);text-decoration:none}
+.entry .edit:hover{color:var(--ink)}
+.entry .meta{margin-top:6px;font-family:var(--mono);font-size:12px;letter-spacing:.02em;color:var(--faint)}
+.entry .meta b{font-weight:500;color:var(--dim)}
+.body{margin-top:12px}
+.body>p{font-size:17px;line-height:1.55;color:var(--ink);text-wrap:pretty;font-variation-settings:"opsz" 18}
+.body>ul{list-style:none;margin-top:14px;display:grid;gap:9px}
+.body>ul li{font-size:14.5px;line-height:1.5;color:var(--dim);overflow-wrap:anywhere}
+.body>ul li strong{display:block;font-family:var(--mono);font-weight:400;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--faint);margin-bottom:1px}
+.body a{color:var(--ink)}
+.cite{margin-top:10px;font-size:14.5px;line-height:1.5;color:var(--dim);overflow-wrap:anywhere}
+.cite a{color:var(--ink)}
+
+@media (max-width:860px){
+  .top{gap:16px}
+  .top .gh{display:none}
+  .horizon{height:48px}
+  .shelf{grid-template-columns:minmax(0,1fr);gap:28px;padding-top:28px}
+  .rail{position:static;max-height:none;overflow:visible}
+  .rail .index{grid-template-columns:1fr 1fr;column-gap:20px}
+  .entry header{flex-direction:column;gap:4px}
+}
+</style>

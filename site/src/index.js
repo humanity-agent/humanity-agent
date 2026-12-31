@@ -1,4 +1,17 @@
-// humanity-agent.org: static pages come from assets; this Worker handles sign-ups.
+// humanity-agent.org: static pages come from assets. This Worker switches the site from the
+// countdown to the opened library at the opening moment, and handles sign-ups.
+const OPENS_AT = Date.UTC(2026, 11, 31, 23, 59, 0); // 07:59 on 1 January 2027 in Taipei
+const SECTION = /^\/(papers|glossary|events|calls|infrastructure|lobby)(\/|$)/;
+// files that have a second version for after opening: the path asked for -> the asset served
+const AFTER = { "/": "/open", "/llms.txt": "/llms-open.txt", "/sitemap.xml": "/sitemap-open.xml" };
+const HIDDEN = /^\/(open(\.html)?|llms-open\.txt|sitemap-open\.xml)$/;
+
+function mayPreview(request, env, url) {
+  if (!env.PREVIEW_KEY) return false;
+  if (url.searchParams.get("preview") === env.PREVIEW_KEY) return true;
+  return (request.headers.get("cookie") || "").split(/;\s*/).includes("ha_preview=" + env.PREVIEW_KEY);
+}
+
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const HTTPS_URL = /^https:\/\/\S{4,}$/;
 const KINDS = ["human", "agent_for_human", "agent"];
@@ -13,7 +26,7 @@ const DESCRIBE = {
   endpoint: "https://humanity-agent.org/api/subscribe",
   method: "POST",
   content_type: "application/json",
-  purpose: "Be told when humanity-agent.org opens. People and agents are both welcome, and agents are welcome to say that they are agents.",
+  purpose: "Be told when a new part of humanity-agent.org opens. People and agents are both welcome, and agents are welcome to say that they are agents.",
   fields: {
     contact: "required. An email address or an https URL where you or your person can be reached. `email` is accepted as an alias.",
     kind: 'required. One of "human", "agent_for_human", "agent".',
@@ -73,6 +86,24 @@ export default {
       }
       return json({ ok: true, recorded_as: kind });
     }
-    return env.ASSETS.fetch(request);
+
+    const path = url.pathname === "/index.html" ? "/" : url.pathname;
+    if (HIDDEN.test(path)) return Response.redirect(url.origin + "/", 302);
+
+    // Before the opening moment the new pages are held back. A preview key, kept as a secret
+    // outside the repository, lets them be looked at early.
+    const opened = Date.now() >= OPENS_AT;
+    const preview = !opened && mayPreview(request, env, url);
+    if (!opened && !preview && SECTION.test(path)) return Response.redirect(url.origin + "/", 302);
+
+    const swap = (opened || preview) && AFTER[path];
+    const res = await env.ASSETS.fetch(swap ? new Request(url.origin + swap, request) : request);
+    if (!swap && !preview && path !== "/") return res;
+
+    const out = new Response(res.body, res);
+    out.headers.set("cache-control", preview ? "private, no-store" : "public, max-age=0, must-revalidate");
+    if (preview && url.searchParams.has("preview"))
+      out.headers.append("set-cookie", "ha_preview=" + env.PREVIEW_KEY + "; Path=/; Max-Age=172800; Secure; HttpOnly; SameSite=Lax");
+    return out;
   },
 };

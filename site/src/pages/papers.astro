@@ -1,0 +1,40 @@
+---
+import { getCollection, render } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { editUrl, newUrl, issueUrl, inline } from "../lib/site";
+
+const all = (await getCollection("papers")).sort((a, b) => a.data.field.localeCompare(b.data.field) || b.data.year - a.data.year);
+const fields = [...new Set(all.map(e => e.data.field))];
+const rendered = await Promise.all(all.map(async e => ({ e, Content: (await render(e)).Content })));
+const anchor = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+---
+<Base title="Papers" path="/papers/" view="58% 46%" description="Peer-reviewed, published research on living and working with AI agents. Each entry notes what the paper shows, what it leaves open, and how much of it was read.">
+  <div class="shelf">
+    <aside class="rail">
+      <h1>Papers</h1>
+      <p class="lede">{all.length} peer-reviewed, published papers on living and working with AI agents. Each entry notes what the paper shows, what it leaves open, and how much of it we read. We do not list preprints.</p>
+      <nav class="index" aria-label="Fields">
+        {fields.map(f => <a href={`#${anchor(f)}`}><span>{f}</span><small>{all.filter(e => e.data.field === f).length}</small></a>)}
+      </nav>
+      <p class="change">This shelf is short on purpose. A paper is listed only after its full text has been read against one question: is a person still in the picture, living with the agent and not only using it? More are being read. <a href={newUrl("papers")}>Propose a paper</a> or <a href={issueUrl}>dispute an entry</a>.</p>
+    </aside>
+    <div>
+      {fields.map(f => (
+        <section class="group" id={anchor(f)} aria-label={f}>
+          <h2>{f}</h2>
+          {rendered.filter(r => r.e.data.field === f).map(({ e, Content }) => (
+            <article class="entry" id={e.id}>
+              <header>
+                <h3><a href={e.data.doi || `#${e.id}`} rel="noopener">{e.data.title}</a></h3>
+                <a class="edit" href={editUrl(`content/papers/${e.id}.md`)}>Edit</a>
+              </header>
+              <p class="cite" set:html={inline(e.data.citation)} />
+              {e.data.read && <p class="meta"><b>Read:</b> {e.data.read}</p>}
+              <div class="body"><Content /></div>
+            </article>
+          ))}
+        </section>
+      ))}
+    </div>
+  </div>
+</Base>

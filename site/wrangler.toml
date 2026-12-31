@@ -7,9 +7,9 @@ routes = [
 ]
 
 [assets]
-directory = "./public"
+directory = "./dist"
 binding = "ASSETS"
-run_worker_first = ["/api/*", "/googled904bdb398cd17e4.html", "/BingSiteAuth.xml"]
+run_worker_first = true
 not_found_handling = "404-page"
 
 [[kv_namespaces]]

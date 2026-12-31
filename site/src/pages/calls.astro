@@ -1,0 +1,39 @@
+---
+import Base from "../layouts/Base.astro";
+import { issueUrl, day } from "../lib/site";
+import data from "../../../content/calls.json";
+
+const calls = data.calls;
+const months = [...new Set(calls.map(c => c.deadline.slice(0, 7)))];
+const MONTH = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const name = (ym: string) => `${MONTH[Number(ym.slice(5)) - 1]} ${ym.slice(0, 4)}`;
+const KIND: Record<string, string> = { "special-issue": "Special issue", conference: "Conference", workshop: "Workshop", prize: "Prize", publication: "Publication", "summer-school": "Summer school" };
+---
+<Base title="Open calls" path="/calls/" view="88% 52%" description="Journals, conferences and prizes currently asking for work about people and AI, by deadline. Drawn from Journal Atlas.">
+  <div class="shelf">
+    <aside class="rail">
+      <h1>Open calls</h1>
+      <p class="lede">{calls.length} journals, conferences and prizes currently asking for work about people and AI, in order of deadline.</p>
+      <nav class="index" aria-label="Months">
+        {months.map(m => <a href={`#m${m}`}><span>{name(m)}</span><small>{calls.filter(c => c.deadline.startsWith(m)).length}</small></a>)}
+      </nav>
+      <p class="change">These come from Journal Atlas, a separate open project that reads calls from publishers and listing sites. Last read {day(data.as_of)}. A deadline can move, so check the organiser's page before you plan around it. <a href={issueUrl}>Tell us about a call we missed</a>.</p>
+    </aside>
+    <div>
+      {months.map(m => (
+        <section class="group" id={`m${m}`} aria-label={name(m)}>
+          <h2>{name(m)}</h2>
+          {calls.filter(c => c.deadline.startsWith(m)).map(c => (
+            <article class="entry" id={c.id}>
+              <header>
+                <h3><a href={c.url} rel="noopener">{c.title}</a></h3>
+              </header>
+              <p class="meta"><b>Due {day(c.deadline)}</b>  {KIND[c.kind] ?? c.kind}{c.submit ? `, ${c.submit}` : ""}</p>
+              <p class="cite">{c.venue || c.organizer}{c.venue && c.organizer && c.organizer !== c.venue ? `, ${c.organizer}` : ""}{c.where ? `. ${c.where}` : ""}{c.starts ? `, from ${day(c.starts)}` : ""}</p>
+            </article>
+          ))}
+        </section>
+      ))}
+    </div>
+  </div>
+</Base>
