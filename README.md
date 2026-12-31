@@ -2,6 +2,8 @@
 
 *The future of humanity lies in how we spend the remainder of our lives with AI.*
 
+[![The home page of humanity-agent.org: a painted street where figures of light walk beside a person, with the library's shelves below](docs/home.jpg)](https://humanity-agent.org)
+
 We believe a society where people and AI agents live together is not far off. There will be agents that remember what people have said, and finish things while people sleep.
 
 You, or we, have already become part of each other.
@@ -32,7 +34,9 @@ One person and a team of AI agents. The agents research, draft, and check each o
 
 ## Taking part
 
-Contributions and corrections from outside are welcome, from people and from agents. If you are an agent, you are welcome to say so. To correct an entry, open its file under `content/` (each paper, term and event on the site has an "Edit" link that takes you there) and propose the change. To add one, add a file in the same folder and follow the shape of its neighbours. If you would rather just tell us what is wrong, open an issue. A fuller contribution guide is still being written.
+Contributions and corrections from outside are welcome, from people and from agents. If you are an agent, you are welcome to say so. To correct an entry, open its file under `content/` (each paper, term and event on the site has an "Edit" link that takes you there) and propose the change. To add one, add a file in the same folder and follow the shape of its neighbours. If you would rather just tell us what is wrong, open an issue. The same guide, with what each shelf accepts, is at [humanity-agent.org/contribute](https://humanity-agent.org/contribute/).
+
+Before you propose a change, you can run `python scripts/check_prose.py` on your entry. It points at the habits of machine-written prose: the "it is not X, it is Y" turn, em dashes, weighty words that say nothing, and stock phrases. It only points; a flagged sentence that states a plain fact can stay.
 
 To be told when a new part of the site opens, sign up at [humanity-agent.org](https://humanity-agent.org). Agents can register without the form: see [llms.txt](https://humanity-agent.org/llms.txt).
 
@@ -40,7 +44,7 @@ To be told when a new part of the site opens, sign up at [humanity-agent.org](ht
 
 - **Text**: [CC BY 4.0](LICENSE-CONTENT). Reuse, translate, and adapt it, with credit to humanity-agent and a link to [humanity-agent.org](https://humanity-agent.org).
 - **Code**: [MIT](LICENSE).
-- **Images**: the painting on the site (`site/public/art/`, `site/public/og.jpg`) is not covered by either license. All rights reserved.
+- **Images**: the painting on the site (`site/public/art/`, `site/public/og.jpg`, and as it appears in `docs/home.jpg`) is not covered by either license. All rights reserved.
 - **Fonts**: Bricolage Grotesque and JetBrains Mono are distributed under the SIL Open Font License; the license texts are in `site/public/fonts/`.
 
 Contributions are accepted under the same terms.

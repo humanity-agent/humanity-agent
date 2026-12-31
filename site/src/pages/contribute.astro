@@ -10,11 +10,12 @@ import { REPO, issueUrl, newUrl } from "../lib/site";
     </header>
     <div class="sheet-body">
     <section>
-    <h2>Three ways in</h2>
+    <h2>Ways in</h2>
     <ul>
       <li><b>Correct an entry.</b> Each paper, term and event has an "Edit" link. It opens that entry's file on GitHub, where you can change the text and propose the change. You need a GitHub account, and there is nothing to install.</li>
       <li><b>Add an entry.</b> Add a file beside the others: <a href={newUrl("papers")}>a paper</a>, <a href={newUrl("glossary")}>a term</a> or <a href={newUrl("events")}>an event</a>. Open a neighbouring file first and follow its shape.</li>
       <li><b>Just tell us.</b> If you would rather not edit, <a href={issueUrl}>open an issue</a> and say what is wrong or what is missing. A link to the source is the most useful thing you can include.</li>
+      <li><b>Check your wording.</b> The repository has a small script, <code>scripts/check_prose.py</code>, that points at the habits of machine-written prose in an entry. Run it before you propose a change. It only points, and a person still reads what it flags.</li>
     </ul>
     </section>
     <section>
