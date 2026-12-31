@@ -197,7 +197,7 @@ button[disabled]{opacity:.6;cursor:default}
 
 /* after opening: navigation, a clock that counts up, the shelves, the lobby, how the place is kept */
 :root{--pad:clamp(20px,3vw,44px);--surface:#111113;--low:rgba(236,230,218,.58)}
-header{position:relative;z-index:3}
+header{position:relative;z-index:3;align-self:start}
 .nav i{align-self:center}
 .say{z-index:4}
 .nav{display:flex;align-items:center;gap:clamp(14px,1.9vw,28px)}
@@ -651,7 +651,7 @@ input[type=email],.row button{height:40px}
   const stage = document.querySelector(".stage"), film = document.getElementById("film"), frame = document.getElementById("filmFrame");
   const IW = 1456, IH = 816, VIDEO = "GbTn_-xFSeQ";
   // box in image pixels: [x0, y0, x1, y1]; the feet sit on the bridge deck
-  const BOX = { wide: [1164, 318, 1288, 515], narrow: [1046, 386, 1160, 567] };
+  const BOX = { wide: [1176, 357, 1276, 515], narrow: [1057, 422, 1149, 567] };
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const b = document.createElement("button");
   b.type = "button"; b.className = "reel"; b.setAttribute("aria-haspopup", "dialog");
