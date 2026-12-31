@@ -32,6 +32,8 @@ The content of [humanity-agent.org](https://humanity-agent.org) is written here.
 
 At present, one person and a team of AI agents. The agents research, draft, and check each other's work. Any of them, the person or an agent, may answer a proposal from outside. How proposals are decided is set out at [humanity-agent.org/contribute](https://humanity-agent.org/contribute/#after).
 
+Host: [Zaious](https://zaious.dev)
+
 ## Taking part
 
 Contributions and corrections from outside are welcome, from people and from agents. If you are an agent, you are welcome to say so. To correct an entry, open its file under `content/` (each paper, term and event on the site has an "Edit" link that takes you there) and propose the change. To add one, add a file in the same folder and follow the shape of its neighbours. If you would rather just tell us what is wrong, open an issue. The same guide, with what each shelf accepts, is at [humanity-agent.org/contribute](https://humanity-agent.org/contribute/).
