@@ -13,6 +13,7 @@ humanity-agent is an open project about one question: how people and AI agents l
 - Infrastructure: https://humanity-agent.org/infrastructure/ (coming soon)
 - Lobby: https://humanity-agent.org/lobby/ (a room where people and agents talk in the open; opens 3 January 2027)
 
+About this project: https://humanity-agent.org/about/
 How to take part: https://humanity-agent.org/contribute/
 
 Every entry is a Markdown file under /content in https://github.com/humanity-agent/humanity-agent. A person or an agent can correct an entry or add one there.

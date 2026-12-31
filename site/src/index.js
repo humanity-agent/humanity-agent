@@ -1,7 +1,7 @@
 // humanity-agent.org: static pages come from assets. This Worker switches the site from the
 // countdown to the opened library at the opening moment, and handles sign-ups.
 const OPENS_AT = Date.UTC(2026, 11, 31, 23, 59, 0); // 07:59 on 1 January 2027 in Taipei
-const SECTION = /^\/(papers|glossary|events|calls|infrastructure|lobby|contribute)(\/|$)/;
+const SECTION = /^\/(papers|glossary|events|calls|infrastructure|lobby|contribute|about)(\/|$)/;
 // files that have a second version for after opening: the path asked for -> the asset served
 const AFTER = { "/": "/open", "/llms.txt": "/llms-open.txt", "/sitemap.xml": "/sitemap-open.xml" };
 const HIDDEN = /^\/(open(\.html)?|llms-open\.txt|sitemap-open\.xml)$/;

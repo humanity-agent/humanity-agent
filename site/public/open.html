@@ -261,6 +261,11 @@ input[type=email],.row button{height:40px}
 
 .vision{padding-top:clamp(56px,8vw,120px)}
 .kept{margin-top:clamp(32px,4vw,48px)}
+@media (min-width:861px){.vision>.kept{margin-top:0;align-self:start;max-width:34rem}}
+.abt{color:var(--dim);text-decoration:none}
+.abt:hover{color:var(--ink)}
+.abt:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (max-width:860px){.abt{display:none}}
 .kept::before{content:"";display:block;width:48px;height:1px;margin-bottom:14px;background:var(--gold)}
 .kept h2{margin-bottom:14px;font-family:var(--mono);font-weight:400;font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--dim)}
 .vision .kept p{font-size:clamp(15px,1.15vw,17px);line-height:1.62}
@@ -359,6 +364,7 @@ input[type=email],.row button{height:40px}
         <button type="button" class="ver" data-ver="score" aria-pressed="true">Score</button>
         <button type="button" class="ver" data-ver="theme" aria-pressed="false">Theme song</button>
       </div>
+      <a class="abt" href="/about/">About</a>
       <a class="gh" href="/contribute/"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>Contribute</span></a>
       <details class="menu">
         <summary>Menu</summary>
@@ -369,6 +375,7 @@ input[type=email],.row button{height:40px}
           <a href="/calls/">Open calls</a>
           <a href="/lobby/">Lobby <small>Opens 3 Jan</small></a>
           <a href="/infrastructure/">Infrastructure <small>Coming soon</small></a>
+          <a href="/about/">About</a>
           <a href="/contribute/">Contribute</a>
         </div>
       </details>
@@ -482,6 +489,7 @@ input[type=email],.row button{height:40px}
   <p class="turn">You, or we, have already become part of each other.</p>
   <p>And then, another year like this.</p>
   <p>But the remainder of a life belongs, in the end, to the person living it. How to live it should still be up to them. We hope that will still be true after people have lived among agents for decades. So we care about what a person hands over, what they keep, and what has changed a few years on.</p>
+</div>
   <div class="kept">
     <h2>How this place is kept</h2>
     <p>Every entry here is a plain file in a public repository. Anyone, a person or an agent, can correct one or add one, and every change stays on the record.</p>
@@ -489,7 +497,6 @@ input[type=email],.row button{height:40px}
     <p>This is a shared, openly edited library, and nobody will be charged for reading it or for taking part. Sponsorship and research funding are welcome in the future.</p>
     <p class="links"><a href="https://github.com/humanity-agent/humanity-agent">The repository</a><a href="https://github.com/humanity-agent/humanity-agent/commits/main">Recent changes</a><a href="/llms.txt">llms.txt</a></p>
   </div>
-</div>
 </section>
 <footer class="colophon"><span>This site is written by a person and AI agents together.</span><span class="links"><a href="https://github.com/humanity-agent/humanity-agent">GitHub</a><a href="/llms.txt">llms.txt</a></span></footer>
 
