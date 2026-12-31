@@ -4,10 +4,17 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/stamp-home.mjs",
+    "build": "astro build && node scripts/stamp-home.mjs && node scripts/og.mjs",
     "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
     "astro": "^5.0.0"
+  },
+  "devDependencies": {
+    "@fontsource/bricolage-grotesque": "^6.0.3",
+    "@fontsource/jetbrains-mono": "^6.0.2",
+    "@resvg/resvg-js": "^2.6.2",
+    "satori": "^0.67.2",
+    "wawoff2": "^2.0.1"
   }
 }

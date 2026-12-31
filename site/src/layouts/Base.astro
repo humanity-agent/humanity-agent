@@ -1,7 +1,8 @@
 ---
 import { NAV, REPO } from "../lib/site";
-interface Props { title: string; description: string; path: string; view?: string; seo?: string; ld?: Record<string, unknown> }
-const { title, description, path, view = "50% 50%", seo, ld } = Astro.props;
+interface Props { title: string; description: string; path: string; view?: string; seo?: string; ld?: Record<string, unknown>; image?: string }
+const { title, description, path, view = "50% 50%", seo, ld, image = "/og.jpg" } = Astro.props;
+const shareImage = new URL(image, Astro.site).toString();
 const full = `${seo ?? title} | humanity-agent`;
 const soon = new Set(["/lobby/", "/infrastructure/"]);
 const url = new URL(path, Astro.site).toString();
@@ -20,9 +21,11 @@ const url = new URL(path, Astro.site).toString();
 <meta property="og:url" content={url}>
 <meta property="og:title" content={full}>
 <meta property="og:description" content={description}>
-<meta property="og:image" content="https://humanity-agent.org/og.jpg">
+<meta property="og:image" content={shareImage}>
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://humanity-agent.org/og.jpg">
+<meta name="twitter:image" content={shareImage}>
 {ld && <script is:inline type="application/ld+json" set:html={JSON.stringify({ "@context": "https://schema.org", url, isPartOf: { "@type": "WebSite", name: "humanity-agent", url: "https://humanity-agent.org/" }, ...ld })} />}
 <meta name="theme-color" content="#0b0b0c">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">

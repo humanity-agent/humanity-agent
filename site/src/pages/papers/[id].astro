@@ -18,7 +18,7 @@ const ld = {
   isPartOf: { "@type": "CollectionPage", name: "Papers on living and working with AI agents", url: `${SITE}/papers/` },
 };
 ---
-<Base title={e.data.title} seo={`${e.data.title} (${e.data.year}): what it shows`} path={path} view="58% 46%" description={text} ld={ld}>
+<Base image={`/og/papers/${e.id}.jpg`} title={e.data.title} seo={`${e.data.title} (${e.data.year}): what it shows`} path={path} view="58% 46%" description={text} ld={ld}>
   <div class="shelf">
     <aside class="rail">
       <a class="back" href="/papers/">Papers</a>
