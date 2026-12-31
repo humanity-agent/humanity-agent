@@ -15,6 +15,8 @@ export const collections = {
       order: z.number(),
       status: z.string().optional(),
       variants: z.string().optional(),
+      // Kept in the data and not shown on the page: a source waiting for a published version.
+      pending: z.string().optional(),
     }),
   }),
   events: defineCollection({
