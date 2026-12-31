@@ -9,11 +9,11 @@ const rendered = await Promise.all(all.map(async e => ({ e, Content: (await rend
 const anchor = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 const ld = { "@type": "CollectionPage", name: "Papers on living and working with AI agents", mainEntity: { "@type": "ItemList", numberOfItems: all.length, itemListElement: all.map((e, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "ScholarlyArticle", name: e.data.title, datePublished: String(e.data.year), url: `https://humanity-agent.org/papers/${e.id}/`, ...(e.data.doi ? { sameAs: e.data.doi.startsWith("http") ? e.data.doi : `https://doi.org/${e.data.doi}` } : {}) } })) } };
 ---
-<Base title="Papers" seo="Papers on living and working with AI agents" ld={ld} path="/papers/" view="58% 46%" description="Peer-reviewed, published research on living and working with AI agents. Each entry notes what the paper shows, what it leaves open, and how much of it was read.">
+<Base title="Papers" seo="Papers on living and working with AI agents" ld={ld} path="/papers/" view="58% 46%" description="Peer-reviewed, published research on living and working with AI agents. Each entry notes what the paper shows and what it leaves open.">
   <div class="shelf">
     <aside class="rail">
       <h1>Papers</h1>
-      <p class="lede">{all.length} peer-reviewed, published papers on living and working with AI agents. Each entry notes what the paper shows, what it leaves open, and how much of it we read. We do not list preprints.</p>
+      <p class="lede">{all.length} peer-reviewed, published papers on living and working with AI agents. Each entry notes what the paper shows and what it leaves open. We do not list preprints.</p>
       <nav class="index" aria-label="Fields">
         {fields.map(f => <a href={`#${anchor(f)}`}><span>{f}</span><small>{all.filter(e => e.data.field === f).length}</small></a>)}
       </nav>
@@ -30,7 +30,6 @@ const ld = { "@type": "CollectionPage", name: "Papers on living and working with
                 <a class="edit" href={editUrl(`content/papers/${e.id}.md`)}>Edit</a>
               </header>
               <p class="cite" set:html={inline(e.data.citation)} />
-              {e.data.read && <p class="meta"><b>Read:</b> {e.data.read}</p>}
               <div class="body"><Content /></div>
             </article>
           ))}

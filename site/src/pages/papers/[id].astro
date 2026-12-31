@@ -31,7 +31,6 @@ const ld = {
     <article class="entry solo">
       <h1>{e.data.title}</h1>
       <p class="cite" set:html={inline(e.data.citation)} />
-      {e.data.read && <p class="meta"><b>Read:</b> {e.data.read}</p>}
       <div class="body"><Content /></div>
       {doi && <p class="out"><a href={doi} rel="noopener">Read the paper at its publisher</a></p>}
       <nav class="step" aria-label="Neighbouring papers">

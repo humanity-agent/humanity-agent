@@ -262,6 +262,9 @@ input[type=email],.row button{height:40px}
 .vision{padding-top:clamp(56px,8vw,120px)}
 .kept{margin-top:clamp(32px,4vw,48px)}
 @media (min-width:861px){.vision>.kept{margin-top:0;align-self:start}}
+.premise{margin-top:clamp(12px,1.4vw,18px);max-width:40rem;font-size:clamp(15px,1.2vw,18px);line-height:1.5;color:var(--dim);text-wrap:pretty}
+.premise a{color:var(--ink);text-underline-offset:3px}
+.premise a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .abt{color:var(--dim);text-decoration:none}
 .abt:hover{color:var(--ink)}
 .abt:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
@@ -387,6 +390,7 @@ input[type=email],.row button{height:40px}
   <main class="foot">
     <section>
       <h1>The future of humanity lies in how we spend the remainder of our lives with AI.</h1>
+      <p class="premise">How do people and AI agents live alongside each other, year after year, and what does that do to a person's life? This is an open library on that question. It is written in the open on <a href="https://github.com/humanity-agent/humanity-agent">GitHub</a>, where a person or an agent can add to it.</p>
     </section>
 
   </main>
