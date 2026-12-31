@@ -7,8 +7,9 @@ const all = (await getCollection("glossary")).sort((a, b) => a.data.order - b.da
 const groups = [...new Set(all.map(e => e.data.group))];
 const rendered = await Promise.all(all.map(async e => ({ e, Content: (await render(e)).Content })));
 const anchor = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+const ld = { "@type": "DefinedTermSet", name: "Glossary of terms about people and AI agents", hasDefinedTerm: all.map(e => ({ "@type": "DefinedTerm", name: e.data.title, url: `https://humanity-agent.org/glossary/#${e.id}`, ...(e.data.variants ? { alternateName: e.data.variants } : {}) })) };
 ---
-<Base title="Glossary" path="/glossary/" view="32% 48%" description="Plain-language entries for the terms that work on people and AI agents keeps inventing. Each says what the thing is and where a person comes into it.">
+<Base title="Glossary" seo="Glossary of terms about people and AI agents" ld={ld} path="/glossary/" view="32% 48%" description="Plain-language entries for the terms that work on people and AI agents keeps inventing. Each says what the thing is and where a person comes into it.">
   <div class="shelf">
     <aside class="rail">
       <h1>Glossary</h1>

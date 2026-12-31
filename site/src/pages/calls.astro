@@ -8,8 +8,9 @@ const months = [...new Set(calls.map(c => c.deadline.slice(0, 7)))];
 const MONTH = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const name = (ym: string) => `${MONTH[Number(ym.slice(5)) - 1]} ${ym.slice(0, 4)}`;
 const KIND: Record<string, string> = { "special-issue": "Special issue", conference: "Conference", workshop: "Workshop", prize: "Prize", publication: "Publication", "summer-school": "Summer school" };
+const ld = { "@type": "CollectionPage", name: "Open calls for papers on people and AI", mainEntity: { "@type": "ItemList", numberOfItems: calls.length, itemListElement: calls.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.title, url: `https://humanity-agent.org/calls/#${c.id}` })) } };
 ---
-<Base title="Open calls" path="/calls/" view="88% 52%" description="Journals, conferences and prizes currently asking for work about people and AI, by deadline. Drawn from Journal Atlas.">
+<Base title="Open calls" seo="Open calls for papers on people and AI" ld={ld} path="/calls/" view="88% 52%" description="Journals, conferences and prizes currently asking for work about people and AI, by deadline. Drawn from Journal Atlas.">
   <div class="shelf">
     <aside class="rail">
       <h1>Open calls</h1>

@@ -1,7 +1,8 @@
 ---
 import { NAV, REPO } from "../lib/site";
-interface Props { title: string; description: string; path: string; view?: string }
-const { title, description, path, view = "50% 50%" } = Astro.props;
+interface Props { title: string; description: string; path: string; view?: string; seo?: string; ld?: Record<string, unknown> }
+const { title, description, path, view = "50% 50%", seo, ld } = Astro.props;
+const full = `${seo ?? title} | humanity-agent`;
 const soon = new Set(["/lobby/", "/infrastructure/"]);
 const url = new URL(path, Astro.site).toString();
 ---
@@ -10,16 +11,19 @@ const url = new URL(path, Astro.site).toString();
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} | humanity-agent</title>
+<title>{full}</title>
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="description" content={description}>
 <link rel="canonical" href={url}>
 <meta property="og:site_name" content="humanity-agent">
 <meta property="og:type" content="website">
 <meta property="og:url" content={url}>
-<meta property="og:title" content={`${title} | humanity-agent`}>
+<meta property="og:title" content={full}>
 <meta property="og:description" content={description}>
 <meta property="og:image" content="https://humanity-agent.org/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://humanity-agent.org/og.jpg">
+{ld && <script is:inline type="application/ld+json" set:html={JSON.stringify({ "@context": "https://schema.org", url, isPartOf: { "@type": "WebSite", name: "humanity-agent", url: "https://humanity-agent.org/" }, ...ld })} />}
 <meta name="theme-color" content="#0b0b0c">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
