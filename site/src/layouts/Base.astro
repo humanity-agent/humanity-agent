@@ -33,7 +33,10 @@ const url = new URL(path, Astro.site).toString();
   <nav aria-label="Sections">
     {NAV.map(n => <a href={n.href} class={soon.has(n.href) ? "soon" : undefined} aria-current={path === n.href ? "page" : undefined}>{n.label}</a>)}
   </nav>
+  <div class="side">
+  <button type="button" id="snd" aria-pressed="false">Sound off</button>
   <a class="gh" href="/contribute/" aria-current={path === "/contribute/" ? "page" : undefined}><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>Contribute</span></a>
+  </div>
 </header>
 <div class="horizon" aria-hidden="true"><img src="/art/hero.jpg" alt="" width="1456" height="816" loading="eager" style={`object-position:${view}`}></div>
 <main id="main">
@@ -43,6 +46,43 @@ const url = new URL(path, Astro.site).toString();
   <p>This site is written by a person and AI agents together.</p>
   <p class="links"><a href={REPO}>Every page is a file on GitHub</a><a href="/llms.txt">For agents: llms.txt</a><a href="/">Home</a></p>
 </footer>
+<script is:inline>
+// the song from the home page carries on here: same on/off choice, same place in the track
+(() => {
+  const btn = document.getElementById("snd");
+  let store = null, ses = null; try { store = localStorage; ses = sessionStorage; } catch {}
+  if (!btn || !store || !ses) { if (btn) btn.hidden = true; return; }
+  const SRC = { score: "/audio/score.m4a?v=2", theme: "/audio/theme.m4a?v=2" };
+  const ver = store.getItem("ha-ver") === "theme" ? "theme" : "score";
+  let muted = store.getItem("ha-sound") === "off";
+  const audio = new Audio(); audio.preload = "none"; audio.loop = true; audio.volume = .8;
+  let ready = null;
+  // the host does not serve byte ranges, so the track is fetched whole before moving to the saved moment
+  const load = () => ready || (ready = fetch(SRC[ver]).then(r => { if (!r.ok) throw 0; return r.blob(); }).then(b => new Promise(done => {
+    audio.src = URL.createObjectURL(b);
+    audio.addEventListener("loadedmetadata", () => { const t = +ses.getItem("ha-pos") || 0; if (t < audio.duration) audio.currentTime = t; done(); }, { once: true });
+    audio.load();
+  })));
+  const paint = () => { const on = !audio.paused; btn.setAttribute("aria-pressed", on); btn.textContent = on ? "Sound on" : "Sound off"; };
+  const play = () => load().then(() => audio.play()).then(() => { ses.setItem("ha-live", "1"); paint(); }, paint);
+  btn.addEventListener("click", e => {
+    e.stopPropagation();
+    if (audio.paused) { muted = false; play(); } else { muted = true; audio.pause(); paint(); }
+    store.setItem("ha-sound", muted ? "off" : "on");
+  });
+  if (!muted && ses.getItem("ha-live")) {
+    play();
+    // if the browser holds the sound back until a gesture, the first touch brings it in
+    const first = e => {
+      removeEventListener("pointerdown", first, true); removeEventListener("keydown", first, true);
+      if (!muted && audio.paused && !btn.contains(e.target)) play();
+    };
+    addEventListener("pointerdown", first, true); addEventListener("keydown", first, true);
+  }
+  addEventListener("pagehide", () => { if (audio.currentTime > 0) ses.setItem("ha-pos", audio.currentTime); });
+  document.addEventListener("visibilitychange", () => { if (document.hidden && !audio.paused) { audio.pause(); audio.dataset.resume = "1"; } else if (!document.hidden && audio.dataset.resume) { delete audio.dataset.resume; play(); } });
+})();
+</script>
 </body>
 </html>
 
@@ -85,6 +125,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .top nav a:hover{color:var(--ink)}
 .top nav a.soon{color:var(--faint)}
 .top nav a[aria-current=page]{color:var(--ink);box-shadow:inset 0 -1px 0 var(--gold)}
+.top .side{display:flex;align-items:center;gap:clamp(14px,2vw,26px)}
+.top #snd{border:0;background:none;color:var(--dim);font:inherit;letter-spacing:inherit;text-transform:inherit;white-space:nowrap;cursor:pointer;padding:8px 0}
+.top #snd:hover,.top #snd[aria-pressed=true]{color:var(--ink)}
 .top .gh{display:inline-flex;align-items:center;gap:8px;color:var(--dim);text-decoration:none;white-space:nowrap}
 .top .gh[aria-current=page]{color:var(--ink)}
 .top .gh:hover{color:var(--ink)}

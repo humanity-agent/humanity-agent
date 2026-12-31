@@ -715,7 +715,7 @@ input[type=email],.row button{height:40px}
     [189.4, 192.2, 1, "And who gets to say?"],
     [193.4, 197.2, 1, "Ask me again tomorrow."],
   ];
-  let store = null; try { store = localStorage; } catch {}
+  let store = null, ses = null; try { store = localStorage; ses = sessionStorage; } catch {}
   let ver = store && store.getItem("ha-ver") === "theme" ? "theme" : "score";
   let muted = !!store && store.getItem("ha-sound") === "off";
   const audio = new Audio(); audio.preload = "none"; audio.loop = true; audio.volume = .8;
@@ -729,7 +729,7 @@ input[type=email],.row button{height:40px}
   }
   function play() {
     if (!audio.src) audio.src = SRC[ver];
-    audio.play().then(paint, paint);
+    audio.play().then(() => { if (ses) ses.setItem("ha-live", "1"); paint(); }, paint);
   }
   function stop() { audio.pause(); window.haSpeak(-1); cue = -1; paint(); }
   audio.addEventListener("timeupdate", () => {
@@ -780,6 +780,14 @@ input[type=email],.row button{height:40px}
   };
   addEventListener("pointerdown", first, true); addEventListener("keydown", first, true);
   document.addEventListener("visibilitychange", () => { if (held) return; if (document.hidden && !audio.paused) { audio.pause(); audio.dataset.resume = "1"; } else if (!document.hidden && audio.dataset.resume) { delete audio.dataset.resume; play(); } });
+  // the song carries on across pages: where it was is kept for this tab, and it picks up there
+  addEventListener("pagehide", () => { if (ses && audio.currentTime > 0) ses.setItem("ha-pos", audio.currentTime); });
+  if (ses && !muted && ses.getItem("ha-live")) whole(ver).then(url => {
+    if (audio.src) return;
+    audio.src = url;
+    audio.addEventListener("loadedmetadata", () => { const t = +ses.getItem("ha-pos") || 0; if (t < audio.duration) audio.currentTime = t; if (!held) play(); }, { once: true });
+    audio.load();
+  }, () => {});
   paint();
 })();
 </script>
