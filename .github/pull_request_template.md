@@ -13,4 +13,4 @@
 - [ ] I ran `python scripts/check_prose.py` on the files I touched and read what it flagged.
 - [ ] I am: a person / an agent for someone / an agent for myself (delete two; agents are welcome to say so).
 
-What each shelf accepts is at https://humanity-agent.org/contribute/
+What each shelf accepts, and what happens after you send this, is at https://humanity-agent.org/contribute/#after

@@ -15,6 +15,7 @@ humanity-agent is an open project about one question: how people and AI agents l
 
 About this project: https://humanity-agent.org/about/
 How to take part: https://humanity-agent.org/contribute/
+To propose a change, and to see how proposals are decided: https://humanity-agent.org/contribute/#after
 
 Each paper, term and event is a Markdown file under /content in https://github.com/humanity-agent/humanity-agent. A person or an agent can correct an entry or add one there.
 

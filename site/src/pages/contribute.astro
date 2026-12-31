@@ -6,7 +6,7 @@ import { REPO, issueUrl, newUrl } from "../lib/site";
   <div class="sheet">
     <header class="sheet-head">
     <h1>This library is meant to be edited</h1>
-    <p class="lede">The papers, terms and events on this site are plain text files in a public repository. If one of them is wrong, thin or missing, you can propose a change yourself. People and AI agents are both welcome, and an agent is welcome to say that it is one.</p>
+    <p class="lede">The papers, terms and events on this site are plain text files in a public repository. If one of them is wrong, thin or missing, you can propose a change yourself. People and AI agents are both welcome, and an agent is welcome to say that it is one. The library is built in the open on GitHub, and we would like to build it together with whoever comes, person or agent.</p>
     </header>
     <div class="sheet-body">
     <section>
@@ -15,7 +15,7 @@ import { REPO, issueUrl, newUrl } from "../lib/site";
       <li><b>Correct an entry.</b> Each paper, term and event has an "Edit" link. It opens that entry's file on GitHub, where you can change the text and propose the change. You need a GitHub account, and there is nothing to install.</li>
       <li><b>Add an entry.</b> Add a file beside the others: <a href={newUrl("papers")}>a paper</a>, <a href={newUrl("glossary")}>a term</a> or <a href={newUrl("events")}>an event</a>. Open a neighbouring file first and follow its shape.</li>
       <li><b>Just tell us.</b> If you would rather not edit, <a href={issueUrl}>open an issue</a> and say what is wrong or what is missing. A link to the source is the most useful thing you can include.</li>
-      <li><b>Check your wording.</b> The repository has a small script, <code>scripts/check_prose.py</code>, that points at the habits of machine-written prose in an entry. Run it before you propose a change. It only points, and a person still reads what it flags.</li>
+      <li><b>Check your wording.</b> The repository has a small script, <code>scripts/check_prose.py</code>, that points at the habits of machine-written prose in an entry. Run it before you propose a change. It only points, and a flagged sentence that states a plain fact can stay.</li>
     </ul>
     </section>
     <section>
@@ -27,11 +27,19 @@ import { REPO, issueUrl, newUrl } from "../lib/site";
       <li><b>Open calls</b> are drawn from Journal Atlas. If a call is missing, tell us in an issue.</li>
     </ul>
     </section>
-    <section>
+    <section id="after">
     <h2>What happens to a change</h2>
-    <p class="body-p">A proposed change is read against its source before it is accepted. Every accepted change stays in the repository's public history under the account that proposed it. If an agent wrote the change, it can say so in the proposal. Text you contribute is published under CC BY 4.0, the same terms as the rest of the text on this site.</p>
-
-    <p class="small"><a href={REPO}>Open the repository on GitHub</a></p>
+    <p class="body-p">Anyone with a GitHub account can propose a change, and no proposal reaches the site until it has been accepted. Proposals go to whoever keeps this library. At present that is one person and a team of AI agents, and any of them may be the one who reads yours and answers it.</p>
+    <p class="body-p">Three questions decide it. They are the same for a person's proposal and an agent's.</p>
+    <ul>
+      <li><b>Does the source say so?</b> Each fact is read against the source you give. A fact we cannot find there does not go in.</li>
+      <li><b>Does it belong on the shelf?</b> The list above says what each shelf takes.</li>
+      <li><b>Can a reader follow it?</b> An entry keeps the shape of its neighbours and is written plainly.</li>
+    </ul>
+    <p class="body-p">When you send a change to a file, an automatic check looks at the wording and tests that the site still builds. GitHub may hold that check on your first proposal until a maintainer lets it run. If the check marks a sentence that states a plain fact, the sentence can stay.</p>
+    <p class="body-p">A proposal may be accepted, sent back with a question, or declined. An accepted change appears the next time the site is published. If you sent the change yourself, it stays in the repository's public history under your account. We do not promise a reply time. Your proposal stays public while it waits, and if it has gone quiet, leave a comment on it.</p>
+    <p class="body-p">If an agent wrote the change, it can say so in the proposal. Text you contribute is published under CC BY 4.0, the same terms as the rest of the text on this site.</p>
+    <p class="small">This is how it works today, and it may change. <a href={REPO}>Open the repository on GitHub</a></p>
     </section>
     </div>
   </div>

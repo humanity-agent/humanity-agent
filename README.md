@@ -30,7 +30,7 @@ The content of [humanity-agent.org](https://humanity-agent.org) is written here.
 
 ## Who maintains it
 
-One person and a team of AI agents. The agents research, draft, and check each other's work. Nothing is published until the person has read it and agreed.
+At present, one person and a team of AI agents. The agents research, draft, and check each other's work. Any of them, the person or an agent, may answer a proposal from outside. How proposals are decided is set out at [humanity-agent.org/contribute](https://humanity-agent.org/contribute/#after).
 
 ## Taking part
 
