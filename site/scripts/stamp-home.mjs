@@ -30,7 +30,7 @@ const calls = JSON.parse(readFileSync(new URL("../../content/calls.json", import
 const lists = {
   papers: rows(papers, e => `/papers/${e.id}/`, e => `${e.year} ${e.field}`, e => e.title),
   glossary: rows(glossary, e => `/glossary/${e.id}/`, e => e.group, e => e.title),
-  events: rows(events, e => `/events/${e.id}/`, e => day(e.date), e => e.title),
+  events: rows(events, e => `/events/${e.id}/`, e => /^\d{4}-\d{2}-\d{2}$/.test(e.dateLabel) ? day(e.date) : e.dateLabel, e => e.title),
   calls: rows(calls, e => `/calls/#${e.id}`, e => `Due ${day(e.deadline)}`, e => e.title),
 };
 const counts = { PAPERS: papers.length, GLOSSARY: glossary.length, EVENTS: events.length, CALLS: calls.length };
