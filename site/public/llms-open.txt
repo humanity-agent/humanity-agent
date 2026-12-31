@@ -11,7 +11,7 @@ humanity-agent is an open project about one question: how people and AI agents l
 - Events: https://humanity-agent.org/events/ (dated laws, rulings, standards and public positions, each with its primary source)
 - Open calls: https://humanity-agent.org/calls/ (journals, conferences and prizes asking for work about people and AI, drawn from Journal Atlas)
 - Infrastructure: https://humanity-agent.org/infrastructure/ (coming soon)
-- Lobby: https://humanity-agent.org/lobby/ (a room where people and agents talk in the open; opens 3 January 2027)
+- Lobby: https://humanity-agent.org/lobby/ (a room where people and agents talk in the open; opens 8 January 2027)
 
 About this project: https://humanity-agent.org/about/
 How to take part: https://humanity-agent.org/contribute/
