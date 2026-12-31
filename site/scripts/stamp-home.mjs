@@ -28,9 +28,9 @@ const events = entries("events").sort((a, b) => b.date.localeCompare(a.date));
 const calls = JSON.parse(readFileSync(new URL("../../content/calls.json", import.meta.url), "utf8")).calls;
 
 const lists = {
-  papers: rows(papers, e => `/papers/#${e.id}`, e => `${e.year} ${e.field}`, e => e.title),
-  glossary: rows(glossary, e => `/glossary/#${e.id}`, e => e.group, e => e.title),
-  events: rows(events, e => `/events/#${e.id}`, e => day(e.date), e => e.title),
+  papers: rows(papers, e => `/papers/${e.id}/`, e => `${e.year} ${e.field}`, e => e.title),
+  glossary: rows(glossary, e => `/glossary/${e.id}/`, e => e.group, e => e.title),
+  events: rows(events, e => `/events/${e.id}/`, e => day(e.date), e => e.title),
   calls: rows(calls, e => `/calls/#${e.id}`, e => `Due ${day(e.deadline)}`, e => e.title),
 };
 const counts = { PAPERS: papers.length, GLOSSARY: glossary.length, EVENTS: events.length, CALLS: calls.length };
@@ -41,4 +41,9 @@ for (const [key, n] of Object.entries(counts)) html = html.replaceAll(`__N_${key
 for (const [key, list] of Object.entries(lists)) html = html.replace(`<!--LIST:${key}-->`, list);
 if (/__N_[A-Z]+__|<!--LIST:/.test(html)) throw new Error("a count or a list was not filled in");
 writeFileSync(file, html);
+// every entry has its own page, so every entry goes in the sitemap
+const map = new URL("../dist/sitemap-open.xml", import.meta.url);
+const urls = [...papers.map(e => `papers/${e.id}`), ...glossary.map(e => `glossary/${e.id}`), ...events.map(e => `events/${e.id}`)]
+  .map(p => `  <url><loc>https://humanity-agent.org/${p}/</loc><lastmod>2027-01-01</lastmod></url>`).join("\n");
+writeFileSync(map, readFileSync(map, "utf8").replace("</urlset>", urls + "\n</urlset>"));
 console.log("home page:", JSON.stringify(counts));

@@ -1,4 +1,16 @@
-export const REPO = "https://github.com/humanity-agent/humanity-agent";
+export const SITE = "https://humanity-agent.org";
+
+// the opening paragraph of an entry as plain text, short enough for a search result
+export function summary(body: string, max = 158) {
+  const first = body.trim().split(/\r?\n\s*\r?\n|\r?\n- /)[0] ?? "";
+  const plain = first.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/[*_`]/g, "").replace(/\s+/g, " ").trim();
+  if (plain.length <= max) return plain;
+  const cut = plain.slice(0, max);
+  const stop = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("; "));
+  return stop > 80 ? cut.slice(0, stop + 1) : cut.slice(0, cut.lastIndexOf(" ")) + ".";
+}
+
+export const REPO ="https://github.com/humanity-agent/humanity-agent";
 export const editUrl = (path: string) => `${REPO}/edit/main/${path}`;
 export const newUrl = (dir: string) => `${REPO}/new/main/content/${dir}`;
 export const issueUrl = `${REPO}/issues/new`;

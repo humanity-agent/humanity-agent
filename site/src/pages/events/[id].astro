@@ -1,0 +1,41 @@
+---
+import { getCollection, render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import { editUrl, issueUrl, day, summary, SITE } from "../../lib/site";
+
+export async function getStaticPaths() {
+  const all = (await getCollection("events")).sort((a, b) => b.data.date.localeCompare(a.data.date));
+  return all.map((e, i) => ({ params: { id: e.id }, props: { e, prev: all[i - 1], next: all[i + 1], near: all.filter(x => x.data.date.slice(0, 4) === e.data.date.slice(0, 4)) } }));
+}
+const { e, prev, next, near } = Astro.props;
+const { Content } = await render(e);
+const path = `/events/${e.id}/`;
+const year = e.data.date.slice(0, 4);
+const when = e.data.end ? `${day(e.data.date)} to ${day(e.data.end)}` : /^\d{4}-\d{2}-\d{2}$/.test(e.data.dateLabel) ? day(e.data.date) : e.data.dateLabel;
+const text = summary(e.body ?? "");
+const ld = {
+  "@type": "WebPage", name: e.data.title, description: text, temporalCoverage: e.data.end ? `${e.data.date}/${e.data.end}` : e.data.date,
+  isPartOf: { "@type": "CollectionPage", name: "Laws, rulings and standards on people and AI agents", url: `${SITE}/events/` },
+};
+---
+<Base title={e.data.title} seo={`${e.data.title} (${year})`} path={path} view="50% 62%" description={text} ld={ld}>
+  <div class="shelf">
+    <aside class="rail">
+      <a class="back" href="/events/">Events</a>
+      <p class="where">{year}</p>
+      <nav class="index" aria-label={`Other events in ${year}`}>
+        {near.map(x => <a href={`/events/${x.id}/`} aria-current={x.id === e.id ? "page" : undefined}><span>{x.data.title}</span></a>)}
+      </nav>
+      <p class="change">This event is one file. <a href={editUrl(`content/events/${e.id}.md`)}>Edit it</a> or <a href={issueUrl}>tell us what is wrong</a>.</p>
+    </aside>
+    <article class="entry solo">
+      <h1>{e.data.title}</h1>
+      <p class="meta"><b>{when}</b>  {e.data.who}  ({e.data.kind.toLowerCase()})</p>
+      <div class="body"><Content /></div>
+      <nav class="step" aria-label="Neighbouring events">
+        {prev ? <a href={`/events/${prev.id}/`}><small>Later</small>{prev.data.title}</a> : <span />}
+        {next ? <a class="fwd" href={`/events/${next.id}/`}><small>Earlier</small>{next.data.title}</a> : <span />}
+      </nav>
+    </article>
+  </div>
+</Base>

@@ -1,0 +1,40 @@
+---
+import { getCollection, render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import { editUrl, issueUrl, summary, SITE } from "../../lib/site";
+
+export async function getStaticPaths() {
+  const all = (await getCollection("glossary")).sort((a, b) => a.data.order - b.data.order);
+  return all.map((e, i) => ({ params: { id: e.id }, props: { e, prev: all[i - 1], next: all[i + 1], near: all.filter(x => x.data.group === e.data.group) } }));
+}
+const { e, prev, next, near } = Astro.props;
+const { Content } = await render(e);
+const path = `/glossary/${e.id}/`;
+const also = e.data.variants && e.data.variants !== "none" ? e.data.variants : "";
+const text = summary(e.body ?? "");
+const ld = {
+  "@type": "DefinedTerm", name: e.data.title, description: text, ...(also ? { alternateName: also } : {}),
+  inDefinedTermSet: { "@type": "DefinedTermSet", name: "Glossary of terms about people and AI agents", url: `${SITE}/glossary/` },
+};
+---
+<Base title={e.data.title} seo={`${e.data.title}: what it means`} path={path} view="32% 48%" description={text} ld={ld}>
+  <div class="shelf">
+    <aside class="rail">
+      <a class="back" href="/glossary/">Glossary</a>
+      <p class="where">{e.data.group}</p>
+      <nav class="index" aria-label={`Other terms in ${e.data.group}`}>
+        {near.map(x => <a href={`/glossary/${x.id}/`} aria-current={x.id === e.id ? "page" : undefined}><span>{x.data.title}</span></a>)}
+      </nav>
+      <p class="change">This term is one file. <a href={editUrl(`content/glossary/${e.id}.md`)}>Edit it</a> or <a href={issueUrl}>tell us what is wrong</a>.</p>
+    </aside>
+    <article class="entry solo">
+      <h1>{e.data.title}</h1>
+      <p class="meta"><b>{e.data.status}</b>{also ? `  also: ${also}` : ""}</p>
+      <div class="body"><Content /></div>
+      <nav class="step" aria-label="Neighbouring terms">
+        {prev ? <a href={`/glossary/${prev.id}/`}><small>Previous</small>{prev.data.title}</a> : <span />}
+        {next ? <a class="fwd" href={`/glossary/${next.id}/`}><small>Next</small>{next.data.title}</a> : <span />}
+      </nav>
+    </article>
+  </div>
+</Base>

@@ -1,0 +1,43 @@
+---
+import { getCollection, render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import { editUrl, issueUrl, inline, summary, SITE } from "../../lib/site";
+
+export async function getStaticPaths() {
+  const all = (await getCollection("papers")).sort((a, b) => a.data.field.localeCompare(b.data.field) || b.data.year - a.data.year);
+  return all.map((e, i) => ({ params: { id: e.id }, props: { e, prev: all[i - 1], next: all[i + 1], near: all.filter(x => x.data.field === e.data.field) } }));
+}
+const { e, prev, next, near } = Astro.props;
+const { Content } = await render(e);
+const path = `/papers/${e.id}/`;
+const doi = e.data.doi ? (e.data.doi.startsWith("http") ? e.data.doi : `https://doi.org/${e.data.doi}`) : "";
+const text = summary(e.body ?? "");
+const ld = {
+  "@type": "WebPage", name: e.data.title, description: text,
+  about: { "@type": "ScholarlyArticle", name: e.data.title, datePublished: String(e.data.year), ...(doi ? { sameAs: doi } : {}) },
+  isPartOf: { "@type": "CollectionPage", name: "Papers on living and working with AI agents", url: `${SITE}/papers/` },
+};
+---
+<Base title={e.data.title} seo={`${e.data.title} (${e.data.year}): what it shows`} path={path} view="58% 46%" description={text} ld={ld}>
+  <div class="shelf">
+    <aside class="rail">
+      <a class="back" href="/papers/">Papers</a>
+      <p class="where">{e.data.field}</p>
+      <nav class="index" aria-label={`Other papers in ${e.data.field}`}>
+        {near.map(x => <a href={`/papers/${x.id}/`} aria-current={x.id === e.id ? "page" : undefined}><span>{x.data.title}</span><small>{x.data.year}</small></a>)}
+      </nav>
+      <p class="change">This note is one file. <a href={editUrl(`content/papers/${e.id}.md`)}>Edit it</a> or <a href={issueUrl}>tell us what is wrong</a>.</p>
+    </aside>
+    <article class="entry solo">
+      <h1>{e.data.title}</h1>
+      <p class="cite" set:html={inline(e.data.citation)} />
+      {e.data.read && <p class="meta"><b>Read:</b> {e.data.read}</p>}
+      <div class="body"><Content /></div>
+      {doi && <p class="out"><a href={doi} rel="noopener">Read the paper at its publisher</a></p>}
+      <nav class="step" aria-label="Neighbouring papers">
+        {prev ? <a href={`/papers/${prev.id}/`}><small>Previous</small>{prev.data.title}</a> : <span />}
+        {next ? <a class="fwd" href={`/papers/${next.id}/`}><small>Next</small>{next.data.title}</a> : <span />}
+      </nav>
+    </article>
+  </div>
+</Base>

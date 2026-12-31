@@ -7,7 +7,7 @@ const all = (await getCollection("glossary")).sort((a, b) => a.data.order - b.da
 const groups = [...new Set(all.map(e => e.data.group))];
 const rendered = await Promise.all(all.map(async e => ({ e, Content: (await render(e)).Content })));
 const anchor = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
-const ld = { "@type": "DefinedTermSet", name: "Glossary of terms about people and AI agents", hasDefinedTerm: all.map(e => ({ "@type": "DefinedTerm", name: e.data.title, url: `https://humanity-agent.org/glossary/#${e.id}`, ...(e.data.variants ? { alternateName: e.data.variants } : {}) })) };
+const ld = { "@type": "DefinedTermSet", name: "Glossary of terms about people and AI agents", hasDefinedTerm: all.map(e => ({ "@type": "DefinedTerm", name: e.data.title, url: `https://humanity-agent.org/glossary/${e.id}/`, ...(e.data.variants ? { alternateName: e.data.variants } : {}) })) };
 ---
 <Base title="Glossary" seo="Glossary of terms about people and AI agents" ld={ld} path="/glossary/" view="32% 48%" description="Plain-language entries for the terms that work on people and AI agents keeps inventing. Each says what the thing is and where a person comes into it.">
   <div class="shelf">
@@ -26,7 +26,7 @@ const ld = { "@type": "DefinedTermSet", name: "Glossary of terms about people an
           {rendered.filter(r => r.e.data.group === g).map(({ e, Content }) => (
             <article class="entry" id={e.id}>
               <header>
-                <h3><a href={`#${e.id}`}>{e.data.title}</a></h3>
+                <h3><a href={`/glossary/${e.id}/`}>{e.data.title}</a></h3>
                 <a class="edit" href={editUrl(`content/glossary/${e.id}.md`)}>Edit</a>
               </header>
               <p class="meta"><b>{e.data.status}</b>{e.data.variants && e.data.variants !== "none" ? `  also: ${e.data.variants}` : ""}</p>

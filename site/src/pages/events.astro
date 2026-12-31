@@ -7,7 +7,7 @@ const all = (await getCollection("events")).sort((a, b) => b.data.date.localeCom
 const years = [...new Set(all.map(e => e.data.date.slice(0, 4)))];
 const rendered = await Promise.all(all.map(async e => ({ e, Content: (await render(e)).Content })));
 const label = (e: (typeof all)[number]) => e.data.end ? `${day(e.data.date)} to ${day(e.data.end)}` : /^\d{4}-\d{2}-\d{2}$/.test(e.data.dateLabel) ? day(e.data.date) : e.data.dateLabel;
-const ld = { "@type": "CollectionPage", name: "Laws, rulings and standards on people and AI agents", mainEntity: { "@type": "ItemList", numberOfItems: all.length, itemListElement: all.map((e, i) => ({ "@type": "ListItem", position: i + 1, name: e.data.title, url: `https://humanity-agent.org/events/#${e.id}` })) } };
+const ld = { "@type": "CollectionPage", name: "Laws, rulings and standards on people and AI agents", mainEntity: { "@type": "ItemList", numberOfItems: all.length, itemListElement: all.map((e, i) => ({ "@type": "ListItem", position: i + 1, name: e.data.title, url: `https://humanity-agent.org/events/${e.id}/` })) } };
 ---
 <Base title="Events" seo="Laws, rulings and standards on people and AI agents" ld={ld} path="/events/" view="50% 62%" description="Dated acts by courts, legislatures, standards bodies and institutions that changed how people and AI agents deal with one another, each with its primary source.">
   <div class="shelf">
@@ -26,7 +26,7 @@ const ld = { "@type": "CollectionPage", name: "Laws, rulings and standards on pe
           {rendered.filter(r => r.e.data.date.startsWith(y)).map(({ e, Content }) => (
             <article class="entry" id={e.id}>
               <header>
-                <h3><a href={`#${e.id}`}>{e.data.title}</a></h3>
+                <h3><a href={`/events/${e.id}/`}>{e.data.title}</a></h3>
                 <a class="edit" href={editUrl(`content/events/${e.id}.md`)}>Edit</a>
               </header>
               <p class="meta"><b>{label(e)}</b>  {e.data.who}  ({e.data.kind.toLowerCase()})</p>
