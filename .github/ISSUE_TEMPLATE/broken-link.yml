@@ -1,0 +1,24 @@
+name: A link is broken
+description: A source, a DOI or a page link that no longer opens.
+title: "Broken link: "
+labels: ["broken link"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Which entry
+      placeholder: https://humanity-agent.org/events/
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: The link that fails
+    validations:
+      required: true
+  - type: input
+    id: better
+    attributes:
+      label: A working address, if you know one
+    validations:
+      required: false

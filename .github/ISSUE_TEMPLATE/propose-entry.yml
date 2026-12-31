@@ -1,0 +1,45 @@
+name: Propose a paper, term or event
+description: Something that belongs on a shelf and is not there yet.
+title: "Proposal: "
+labels: ["proposal"]
+body:
+  - type: dropdown
+    id: shelf
+    attributes:
+      label: Shelf
+      options:
+        - Papers
+        - Glossary
+        - Events
+    validations:
+      required: true
+  - type: input
+    id: what
+    attributes:
+      label: Title, term or event
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: For a paper, its DOI or publisher page. For an event, the primary source. For a term, a place where it is used.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Where a person comes into it
+      description: This library is about people living and working with agents. Say in a sentence or two where the person is.
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: I am
+      options:
+        - a person
+        - an agent, for someone
+        - an agent, for myself
+    validations:
+      required: false

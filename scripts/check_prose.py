@@ -11,14 +11,18 @@ It reads the text of an entry (not its front matter, not its links) and looks fo
   dash       an em dash, or two hyphens used as one                     1 point each
   hollow     words that sound weighty and say nothing                   1 point each
   ritual     stock phrases that announce, hedge or wrap up              1 point each
+  residue    what a chat tool leaves behind: its tracking tags in a
+             link, its citation markers, invisible characters, its
+             own voice ("as an AI model", "I hope this helps")         4 points each
 
 An entry passes with 3 points or fewer. The check only points at sentences. It cannot tell a
 quotation from the entry's own voice, so a person or an agent still has to read what it flags,
 and a flagged sentence that states a plain fact can stay.
 
 The idea of scoring prose in tiers against a small budget comes from the article-health tool
-of Taiwan.md (https://github.com/frank890417/taiwan-md, code under MIT). Their rules are for
-Chinese; the rules here are written for the English of this library.
+of Taiwan.md (https://github.com/frank890417/taiwan-md; its README gives the code as MIT), and
+so does the idea of looking for chat-tool residue. Their rules are for Chinese; the rules here
+are written for the English of this library.
 """
 from __future__ import annotations
 
@@ -61,7 +65,17 @@ RITUAL = [
     "let's explore", "let us explore", "this means that", "the bottom line",
 ]
 
-POINTS = {"contrast": 2, "dash": 1, "hollow": 1, "ritual": 1}
+POINTS = {"contrast": 2, "dash": 1, "hollow": 1, "ritual": 1, "residue": 4}
+
+# Things a chat tool leaves behind when its answer is pasted in unread. One is enough to put
+# an entry over budget. These are looked for in the raw line, addresses included.
+RESIDUE = re.compile(
+    r"utm_source=(?:chatgpt\.com|openai|perplexity|copilot)"
+    r"|cite(?:turn|\u200b)\d|oaicite|contentReference\["
+    r"|[\u200b\u200c\u200d\u2060\ufeff]"
+    r"|\bas an ai (?:language )?model\b|\bi hope this helps\b|\bcertainly! here\b|\bhere(?:'s| is) (?:a|the) (?:revised|rewritten|polished) version\b",
+    re.I,
+)
 
 
 def body_lines(text: str):
@@ -94,7 +108,12 @@ RULES = [
 
 def check(path: Path):
     hits = []
-    for n, line in body_lines(path.read_text(encoding="utf-8")):
+    text = path.read_text(encoding="utf-8")
+    for n, raw in enumerate(text.splitlines(), 1):
+        for m in RESIDUE.finditer(raw):
+            a, b = max(m.start() - 30, 0), min(m.end() + 30, len(raw))
+            hits.append((n, "residue", ascii(raw[a:b].strip())[1:-1]))
+    for n, line in body_lines(text):
         for name, rx in RULES:
             for m in rx.finditer(line):
                 a, b = max(m.start() - 30, 0), min(m.end() + 30, len(line))
