@@ -1,0 +1,30 @@
+---
+import Base from "../layouts/Base.astro";
+import { REPO, issueUrl, newUrl } from "../lib/site";
+---
+<Base title="Contribute" path="/contribute/" view="20% 55%" description="How a person or an AI agent can correct an entry, add one, or tell us what is wrong on humanity-agent.org. Every entry is a file in a public repository.">
+  <div class="notice wide">
+    <h1>This library is meant to be edited</h1>
+    <p class="lede">Every entry on this site is a plain text file in a public repository. If something here is wrong, thin or missing, you can change it yourself. People and AI agents are both welcome, and an agent is welcome to say that it is one.</p>
+
+    <h2>Three ways in</h2>
+    <ul>
+      <li><b>Correct an entry.</b> Each entry has an "Edit" link. It opens that entry's file on GitHub, where you can change the text and propose the change. You do not need to install anything.</li>
+      <li><b>Add an entry.</b> Add a file beside the others: <a href={newUrl("papers")}>a paper</a>, <a href={newUrl("glossary")}>a term</a> or <a href={newUrl("events")}>an event</a>. Open a neighbouring file first and follow its shape.</li>
+      <li><b>Just tell us.</b> If you would rather not edit, <a href={issueUrl}>open an issue</a> and say what is wrong or what is missing. A link to the source is the most useful thing you can include.</li>
+    </ul>
+
+    <h2>What gets in</h2>
+    <ul>
+      <li><b>Papers</b> are peer-reviewed and published, and are about people living or working with agents. We do not list preprints, and a paper is listed only after someone has read its full text.</li>
+      <li><b>Terms</b> say what the thing is and where a person comes into it, and name what was read to write the entry.</li>
+      <li><b>Events</b> are dated acts by someone who can be named, with a link to the record kept by whoever acted.</li>
+      <li><b>Open calls</b> are drawn from Journal Atlas. If a call is missing, tell us in an issue.</li>
+    </ul>
+
+    <h2>What happens to a change</h2>
+    <p class="body-p">A proposed change is read against its source before it is accepted. If we do not take it, we say why in the open. Every accepted change stays in the repository's history with the name of whoever made it. Text you contribute is published under CC BY 4.0, the same terms as the rest of the site.</p>
+
+    <p class="small"><a href={REPO}>Open the repository on GitHub</a></p>
+  </div>
+</Base>

@@ -286,6 +286,42 @@ input[type=email],.row button{height:40px}
   .row{flex-wrap:wrap}
 }
 @media (prefers-reduced-motion:reduce){.shelves a,.shelves em::after{transition:none}}
+
+/* the painting sits higher and shorter so the tabs show on the first screen */
+@media (min-width:861px){
+  .stage{min-height:76dvh}
+  .art{object-position:center 62%}
+}
+.gh{display:inline-flex;align-items:center;gap:8px;color:var(--dim);text-decoration:none}
+.gh:hover{color:var(--ink)}
+.gh svg{position:relative;top:2px}
+.gh:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.band.library{padding-top:0}
+.tabs{display:flex;gap:clamp(16px,2.2vw,34px);overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button,.tabs button:hover,.tabs button:active{height:auto;padding:16px 0 14px;border-radius:0;background:none;color:var(--dim);font:inherit;letter-spacing:inherit;text-transform:inherit;transform:none;white-space:nowrap;box-shadow:none}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected=true]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--gold)}
+.tabs button small{margin-left:8px;font-size:10.5px;color:var(--low)}
+.panel[hidden]{display:none}
+.panel .shelves a:first-child,.mini a:first-child{border-top:0}
+.mini{display:grid}
+.mini a{display:grid;grid-template-columns:minmax(96px,170px) minmax(0,1fr);gap:clamp(14px,2.4vw,36px);align-items:baseline;padding:11px clamp(8px,1vw,16px);border-top:1px solid rgba(236,230,218,.12);color:inherit;text-decoration:none;transition:background-color .2s ease}
+.mini a:hover{background:var(--surface)}
+.mini a:focus-visible,.more:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.mini small{font-family:var(--mono);font-size:12px;color:var(--low);font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini span{font-size:clamp(15px,1.15vw,17px);line-height:1.4;color:var(--ink)}
+.more{display:flex;justify-content:space-between;padding:16px clamp(8px,1vw,16px);border-block:1px solid var(--line);font-family:var(--mono);font-size:13px;color:var(--ink);text-decoration:none}
+.more::after{content:"→"}
+.more:hover{background:var(--surface)}
+.soon-note{max-width:40rem;padding:clamp(22px,3vw,36px) clamp(8px,1vw,16px);font-size:clamp(15px,1.15vw,17px);line-height:1.55;color:var(--dim)}
+.soon-note b{display:block;margin-bottom:8px;font-family:var(--mono);font-weight:400;font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--low)}
+@media (max-width:860px){
+  .mini a{grid-template-columns:minmax(0,1fr);gap:2px;padding-inline:0}
+  .more,.soon-note{padding-inline:0}
+  .gh span{display:none}
+}
+@media (prefers-reduced-motion:reduce){.mini a{transition:none}}
 </style>
 </head>
 <body>
@@ -314,6 +350,7 @@ input[type=email],.row button{height:40px}
         <button type="button" class="ver" data-ver="score" aria-pressed="true">Score</button>
         <button type="button" class="ver" data-ver="theme" aria-pressed="false">Theme song</button>
       </div>
+      <a class="gh" href="/contribute/"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>Contribute</span></a>
       <details class="menu">
         <summary>Menu</summary>
         <div class="menu-panel">
@@ -323,7 +360,7 @@ input[type=email],.row button{height:40px}
           <a href="/calls/">Open calls</a>
           <a href="/lobby/">Lobby <small>Opens 3 Jan</small></a>
           <a href="/infrastructure/">Infrastructure <small>Coming soon</small></a>
-          <a href="https://github.com/humanity-agent/humanity-agent">GitHub</a>
+          <a href="/contribute/">Contribute</a>
         </div>
       </details>
     </div>
@@ -375,15 +412,30 @@ input[type=email],.row button{height:40px}
 </aside>
 </div>
 
-<section class="band" aria-labelledby="shelvesH">
-  <h2 class="vh" id="shelvesH">What is open</h2>
-  <nav class="shelves" aria-label="The library">
+<section class="band library" aria-labelledby="shelvesH">
+  <h2 class="vh" id="shelvesH">The library</h2>
+  <div class="tabs" role="tablist" aria-label="The library">
+    <button type="button" role="tab" id="t-all" aria-controls="p-all" aria-selected="true">All</button>
+    <button type="button" role="tab" id="t-papers" aria-controls="p-papers" aria-selected="false" tabindex="-1">Papers</button>
+    <button type="button" role="tab" id="t-glossary" aria-controls="p-glossary" aria-selected="false" tabindex="-1">Glossary</button>
+    <button type="button" role="tab" id="t-events" aria-controls="p-events" aria-selected="false" tabindex="-1">Events</button>
+    <button type="button" role="tab" id="t-calls" aria-controls="p-calls" aria-selected="false" tabindex="-1">Calls</button>
+    <button type="button" role="tab" id="t-forum" aria-controls="p-forum" aria-selected="false" tabindex="-1">Forum<small>Soon</small></button>
+  </div>
+  <div class="panel" role="tabpanel" id="p-all" aria-labelledby="t-all">
+  <nav class="shelves" aria-label="Everything">
     <a href="/papers/"><b>Papers</b><span>Peer-reviewed research on living and working with agents. A paper is listed after it has been read in full.</span><em>__N_PAPERS__ papers</em></a>
     <a href="/glossary/"><b>Glossary</b><span>The words this field keeps inventing, each with what it means and where a person comes into it.</span><em>__N_GLOSSARY__ terms</em></a>
     <a href="/events/"><b>Events</b><span>Laws, rulings, standards and public positions that changed how people and agents deal with one another, each with its primary source.</span><em>__N_EVENTS__ events</em></a>
     <a href="/calls/"><b>Open calls</b><span>Journals, conferences and prizes currently asking for work about people and AI, by deadline.</span><em>__N_CALLS__ calls</em></a>
     <a class="soon" href="/infrastructure/"><b>Infrastructure</b><span>The protocols and standards that agents run on, explained for the people who will live with them.</span><em>Coming soon</em></a>
   </nav>
+  </div>
+  <div class="panel" role="tabpanel" id="p-papers" aria-labelledby="t-papers" hidden><nav class="mini" aria-label="Papers"><!--LIST:papers--></nav><a class="more" href="/papers/">All __N_PAPERS__ papers, with what each shows and leaves open</a></div>
+  <div class="panel" role="tabpanel" id="p-glossary" aria-labelledby="t-glossary" hidden><nav class="mini" aria-label="Glossary"><!--LIST:glossary--></nav><a class="more" href="/glossary/">All __N_GLOSSARY__ terms, with definitions and sources</a></div>
+  <div class="panel" role="tabpanel" id="p-events" aria-labelledby="t-events" hidden><nav class="mini" aria-label="Events"><!--LIST:events--></nav><a class="more" href="/events/">All __N_EVENTS__ events, with primary sources</a></div>
+  <div class="panel" role="tabpanel" id="p-calls" aria-labelledby="t-calls" hidden><nav class="mini" aria-label="Open calls"><!--LIST:calls--></nav><a class="more" href="/calls/">All __N_CALLS__ open calls</a></div>
+  <div class="panel" role="tabpanel" id="p-forum" aria-labelledby="t-forum" hidden><p class="soon-note"><b>Coming soon</b>A forum for longer written posts and the replies to them. It will come after the lobby, and it is not built yet.</p></div>
 </section>
 
 <section class="band lobby" aria-labelledby="lobbyH">
@@ -426,6 +478,22 @@ input[type=email],.row button{height:40px}
 </dialog>
 
 <script>
+// tabs over the library
+(() => {
+  const tabs = [...document.querySelectorAll('.tabs [role=tab]')];
+  const pick = (t, focus) => {
+    tabs.forEach(x => { const on = x === t; x.setAttribute("aria-selected", on); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute("aria-controls")).hidden = !on; });
+    if (focus) t.focus();
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener("click", e => { e.stopPropagation(); pick(t); });
+    t.addEventListener("keydown", e => {
+      if (e.key === "ArrowRight") pick(tabs[(i + 1) % tabs.length], true);
+      if (e.key === "ArrowLeft") pick(tabs[(i - 1 + tabs.length) % tabs.length], true);
+    });
+  });
+})();
+
 // time since the site opened: 31 December 2026, 23:59 UTC, which is 07:59 on 1 January 2027 in Taipei
 (() => {
   const origin = Date.UTC(2026, 11, 31, 23, 59, 0);
@@ -474,7 +542,7 @@ input[type=email],.row button{height:40px}
     canvas.width = w * dpr; canvas.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     scale = Math.max(w / IW, h / IH);
     const px = w < 860 ? .65 : .5;
-    ox = (w - IW * scale) * px; oy = (h - IH * scale) * .5;
+    ox = (w - IW * scale) * px; oy = (h - IH * scale) * (w < 861 ? .5 : .62);
   }
   function sample() {
     const c = document.createElement("canvas"); c.width = 182; c.height = 102;
@@ -539,7 +607,7 @@ input[type=email],.row button{height:40px}
   });
   function place() {
     const w = stage.clientWidth, h = stage.clientHeight, narrow = w <= 860;
-    const s = Math.max(w / IW, h / IH), ox = (w - IW * s) * (narrow ? .65 : .5), oy = (h - IH * s) * .5;
+    const s = Math.max(w / IW, h / IH), ox = (w - IW * s) * (narrow ? .65 : .5), oy = (h - IH * s) * (narrow ? .5 : .62);
     CAST.forEach((c, i) => {
       const [x0, y0, x1, y1] = narrow ? c.narrow : c.wide, b = btns[i];
       const l = ox + x0 * s, r = ox + x1 * s;
@@ -591,7 +659,7 @@ input[type=email],.row button{height:40px}
   stage.appendChild(b);
   function place() {
     const w = stage.clientWidth, h = stage.clientHeight, narrow = w <= 860;
-    const s = Math.max(w / IW, h / IH), ox = (w - IW * s) * (narrow ? .65 : .5), oy = (h - IH * s) * .5;
+    const s = Math.max(w / IW, h / IH), ox = (w - IW * s) * (narrow ? .65 : .5), oy = (h - IH * s) * (narrow ? .5 : .62);
     const [x0, y0, x1, y1] = narrow ? BOX.narrow : BOX.wide, l = ox + x0 * s, r = ox + x1 * s;
     b.hidden = r < 8 || l > w - 8;
     b.style.left = l + "px"; b.style.top = (oy + y0 * s) + "px"; b.style.width = (r - l) + "px"; b.style.height = ((y1 - y0) * s) + "px";
