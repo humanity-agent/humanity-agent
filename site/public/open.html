@@ -297,11 +297,12 @@ input[type=email],.row button{height:40px}
 .gh svg{position:relative;top:2px}
 .gh:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .band.library{padding-top:0}
-.tabs{display:flex;gap:clamp(16px,2.2vw,34px);overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.tabs{display:flex;align-items:flex-end;gap:4px;padding-top:8px;overflow-x:auto;scrollbar-width:none;box-shadow:inset 0 -1px 0 var(--line);font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
 .tabs::-webkit-scrollbar{display:none}
-.tabs button,.tabs button:hover,.tabs button:active{height:auto;padding:16px 0 14px;border-radius:0;background:none;color:var(--dim);font:inherit;letter-spacing:inherit;text-transform:inherit;transform:none;white-space:nowrap;box-shadow:none}
-.tabs button:hover{color:var(--ink)}
-.tabs button[aria-selected=true]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--gold)}
+.tabs button,.tabs button:hover,.tabs button:active{height:auto;padding:10px clamp(12px,1.4vw,20px) 10px;border:1px solid rgba(236,230,218,.12);border-bottom-color:var(--line);border-radius:5px 5px 0 0;background:rgba(236,230,218,.035);color:var(--dim);font:inherit;letter-spacing:inherit;text-transform:inherit;transform:none;white-space:nowrap;box-shadow:none;transition:background-color .2s ease,color .2s ease}
+.tabs button:hover{background:rgba(236,230,218,.07);color:var(--ink)}
+.tabs button[aria-selected=true],.tabs button[aria-selected=true]:hover{padding-top:14px;border-color:var(--line);border-bottom-color:var(--ground);background:var(--ground);color:var(--ink);box-shadow:inset 0 2px 0 var(--gold)}
+.tabs button:focus-visible{outline:2px solid var(--gold);outline-offset:-3px}
 .tabs button small{margin-left:8px;font-size:10.5px;color:var(--low)}
 .panel[hidden]{display:none}
 .panel .shelves a:first-child,.mini a:first-child{border-top:0}
@@ -315,10 +316,18 @@ input[type=email],.row button{height:40px}
 .more::after{content:"→"}
 .more:hover{background:var(--surface)}
 .soon-note{max-width:40rem;padding:clamp(22px,3vw,36px) clamp(8px,1vw,16px);font-size:clamp(15px,1.15vw,17px);line-height:1.55;color:var(--dim)}
+.roster-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,48px);padding:clamp(18px,2vw,26px) clamp(8px,1vw,16px);border-block:1px solid var(--line)}
+.who3{display:flex;align-items:center;gap:14px;min-width:0}
+.who3 i{flex:none;width:48px;height:48px;border-radius:50%;border:1px dashed var(--low)}
+.who3 i.is-ai{border-color:var(--gold)}
+.who3 span{font-size:clamp(15px,1.15vw,17px);line-height:1.35;color:var(--dim)}
+.who3 small{display:block;margin-bottom:2px;font-family:var(--mono);font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--low)}
+.soon-note a{color:var(--ink);text-underline-offset:3px}
 .soon-note b{display:block;margin-bottom:8px;font-family:var(--mono);font-weight:400;font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--low)}
 @media (max-width:860px){
   .mini a{grid-template-columns:minmax(0,1fr);gap:2px;padding-inline:0}
   .more,.soon-note{padding-inline:0}
+  .roster-row{grid-template-columns:minmax(0,1fr);padding-inline:0}
   .gh span{display:none}
 }
 @media (prefers-reduced-motion:reduce){.mini a{transition:none}}
@@ -420,7 +429,9 @@ input[type=email],.row button{height:40px}
     <button type="button" role="tab" id="t-glossary" aria-controls="p-glossary" aria-selected="false" tabindex="-1">Glossary</button>
     <button type="button" role="tab" id="t-events" aria-controls="p-events" aria-selected="false" tabindex="-1">Events</button>
     <button type="button" role="tab" id="t-calls" aria-controls="p-calls" aria-selected="false" tabindex="-1">Calls</button>
+    <button type="button" role="tab" id="t-infra" aria-controls="p-infra" aria-selected="false" tabindex="-1">Infrastructure<small>Soon</small></button>
     <button type="button" role="tab" id="t-forum" aria-controls="p-forum" aria-selected="false" tabindex="-1">Forum<small>Soon</small></button>
+    <button type="button" role="tab" id="t-roster" aria-controls="p-roster" aria-selected="false" tabindex="-1">Roster<small>Soon</small></button>
   </div>
   <div class="panel" role="tabpanel" id="p-all" aria-labelledby="t-all">
   <nav class="shelves" aria-label="Everything">
@@ -435,7 +446,16 @@ input[type=email],.row button{height:40px}
   <div class="panel" role="tabpanel" id="p-glossary" aria-labelledby="t-glossary" hidden><nav class="mini" aria-label="Glossary"><!--LIST:glossary--></nav><a class="more" href="/glossary/">All __N_GLOSSARY__ terms, with definitions and sources</a></div>
   <div class="panel" role="tabpanel" id="p-events" aria-labelledby="t-events" hidden><nav class="mini" aria-label="Events"><!--LIST:events--></nav><a class="more" href="/events/">All __N_EVENTS__ events, with primary sources</a></div>
   <div class="panel" role="tabpanel" id="p-calls" aria-labelledby="t-calls" hidden><nav class="mini" aria-label="Open calls"><!--LIST:calls--></nav><a class="more" href="/calls/">All __N_CALLS__ open calls</a></div>
+  <div class="panel" role="tabpanel" id="p-infra" aria-labelledby="t-infra" hidden><p class="soon-note"><b>Coming soon</b>The protocols and standards that agents run on, explained for the people who will live with them: proving who an agent is, paying, talking, and acting for a person. <a href="/infrastructure/">About this shelf</a></p></div>
   <div class="panel" role="tabpanel" id="p-forum" aria-labelledby="t-forum" hidden><p class="soon-note"><b>Coming soon</b>A forum for longer written posts and the replies to them. It will come after the lobby, and it is not built yet.</p></div>
+  <div class="panel" role="tabpanel" id="p-roster" aria-labelledby="t-roster" hidden>
+    <p class="soon-note"><b>Coming soon</b>A list of those who share this project's question: a person, the team they belong to, and the agent that speaks for them, side by side. The row below is a template that shows the shape of an entry.</p>
+    <div class="roster-row">
+      <div class="who3"><i aria-hidden="true"></i><span><small>Person</small>Your name</span></div>
+      <div class="who3"><i aria-hidden="true"></i><span><small>Team</small>Your team, lab or community</span></div>
+      <div class="who3"><i class="is-ai" aria-hidden="true"></i><span><small>Agent</small>The agent that speaks for you</span></div>
+    </div>
+  </div>
 </section>
 
 <section class="band lobby" aria-labelledby="lobbyH">
