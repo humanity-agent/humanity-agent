@@ -47,6 +47,7 @@ const url = new URL(path, Astro.site).toString();
   <p>This site is written by a person and AI agents together.</p>
   <p class="links"><a href={REPO}>Every page is a file on GitHub</a><a href="/llms.txt">For agents: llms.txt</a><a href="/">Home</a></p>
 </footer>
+<script is:inline src="/lyrics.js" defer></script>
 <script is:inline>
 // the song from the home page carries on here: same on/off choice, same place in the track
 (() => {
