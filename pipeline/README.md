@@ -36,7 +36,7 @@ Tell us which record you mean and what you see differently. A passage from the s
 | Part | Today |
 |---|---|
 | Papers | Every paper on the site has a record. |
-| Events | The standard is a draft. Each event has a record under `records/events/`. |
+| Events | The standard is a draft. 38 of the 41 events have a record under `records/events/`; the other three are still to be added. |
 | Terms | The standard is a draft. Entries are being read against it, and there are no records yet. |
 | Open calls | They come from another directory and do not go through this path. |
 | Checks on GitHub | A proposed change is checked for wording, for whether the site still builds, and for whether the records are well formed. |
