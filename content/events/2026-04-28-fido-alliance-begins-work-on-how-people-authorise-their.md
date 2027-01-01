@@ -10,3 +10,4 @@ The alliance announced an Agentic Authentication Technical Working Group and wor
 
 - **Why it is on the record:** It aims for an agent to do only what its user approved, without the user handing over passwords.
 - **Primary source:** https://fidoalliance.org/fido-alliance-to-develop-standards-for-trusted-ai-agent-interactions/ (official announcement)
+- **Also opened:** [The alliance's page on the work](https://fidoalliance.org/fido-alliance-agentic-ai/)

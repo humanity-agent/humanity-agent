@@ -10,4 +10,4 @@ The Japan Science and Technology Agency announced ten new research areas for the
 
 - **Why it is on the record:** A national funder made living with AI a subject of basic research in its own right.
 - **Primary source:** https://www.jst.go.jp/pr/info/info1763/index.html (official announcement, in Japanese)
-- **Also opened:** [PRESTO area page, in English](https://www.jst.go.jp/kisoken/presto/en/research_area/area2025-4.html)
+- **Also opened:** [PRESTO area page, in English](https://www.jst.go.jp/kisoken/presto/en/research_area/area2025-4.html); [The bulletin as a PDF](https://www.jst.go.jp/pr/info/info1763/pdf/info1763.pdf)

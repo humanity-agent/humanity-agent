@@ -9,4 +9,5 @@ who: "Cyberspace Administration of China, National Development and Reform Commis
 Three agencies announced opinions on the regulated application and development of agents. The notice says agents are changing how people live and work and how society is governed, and names nineteen typical uses, including in daily life and social governance.
 
 - **Why it is on the record:** A government planned for agents as part of everyday life.
-- **Primary source:** https://www.cac.gov.cn/2026-05/08/c_1779979789472520.htm (official announcement (the full text was not opened))
+- **Primary source:** https://www.cac.gov.cn/2026-05/08/c_1779979789523320.htm (official text)
+- **Also opened:** [The announcement](https://www.cac.gov.cn/2026-05/08/c_1779979789472520.htm)

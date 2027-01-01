@@ -10,3 +10,4 @@ The foundation launched the Agent Auth Working Group. It will write specificatio
 
 - **Why it is on the record:** It makes the link between an agent and its person something others can check.
 - **Primary source:** https://openid.net/announcing-the-agent-auth-aauth-working-group/ (official announcement)
+- **Also opened:** [Working group charter](https://openid.net/wg/aauth/charter/)
