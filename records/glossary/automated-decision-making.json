@@ -1,0 +1,45 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "automated-decision-making",
+  "citation": "Automated decision-making.",
+  "link": "https://gdpr-info.eu/art-22-gdpr/",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests not listing",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "TX1"
+  ],
+  "questions": [
+    {
+      "id": "S1",
+      "held": "1",
+      "because": "The search material was empty. A new search found a work applying the same rules to AI agents, and the 2026 resolution of privacy authorities on AI agents uses the term."
+    }
+  ],
+  "reason": "The term comes from data protection law, where it protects a person from decisions made about them by machine alone. Privacy authorities now apply it to AI agents.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Automated decision-making",
+    "status": "established",
+    "used_by_others": "not checked"
+  }
+}

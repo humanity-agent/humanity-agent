@@ -1,0 +1,45 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "human-in-command",
+  "citation": "Human-in-command.",
+  "link": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=60419",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1",
+    "TS1"
+  ],
+  "questions": [
+    {
+      "id": "TN2",
+      "held": "no",
+      "because": "The guidelines define it beside two other forms of oversight."
+    }
+  ],
+  "reason": "The guidelines of a European Union expert group define the term, and it keeps with a person the choice of whether a system is used at all.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Human-in-command",
+    "status": "established",
+    "used_by_others": "found"
+  }
+}

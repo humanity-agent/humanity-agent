@@ -1,0 +1,44 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "man-computer-symbiosis",
+  "citation": "Man-computer symbiosis.",
+  "link": "https://groups.csail.mit.edu/medg/people/psz/Licklider.html",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1"
+  ],
+  "questions": [
+    {
+      "id": "TN2",
+      "held": "no",
+      "because": "The paper that coined a term cannot show whether it later became settled. Other works use it."
+    }
+  ],
+  "reason": "The source is the 1960 paper that coined the term. It is an early picture of people and machines as partners.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Man-computer symbiosis",
+    "status": "established",
+    "used_by_others": "found"
+  }
+}

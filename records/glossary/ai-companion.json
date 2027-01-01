@@ -1,0 +1,44 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "ai-companion",
+  "citation": "AI companion.",
+  "link": "https://law.justia.com/codes/new-york/gbs/article-47/1700/",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "New York General Business Law section 1700 and California SB 243, definitions, in the stored text the readers used",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1",
+    "TX2"
+  ],
+  "questions": [],
+  "reason": "The term is defined in law, and the person is in the relationship the law describes.",
+  "entry_limits": {
+    "must_not_repeat": "That a law firm's summary is the source.",
+    "checked": "On 2027-01-01 the entry links to the two statutes."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "AI companion",
+    "status": "established",
+    "used_by_others": "not checked"
+  }
+}

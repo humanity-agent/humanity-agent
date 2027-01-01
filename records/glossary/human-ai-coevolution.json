@@ -1,0 +1,48 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "human-ai-coevolution",
+  "citation": "Human-AI coevolution.",
+  "link": "https://doi.org/10.1016/j.artint.2024.104244",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests not listing",
+    "suggests not listing",
+    "suggests not listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1",
+    "TS1"
+  ],
+  "questions": [
+    {
+      "id": "TX1",
+      "held": "pass",
+      "because": "The readers saw an arXiv label. The paper was published in Artificial Intelligence, volume 339, and they read the authors' copy of it."
+    }
+  ],
+  "reason": "The paper is published in a peer-reviewed journal and has the term as its title. The readings used the authors' copy, and the entry says so.",
+  "entry_limits": {
+    "must_not_repeat": null,
+    "checked": "On 2027-01-01 the entry says that the authors' copy on arXiv was read."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Human-AI coevolution",
+    "status": "emerging",
+    "used_by_others": "not checked"
+  }
+}

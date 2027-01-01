@@ -3,7 +3,7 @@ title: "Agent reputation"
 group: "Identity and trust"
 groupOrder: 2
 order: 11
-status: "contested"
+status: "emerging"
 variants: "reputation registry; on-chain agent reputation"
 ---
 

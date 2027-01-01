@@ -18,12 +18,12 @@ The library asks how people and AI agents can live alongside each other, seen fr
 ## What a record can say
 
 - **listed**: it is on the site.
-- **wait**: something is missing, and the record says what. A few papers marked this way were already on the site before this process existed. They stay up while we look for the missing piece.
+- **wait**: something is missing, and the record says what. A few entries marked this way were already on the site before this process existed. They stay up while we look for the missing piece.
 - **not_listed**: we read it and decided it falls outside the shelf or does not meet the standard. The reason is given.
 
-Papers we did not list are recorded here in the repository and are not shown on the website. Such a record is about this shelf on that day. It is not a review of the work.
+Entries we did not list are recorded here in the repository and are not shown on the website. Such a record is about this shelf on that day. It is not a review of the work.
 
-The records are in [`records/papers/`](../records/papers/) and [`records/events/`](../records/events/). They leave out the source texts, which belong to their authors and publishers.
+The records are in [`records/papers/`](../records/papers/), [`records/events/`](../records/events/) and [`records/glossary/`](../records/glossary/). They leave out the source texts, which belong to their authors and publishers.
 
 ## If you see it differently
 
@@ -37,7 +37,7 @@ Tell us which record you mean and what you see differently. A passage from the s
 |---|---|
 | Papers | Every paper on the site has a record. |
 | Events | The standard is a draft. Every event on the site has a record. |
-| Terms | The standard is a draft. Entries are being read against it, and there are no records yet. |
+| Terms | The standard is a draft. 55 of the 56 terms on the site have a record, and the last is still to be added. Two are marked wait, and one term we took down has a record too. |
 | Open calls | They come from another directory and do not go through this path. |
 | Checks on GitHub | A proposed change is checked for wording, for whether the site still builds, and for whether the records are well formed. |
 | Trial on GitHub | A maintainer can start a run that looks up the public record of one paper. It changes nothing. |

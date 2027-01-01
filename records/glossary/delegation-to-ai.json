@@ -1,0 +1,44 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "delegation-to-ai",
+  "citation": "Delegation (to AI).",
+  "link": "https://doi.org/10.1038/s41586-025-09505-x",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Nature, 2025, stored text the readers used, opening section",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1",
+    "TS1"
+  ],
+  "questions": [],
+  "reason": "A peer-reviewed article studies what people do when they hand a task to an AI system. All three readings suggested listing it.",
+  "entry_limits": {
+    "must_not_repeat": "That the Nature article describes delegation as a series of decisions about roles, limits and accountability.",
+    "checked": "On 2027-01-01 the entry credits that description to the preprint."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Delegation (to AI)",
+    "status": "emerging",
+    "used_by_others": "not checked"
+  }
+}

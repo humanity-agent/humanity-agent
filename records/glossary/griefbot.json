@@ -1,0 +1,50 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "griefbot",
+  "citation": "Griefbot.",
+  "link": "https://doi.org/10.1007/s13347-024-00744-w",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Hollanek and Nowaczyk-Basinska, Philosophy and Technology, 2024, stored text the readers used",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1",
+    "TX2"
+  ],
+  "questions": [
+    {
+      "id": "TX2",
+      "held": "pass",
+      "because": "A new search on 2027-01-01 found works by other authors that use the term."
+    }
+  ],
+  "reason": "A peer-reviewed article has these systems as its subject and looks at both the person who died and the people left behind.",
+  "entry_limits": {
+    "must_not_repeat": null,
+    "checked": "On 2027-01-01 the entry links to the journal article in place of the news page."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Griefbot",
+    "status": "emerging",
+    "used_by_others": "found"
+  }
+}

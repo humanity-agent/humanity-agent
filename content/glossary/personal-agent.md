@@ -3,12 +3,13 @@ title: "Personal agent"
 group: "Foundations"
 groupOrder: 1
 order: 3
-status: "established"
-variants: "advanced AI assistant; personal AI agent"
+status: "emerging"
+variants: "personal AI assistant; personal AI agent; advanced AI assistant"
 ---
 
-An AI agent with a natural-language interface that plans and carries out actions for one user, across one or more areas of life. It is meant to act in line with what that user expects.
+An AI agent that plans and carries out actions for one person, in line with what that person expects. People usually give it instructions in everyday language.
 
-- **Where a person comes in:** The person is the user it acts for and whose expectations it is measured against.
-- **Source:** [Living with AI personal assistant: an ethical appraisal](https://doi.org/10.1007/s00146-023-01776-0) (journal article: AI & Society, 2023; only the title and journal record could be read)
-- **Preprint behind the definition:** [The Ethics of Advanced AI Assistants](https://arxiv.org/abs/2404.16244) (preprint, not a peer-reviewed version)
+- **Where a person comes in:** The person is the user it acts for.
+- **Source:** [Is Meaningful Human Control Over Personalised AI Assistants Possible?](https://doi.org/10.1007/s13347-025-00976-4) (journal article: Philosophy & Technology, 2025; abstract and opening sections read)
+- **Also opened:** [Agentic AI and consumers](https://www.gov.uk/government/publications/agentic-ai-and-consumers/agentic-ai-and-consumers) (report by a public authority, UK Competition and Markets Authority, updated 30 October 2026); [Protecting people and businesses in an agentic economy](https://www.drcf.org.uk/siteassets/drcf/pdf-files/drcf-joint-statement-protecting-people-and-businesses-in-and-agentic-economy3.pdf) (joint statement by four UK regulators, 30 October 2026)
+- **Also named in the field:** [The Ethics of Advanced AI Assistants](https://arxiv.org/abs/2404.16244) (preprint, not a peer-reviewed version)

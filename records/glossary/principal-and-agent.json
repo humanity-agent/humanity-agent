@@ -1,0 +1,50 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "principal-and-agent",
+  "citation": "Principal and agent.",
+  "link": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CIV&division=3.&title=9.&part=4.&chapter=1.&article=1.",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests not listing",
+    "suggests not listing",
+    "suggests not listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "California Civil Code sections 2295 to 2300, stored text the readers used",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "TX1",
+    "TX2"
+  ],
+  "questions": [
+    {
+      "id": "S1",
+      "held": "1",
+      "because": "The search material missed the field. A new search found articles from 2026 that apply the relation to AI agents."
+    }
+  ],
+  "reason": "The law has long had words for one party acting for another, and they are now being applied to AI agents. The entry says that the source does not settle whether software can be an agent in this sense.",
+  "entry_limits": {
+    "must_not_repeat": "That software is an agent in this legal sense.",
+    "checked": "On 2027-01-01 the entry says that the source leaves this open."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Principal and agent",
+    "status": "established",
+    "used_by_others": "not checked"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "electronic-agent",
+  "citation": "Electronic agent.",
+  "link": "https://www.law.cornell.edu/uscode/text/15/7006",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S1",
+    "TX1",
+    "TS1"
+  ],
+  "questions": [
+    {
+      "id": "S2",
+      "held": "1",
+      "because": "The person appears in the test the law sets: whether anyone reviews or acts at the time."
+    },
+    {
+      "id": "TN2",
+      "held": "no",
+      "because": "A definition in federal law supports established."
+    }
+  ],
+  "reason": "Federal law in the United States has defined the term since 2000. It is an early legal answer to software that acts without a person looking on.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Electronic agent",
+    "status": "established",
+    "used_by_others": "found"
+  }
+}

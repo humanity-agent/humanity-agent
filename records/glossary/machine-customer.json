@@ -1,0 +1,55 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "machine-customer",
+  "citation": "Machine customer.",
+  "link": "https://doi.org/10.1017/glj.2026.10188",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Busch, Consumer Law for AI Agents, German Law Journal 26 (2025), page 1370",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1",
+    "TX2"
+  ],
+  "questions": [
+    {
+      "id": "S3",
+      "held": "2",
+      "because": "The new source asks what happens to consumer protection when a machine is the one buying."
+    },
+    {
+      "id": "TX1",
+      "held": "pass",
+      "because": "The trade press article is replaced by a peer-reviewed article."
+    }
+  ],
+  "reason": "A peer-reviewed law article takes up the term and asks what it means for the consumer. The wording of the definition remains Gartner's, and the entry says so.",
+  "entry_limits": {
+    "must_not_repeat": "That the definition is the article's own.",
+    "checked": "On 2027-01-01 the entry credits the wording to Gartner and links to where it appears."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Machine customer",
+    "status": "emerging",
+    "used_by_others": "found"
+  }
+}

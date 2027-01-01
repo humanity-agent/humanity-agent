@@ -1,0 +1,57 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "principal-hierarchy",
+  "citation": "Principal hierarchy.",
+  "link": "https://www.anthropic.com/constitution",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "suggests not listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S2",
+    "TX1",
+    "TS1"
+  ],
+  "questions": [
+    {
+      "id": "TX1",
+      "held": "pass",
+      "because": "It is the company's page, and it is also the policy text that defines the term."
+    },
+    {
+      "id": "TS1",
+      "held": "yes",
+      "because": "Two readers quoted the sentence that explains it."
+    },
+    {
+      "id": "TN2",
+      "held": "no",
+      "because": "The entry claims only that the term is emerging."
+    }
+  ],
+  "reason": "The term says whose instructions an AI follows and in what order, so it tells a user that they are one voice among several. It comes from one company, and use by others is so far seen only in a preprint.",
+  "entry_limits": {
+    "must_not_repeat": "That other companies use the term.",
+    "checked": "On 2027-01-01 the entry ties it to Anthropic's document."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Principal hierarchy",
+    "status": "emerging",
+    "used_by_others": "only in preprints"
+  }
+}

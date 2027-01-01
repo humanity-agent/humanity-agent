@@ -1,0 +1,52 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "contextual-integrity",
+  "citation": "Contextual integrity.",
+  "link": "https://digitalcommons.law.uw.edu/wlr/vol79/iss1/10/",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S2",
+    "TX1",
+    "TX2"
+  ],
+  "questions": [
+    {
+      "id": "S1",
+      "held": "1",
+      "because": "It is a general idea about privacy that is now applied to agents."
+    },
+    {
+      "id": "TN2",
+      "held": "no",
+      "because": "The paper that coined a term cannot show whether it later became settled. Later works cite and apply it."
+    }
+  ],
+  "reason": "The source is the paper that coined the term. It gives a person a way to ask whether an agent should pass on what it was told.",
+  "entry_limits": {
+    "must_not_repeat": null,
+    "checked": "On 2027-01-01 the entry says that only the abstract page was read."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Contextual integrity",
+    "status": "established",
+    "used_by_others": "found"
+  }
+}

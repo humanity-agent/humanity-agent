@@ -1,0 +1,48 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "moral-crumple-zone",
+  "citation": "Moral crumple zone.",
+  "link": "https://estsjournal.org/index.php/ests/article/view/260",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1",
+    "TX2"
+  ],
+  "questions": [
+    {
+      "id": "TN2",
+      "held": "no",
+      "because": "The paper that set out the term cannot show whether it later became settled. Later work uses it."
+    }
+  ],
+  "reason": "The term names what happens to the person who is blamed for a system they could hardly control. The source is the published paper that set it out.",
+  "entry_limits": {
+    "must_not_repeat": null,
+    "checked": "On 2027-01-01 the entry says that the article page with the abstract was read."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Moral crumple zone",
+    "status": "established",
+    "used_by_others": "not checked"
+  }
+}

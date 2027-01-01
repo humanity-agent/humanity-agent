@@ -1,0 +1,47 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "agent-infrastructure",
+  "citation": "Agent infrastructure.",
+  "link": "https://arxiv.org/abs/2501.10114",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1"
+  ],
+  "questions": [
+    {
+      "id": "TX2",
+      "held": "unverified",
+      "because": "The program counted the source itself as an independent use. The other work it found means something else by the words."
+    }
+  ],
+  "reason": "The source names and describes the systems outside an agent that let an action be traced to a user or another responsible party. We have not yet found other authors using the term in this sense, so the entry calls it emerging and mentions the other sense.",
+  "entry_limits": {
+    "must_not_repeat": "That the term has one settled meaning.",
+    "checked": "On 2027-01-01 the entry says that others use the same words for the software around a model."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Agent infrastructure",
+    "status": "emerging",
+    "used_by_others": "none found"
+  }
+}

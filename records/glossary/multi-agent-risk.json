@@ -1,0 +1,48 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "multi-agent-risk",
+  "citation": "Multi-agent risk.",
+  "link": "https://doi.org/10.3390/ai7080298",
+  "result": "wait",
+  "decided_by": "Claude",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "suggests not listing",
+    "suggests not listing",
+    "suggests not listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Agentic AI Safety: A Structured Review of Open Problems and Their Regulatory Anchoring, AI 7(8), 298, 2026, section on multi-agent safety; Model AI Governance Framework for Agentic AI, version 1.5, pages 11 and 12",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui",
+    "Claude"
+  ],
+  "rests_on": [
+    "TX1"
+  ],
+  "questions": [
+    {
+      "id": "TX1",
+      "held": "unverified",
+      "because": "A peer-reviewed review uses the term in this sense in one section. Whether a section is enough is for the maintainer to decide."
+    }
+  ],
+  "reason": "One public body's wording is not enough to settle a term. A peer-reviewed review uses the term in this sense, in one section and not as its main subject. The work that defines it is a preprint.",
+  "entry_limits": {
+    "must_not_repeat": "That the review has the term as its main subject.",
+    "checked": "On 2027-01-01 the entry names the review and says which section was read."
+  },
+  "waits_for": "The maintainer's decision on whether a peer-reviewed article that treats the term in one section is enough, or a journal article that has the term as its main subject.",
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Multi-agent risk",
+    "status": "emerging",
+    "used_by_others": "not checked"
+  }
+}

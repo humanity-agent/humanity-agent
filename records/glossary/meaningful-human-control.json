@@ -1,0 +1,45 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "meaningful-human-control",
+  "citation": "Meaningful human control.",
+  "link": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00015/full",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1",
+    "TX2"
+  ],
+  "questions": [
+    {
+      "id": "TN2",
+      "held": "no",
+      "because": "The source sets out to give the principle a content because its meaning was unsettled."
+    }
+  ],
+  "reason": "The principle asks that people stay in control of important decisions and answerable for them. All three readings suggested listing it.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Meaningful human control",
+    "status": "contested",
+    "used_by_others": "not checked"
+  }
+}

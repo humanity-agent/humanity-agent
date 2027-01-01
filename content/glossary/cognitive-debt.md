@@ -3,7 +3,7 @@ title: "Cognitive debt"
 group: "Work and thinking"
 groupOrder: 9
 order: 57
-status: "contested"
+status: "emerging"
 variants: "none found"
 ---
 

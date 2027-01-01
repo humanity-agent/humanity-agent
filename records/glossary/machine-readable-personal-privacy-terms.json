@@ -1,0 +1,52 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "machine-readable-personal-privacy-terms",
+  "citation": "Machine-readable personal privacy terms.",
+  "link": "https://standards.ieee.org/ieee/7012/7192/",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1"
+  ],
+  "questions": [
+    {
+      "id": "TX2",
+      "held": "pass",
+      "because": "The source is a published IEEE standard with the term in its title. The search for other uses worked and found none."
+    },
+    {
+      "id": "TS1",
+      "held": "no",
+      "because": "Only the public summary page was available."
+    }
+  ],
+  "reason": "A published standard lets a person put their own privacy terms first. We found no other works using the term yet, and the entry calls it emerging.",
+  "entry_limits": {
+    "must_not_repeat": "That the text of the standard was read.",
+    "checked": "On 2027-01-01 the entry says that the public summary page was read."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Machine-readable personal privacy terms",
+    "status": "emerging",
+    "used_by_others": "none found"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "agentic-commerce",
+  "citation": "Agentic commerce.",
+  "link": "https://doi.org/10.1017/glj.2026.10188",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Busch, Consumer Law for AI Agents, German Law Journal 26 (2025), pages 1367 to 1371; UK Competition and Markets Authority, Agentic AI and consumers, updated 30 October 2026",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S2",
+    "TX1",
+    "TX2"
+  ],
+  "questions": [
+    {
+      "id": "S2",
+      "held": "2",
+      "because": "In the new source the consumer who delegates the purchase is the subject."
+    },
+    {
+      "id": "TX1",
+      "held": "pass",
+      "because": "The source read before was a page in a code repository. It is replaced by a peer-reviewed article."
+    }
+  ],
+  "reason": "The earlier source did not define the term. The entry now rests on a peer-reviewed article on consumer law for AI agents, with a description by a public authority beside it.",
+  "entry_limits": {
+    "must_not_repeat": "That a company's own page defines the term.",
+    "checked": "On 2027-01-01 the entry names the journal article as its source."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Agentic commerce",
+    "status": "emerging",
+    "used_by_others": "not checked"
+  }
+}

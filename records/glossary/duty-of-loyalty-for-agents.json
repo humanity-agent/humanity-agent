@@ -1,0 +1,60 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "duty-of-loyalty-for-agents",
+  "citation": "Duty of loyalty (for agents).",
+  "link": "https://doi.org/10.1109/TTS.2020.3013490",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Aguirre and others, AI Loyalty, IEEE Transactions on Technology and Society 1(3), 2020, abstract, and pages 1 to 6 of the authors' copy on arXiv (2003.11157)",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "TX1"
+  ],
+  "questions": [
+    {
+      "id": "S1",
+      "held": "2",
+      "because": "The new source is about AI systems that serve a user."
+    },
+    {
+      "id": "TX1",
+      "held": "pass",
+      "because": "The initiative's own page is replaced by a peer-reviewed article about the idea."
+    },
+    {
+      "id": "TX3",
+      "held": "unverified",
+      "because": "The program had matched a company law article and work on control systems."
+    }
+  ],
+  "reason": "The idea that an agent owes loyalty to the person it serves is the subject of a peer-reviewed article, which calls it AI loyalty. The entry now rests on that article.",
+  "entry_limits": {
+    "must_not_repeat": "That the law already places this duty on AI agents.",
+    "checked": "On 2027-01-01 the entry calls it an idea and lists AI loyalty as another name."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Duty of loyalty (for agents)",
+    "status": "emerging",
+    "used_by_others": "found"
+  }
+}

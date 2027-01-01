@@ -1,0 +1,49 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "ai-legal-personhood",
+  "citation": "AI legal personhood.",
+  "link": "https://www.cambridge.org/core/journals/international-and-comparative-law-quarterly/article/artificial-intelligence-and-the-limits-of-legal-personality/1859C6E12F75046309C60C150AB31A29",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S3",
+    "TX1",
+    "TX2"
+  ],
+  "questions": [
+    {
+      "id": "S2",
+      "held": "1",
+      "because": "The question is the standing of the AI. People come in through who answers for it."
+    },
+    {
+      "id": "TS1",
+      "held": "yes",
+      "because": "Two readers quoted the source's own account of what the term means."
+    }
+  ],
+  "reason": "A peer-reviewed law article has the question as its subject. Whether an AI can hold rights and duties decides whom a person can hold to account.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "AI legal personhood",
+    "status": "contested",
+    "used_by_others": "not checked"
+  }
+}

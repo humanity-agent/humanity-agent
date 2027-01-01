@@ -1,0 +1,44 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "agentic-web",
+  "citation": "Agentic web.",
+  "link": "https://doi.org/10.3390/fi18030171",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S1",
+    "TX1",
+    "TX2"
+  ],
+  "questions": [
+    {
+      "id": "TX2",
+      "held": "pass",
+      "because": "The automatic search had failed. A new search on 2027-01-01 found works by other authors with the term in their titles."
+    }
+  ],
+  "reason": "A peer-reviewed survey has the term as its subject, and other authors use it. People appear mainly as those whom the agents act for.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Agentic web",
+    "status": "emerging",
+    "used_by_others": "found"
+  }
+}

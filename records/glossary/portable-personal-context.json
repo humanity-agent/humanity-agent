@@ -1,0 +1,65 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "portable-personal-context",
+  "citation": "Portable personal context.",
+  "link": "https://proceedings.mlr.press/v306/shah26f.html",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Shah and others, Robust AI Personalization Will Require a Human Context Protocol, ICML 2026, PMLR 306, pages 1 to 4",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1",
+    "TS1"
+  ],
+  "questions": [
+    {
+      "id": "TX1",
+      "held": "pass",
+      "because": "The draft in a code repository is replaced by a paper in the proceedings of a peer-reviewed conference."
+    },
+    {
+      "id": "TS1",
+      "held": "yes",
+      "because": "The paper says what the protocol is."
+    },
+    {
+      "id": "TS2",
+      "held": "yes",
+      "because": "The protocol is the paper's subject."
+    },
+    {
+      "id": "TS5",
+      "held": "yes",
+      "because": "The passage was read in the paper."
+    }
+  ],
+  "reason": "The paper is about a record of a person's preferences that they control and can carry between AI services. The title of the entry is our own description, and the entry says so.",
+  "entry_limits": {
+    "must_not_repeat": "That portable personal context is the authors' term.",
+    "checked": "On 2027-01-01 the entry says that the authors call it the Human Context Protocol."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Portable personal context",
+    "status": "emerging",
+    "used_by_others": "none found"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "human-oversight",
+  "citation": "Human oversight.",
+  "link": "https://artificialintelligenceact.eu/article/14/",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1"
+  ],
+  "questions": [
+    {
+      "id": "TN2",
+      "held": "no",
+      "because": "The source treats the term as settled usage."
+    }
+  ],
+  "reason": "The term is about the people who must be able to watch and stop a system. All three readings suggested listing it.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Human oversight",
+    "status": "established",
+    "used_by_others": "found"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "agent-reputation",
+  "citation": "Agent reputation.",
+  "link": "https://eips.ethereum.org/EIPS/eip-8004",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests not listing",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S3",
+    "TX1"
+  ],
+  "questions": [
+    {
+      "id": "S2",
+      "held": "1",
+      "because": "People can leave feedback and consult it, but the text is mainly about registries."
+    },
+    {
+      "id": "TX1",
+      "held": "pass",
+      "because": "It is the text of a specification. Its draft status is stated in the entry."
+    },
+    {
+      "id": "TX3",
+      "held": "unverified",
+      "because": "The field works the program found include one about agents in professional hockey."
+    },
+    {
+      "id": "TS2",
+      "held": "no",
+      "because": "Reputation is one of three registries in the proposal."
+    },
+    {
+      "id": "TN2",
+      "held": "yes",
+      "because": "No sentence in the source disputes the term, so contested was too strong."
+    }
+  ],
+  "reason": "The draft specification sets out a shared registry of feedback about agents, which a person could use to judge an agent they do not know. The term is new, and the entry now calls it emerging.",
+  "entry_limits": {
+    "must_not_repeat": "That ERC-8004 is a finished standard.",
+    "checked": "On 2027-01-01 the entry says that ERC-8004 proposes the registry and labels it a draft specification."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Agent reputation",
+    "status": "emerging",
+    "used_by_others": "not checked"
+  }
+}

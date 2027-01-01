@@ -1,0 +1,47 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "ai-psychosis",
+  "citation": "AI psychosis.",
+  "link": "https://doi.org/10.1007/s13347-026-01034-3",
+  "result": "listed",
+  "decided_by": "maintainer",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1"
+  ],
+  "questions": [
+    {
+      "id": "TX2",
+      "held": "pass",
+      "because": "A new search on 2027-01-01 found works by other authors that use the term."
+    }
+  ],
+  "reason": "The maintainer decided on 29 December 2026 to list the term and mark it contested. The source itself notes a discussion about whether the term is appropriate.",
+  "entry_limits": {
+    "must_not_repeat": "That this is an accepted diagnosis.",
+    "checked": "On 2027-01-01 the entry is marked contested."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "AI psychosis",
+    "status": "contested",
+    "used_by_others": "found"
+  }
+}

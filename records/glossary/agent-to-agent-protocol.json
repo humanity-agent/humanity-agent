@@ -1,0 +1,59 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "agent-to-agent-protocol",
+  "citation": "Agent-to-agent protocol.",
+  "link": "https://a2a-protocol.org/latest/specification/",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S3",
+    "TX1",
+    "TX2"
+  ],
+  "questions": [
+    {
+      "id": "TX2",
+      "held": "pass",
+      "because": "Singapore's governance framework for AI agents, page 7, describes A2A as a standard for agents to communicate with each other."
+    },
+    {
+      "id": "TS1",
+      "held": "yes",
+      "because": "The specification says what the protocol is for."
+    },
+    {
+      "id": "TS2",
+      "held": "yes",
+      "because": "It is the specification itself."
+    },
+    {
+      "id": "TN2",
+      "held": "no",
+      "because": "A published version 1 and use by a public body support established."
+    }
+  ],
+  "reason": "The source is the specification of a protocol by which agents from different makers work together. People are present as those the agents act for, and the entry says so.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Agent-to-agent protocol",
+    "status": "established",
+    "used_by_others": "found"
+  }
+}

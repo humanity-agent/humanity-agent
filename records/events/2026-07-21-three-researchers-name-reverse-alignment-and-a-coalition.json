@@ -1,0 +1,45 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-07-21-three-researchers-name-reverse-alignment-and-a-coalition",
+  "citation": "E. Glen Weyl, James Evans and Chris White, with the 23-member Sociotechnical Grand Challenges Coalition. A coalition names \"reverse alignment\": preparing society for AI. 2026-07-21.",
+  "link": "https://www.noemamag.com/what-humanity-needs-to-flourish-in-the-next-decade",
+  "result": "listed",
+  "decided_by": "maintainer",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "What Humanity Needs To Flourish In The Next Decade, Noema, 21 July 2026, full text; RadicalxChange article of 10 September 2026",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "questions": [],
+  "reason": "A named group published a dated position on how institutions and skills should be prepared for life with AI. The event is the publication. We found no dated record of when the coalition was founded.",
+  "entry_limits": {
+    "must_not_repeat": "That the coalition was founded on 21 July 2026.",
+    "checked": "On 2027-01-01 the entry says that we found no dated record of the founding."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": {
+      "on": "2027-04-01",
+      "for": "A dated record of when the coalition was founded"
+    }
+  }
+}

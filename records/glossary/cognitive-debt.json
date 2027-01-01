@@ -1,0 +1,49 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "cognitive-debt",
+  "citation": "Cognitive debt.",
+  "link": "https://doi.org/10.3389/frai.2026.1935001",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Frontiers in Artificial Intelligence, 2026, stored text the readers used",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1"
+  ],
+  "questions": [
+    {
+      "id": "TN2",
+      "held": "yes",
+      "because": "The source treats the term as new and untested, which is emerging. Contested was too strong."
+    }
+  ],
+  "reason": "A peer-reviewed article has the term as its subject, and the cost it describes falls on the person. The source calls it a hypothesis, and the entry now calls the term emerging.",
+  "entry_limits": {
+    "must_not_repeat": "That cognitive debt has been shown to exist.",
+    "checked": "On 2027-01-01 the entry calls it a proposed cost and gives the size of the study."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Cognitive debt",
+    "status": "emerging",
+    "used_by_others": "not checked"
+  }
+}

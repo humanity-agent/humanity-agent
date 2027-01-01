@@ -1,0 +1,39 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "responsibility-gap",
+  "citation": "Responsibility gap.",
+  "link": "https://d-nb.info/1241162026/34",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1",
+    "TX2"
+  ],
+  "questions": [],
+  "reason": "The term asks who answers to a person when a machine acts and no one seems responsible. All three readings suggested listing it.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Responsibility gap",
+    "status": "contested",
+    "used_by_others": "found"
+  }
+}

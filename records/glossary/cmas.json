@@ -1,0 +1,51 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "cmas",
+  "citation": "cMAS.",
+  "link": "https://doi.org/10.1109/jas.2026.126113",
+  "result": "listed",
+  "decided_by": "maintainer",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests not listing",
+    "suggests not listing",
+    "suggests not listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S1",
+    "TX1"
+  ],
+  "questions": [
+    {
+      "id": "TS1",
+      "held": "no",
+      "because": "Only the abstract and the opening were available."
+    },
+    {
+      "id": "TS3",
+      "held": "no",
+      "because": "The source does not say where a person comes in. The entry answers this from two other works."
+    }
+  ],
+  "reason": "The maintainer decided to list this term. All three readings suggested leaving it out, because the source gives no role to a person. The entry keeps it as background and says that usage differs on whether people count as agents.",
+  "entry_limits": {
+    "must_not_repeat": "That the field agrees on where people come in.",
+    "checked": "On 2027-01-01 the entry says that usage varies and names a work for each view."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "cMAS",
+    "status": "established",
+    "used_by_others": "found"
+  }
+}

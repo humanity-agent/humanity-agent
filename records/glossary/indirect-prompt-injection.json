@@ -1,0 +1,50 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "indirect-prompt-injection",
+  "citation": "Indirect prompt injection.",
+  "link": "https://doi.org/10.1007/s00521-026-12266-x",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S1",
+    "S3",
+    "TX1",
+    "TX2"
+  ],
+  "questions": [
+    {
+      "id": "S2",
+      "held": "1",
+      "because": "The user is affected, but the source looks mainly at the attack."
+    },
+    {
+      "id": "S3",
+      "held": "1",
+      "because": "Same reason as S2."
+    }
+  ],
+  "reason": "The term explains how someone else's text can turn a person's own agent against them. A peer-reviewed article has it as its subject.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Indirect prompt injection",
+    "status": "established",
+    "used_by_others": "found"
+  }
+}

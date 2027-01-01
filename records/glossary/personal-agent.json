@@ -1,0 +1,55 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "personal-agent",
+  "citation": "Personal agent.",
+  "link": "https://doi.org/10.1007/s13347-025-00976-4",
+  "result": "wait",
+  "decided_by": "Claude",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Is Meaningful Human Control Over Personalised AI Assistants Possible?, Philosophy & Technology, 2025, abstract and opening sections",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui",
+    "Claude"
+  ],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1"
+  ],
+  "questions": [
+    {
+      "id": "TX1",
+      "held": "pass",
+      "because": "The readings were of the earlier source, a regulator's report. The entry now rests on a journal article and takes the name that article uses."
+    },
+    {
+      "id": "TX2",
+      "held": "pass",
+      "because": "Other authors have published a journal article on personal AI agents, and UK regulators use that name too."
+    }
+  ],
+  "reason": "A journal article has personal AI assistants as its main subject and defines them as agents acting for one user. The entry keeps the title Personal agent and lists the article's name under other names.",
+  "entry_limits": {
+    "must_not_repeat": "That the article uses the words personal agent.",
+    "checked": "On 2027-01-01 the entry lists personal AI assistant, the name the article uses, under other names."
+  },
+  "waits_for": "The maintainer's decision on whether to rename the entry Personal AI assistant, the name the journal article uses.",
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Personal agent",
+    "status": "emerging",
+    "used_by_others": "found"
+  }
+}

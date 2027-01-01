@@ -1,0 +1,45 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "cognitive-offloading",
+  "citation": "Cognitive offloading.",
+  "link": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1645237/full",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests not listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1",
+    "TX2"
+  ],
+  "questions": [
+    {
+      "id": "TX1",
+      "held": "pass",
+      "because": "It is an opinion article in a journal, and the page names the editor and the reviewers."
+    }
+  ],
+  "reason": "The term is about what a person hands to a tool and what that does to them. The source is a reviewed opinion article, and the entry says what kind of article it is.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Cognitive offloading",
+    "status": "established",
+    "used_by_others": "found"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "human-alternative",
+  "citation": "Human alternative.",
+  "link": "https://bidenwhitehouse.archives.gov/ostp/ai-bill-of-rights/human-alternatives-consideration-and-fallback/",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1"
+  ],
+  "questions": [
+    {
+      "id": "TN2",
+      "held": "yes",
+      "because": "No sentence in the source disputes the term, so contested was too strong."
+    }
+  ],
+  "reason": "A government document says that people should be able to opt out of an automated system and reach a person. The document is archived, and the entry says so.",
+  "entry_limits": {
+    "must_not_repeat": "That this is a right in force.",
+    "checked": "On 2027-01-01 the entry calls it part of a blueprint that is now archived."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Human alternative",
+    "status": "emerging",
+    "used_by_others": "found"
+  }
+}

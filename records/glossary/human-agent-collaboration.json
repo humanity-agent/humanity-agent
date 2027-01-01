@@ -1,0 +1,59 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "human-agent-collaboration",
+  "citation": "Human-agent collaboration.",
+  "link": "https://doi.org/10.1177/00187208251376898",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests not listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S1",
+    "S3",
+    "TX1"
+  ],
+  "questions": [
+    {
+      "id": "S3",
+      "held": "2",
+      "because": "The source is about people working with agents."
+    },
+    {
+      "id": "TX1",
+      "held": "pass",
+      "because": "It is a peer-reviewed review whose subject is human-agent teaming, a name for the same thing."
+    },
+    {
+      "id": "TS2",
+      "held": "yes",
+      "because": "Same reason as TX1."
+    },
+    {
+      "id": "TN2",
+      "held": "no",
+      "because": "A systematic review of the field supports established."
+    }
+  ],
+  "reason": "A peer-reviewed review covers people and agents working as a team, which is the term under a close name.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Human-agent collaboration",
+    "status": "established",
+    "used_by_others": "found"
+  }
+}

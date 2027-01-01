@@ -1,0 +1,45 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "parasocial-relationship-with-ai",
+  "citation": "Parasocial relationship (with AI).",
+  "link": "https://doi.org/10.1016/j.chbah.2026.100323",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1",
+    "TS1"
+  ],
+  "questions": [
+    {
+      "id": "TX2",
+      "held": "pass",
+      "because": "A new search on 2027-01-01 found works by other authors that use the term for AI."
+    }
+  ],
+  "reason": "A peer-reviewed systematic review has the term as its subject and defines it. The entry also says that some researchers reject it for AI.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Parasocial relationship (with AI)",
+    "status": "contested",
+    "used_by_others": "found"
+  }
+}

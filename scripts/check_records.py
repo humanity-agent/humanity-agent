@@ -14,8 +14,9 @@ This check fails when a record is malformed or disagrees with the library:
   - the made-up example no longer gives the suggestions it states
 
   - an event record that does not say where its date comes from
+  - a term record whose title or status differs from the entry
 
-A paper or event on the site with no record is only mentioned. A newly proposed one has none yet.
+A paper, event or term on the site with no record is only mentioned. A newly proposed one has none yet.
 """
 from __future__ import annotations
 
@@ -30,6 +31,7 @@ FIELDS = ["format", "shelf", "id", "citation", "link", "result", "decided_by", "
           "waits_for", "would_change", "history"]
 RESULTS = {"listed", "wait", "not_listed"}
 WHO = {"maintainer", "Yui", "Claude"}
+USED = {"found", "only in preprints", "none found", "not checked"}
 DATE_FROM = {"the record", "the actor's announcement", "press", "page history"}
 READINGS = {"suggests listing", "needs a closer look", "something is missing", "suggests not listing"}
 
@@ -43,7 +45,7 @@ def main() -> int:
         except ValueError as e:
             bad.append(f"{rel}: not valid JSON ({e})")
             continue
-        fields = FIELDS + (["event"] if p.parent.name == "events" else [])
+        fields = FIELDS + {"events": ["event"], "glossary": ["term"]}.get(p.parent.name, [])
         missing = [f for f in fields if f not in r]
         extra = [f for f in r if f not in fields]
         if missing or extra:
@@ -78,13 +80,20 @@ def main() -> int:
             ok = set(ev) == {"date_from", "check_again"} and ev.get("date_from") in DATE_FROM
             if not ok or not (again is None or set(again) == {"on", "for"}):
                 bad.append(f"{rel}: event does not say where the date comes from, or check_again is malformed")
+        if shelf == "glossary":
+            tm = r["term"] or {}
+            text = (ROOT / "content" / shelf / f"{p.stem}.md").read_text(encoding="utf-8") if entry else ""
+            if set(tm) != {"title", "status", "used_by_others"} or tm.get("used_by_others") not in USED:
+                bad.append(f"{rel}: term is malformed, or used_by_others has a value records do not use")
+            elif entry and (f'title: "{tm["title"]}"' not in text or f'status: "{tm["status"]}"' not in text):
+                bad.append(f"{rel}: title or status differs from the entry")
         if chr(92) in (r["citation"] or ""):
             bad.append(f"{rel}: citation contains a backslash")
         if r["decided_by"] == "maintainer" and not r["source_opened_by"] and shelf == "events":
             notes.append(f"{rel}: decided by the maintainer, and no one is named as having opened the source")
         if not (r["reason"] or "").strip():
             bad.append(f"{rel}: no reason")
-    for shelf in ("papers", "events"):
+    for shelf in ("papers", "events", "glossary"):
         for p in sorted((ROOT / "content" / shelf).glob("*.md")):
             if (shelf, p.stem) not in seen:
                 notes.append(f"content/{shelf}/{p.name}: no record yet")

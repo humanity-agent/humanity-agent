@@ -1,0 +1,60 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "ai-agent",
+  "citation": "AI agent.",
+  "link": "https://doi.org/10.1017/glj.2026.10188",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Consumer Law for AI Agents, German Law Journal, opening parts of sections B and C",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "TX1",
+    "TX2"
+  ],
+  "questions": [
+    {
+      "id": "TX1",
+      "held": "pass",
+      "because": "The readings were of the earlier source, a government framework. The entry now rests on a journal article about AI agents."
+    },
+    {
+      "id": "TX2",
+      "held": "pass",
+      "because": "The journal article and the Singapore framework use the term independently."
+    },
+    {
+      "id": "TN2",
+      "held": "no",
+      "because": "The word is in settled use. Its exact definition is open, and the entry says so."
+    }
+  ],
+  "reason": "A journal article has the term as its main subject and sets out a working definition. The entry says that no single definition is agreed.",
+  "entry_limits": {
+    "must_not_repeat": "That there is one agreed definition.",
+    "checked": "On 2027-01-01 the entry says that no single definition is agreed."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "AI agent",
+    "status": "established",
+    "used_by_others": "found"
+  }
+}

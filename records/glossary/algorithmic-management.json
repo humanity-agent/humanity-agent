@@ -1,0 +1,50 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "algorithmic-management",
+  "citation": "Algorithmic management.",
+  "link": "https://www.ilo.org/algorithmic-management-workplace",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests not listing",
+    "suggests not listing",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1",
+    "TX2"
+  ],
+  "questions": [
+    {
+      "id": "TX1",
+      "held": "pass",
+      "because": "The International Labour Organization is a United Nations agency, and the page gives its own definition."
+    },
+    {
+      "id": "TX2",
+      "held": "pass",
+      "because": "A new search on 2027-01-01 found many works on the term, among them an article in Big Data and Society from 2021."
+    }
+  ],
+  "reason": "The term names software that assigns, watches and judges people's work. A United Nations agency defines it and it is widely used in research.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Algorithmic management",
+    "status": "established",
+    "used_by_others": "found"
+  }
+}

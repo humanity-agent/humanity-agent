@@ -1,0 +1,49 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "human-agency",
+  "citation": "Human agency.",
+  "link": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=60419",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S2",
+    "S3",
+    "TX1"
+  ],
+  "questions": [
+    {
+      "id": "S1",
+      "held": "1",
+      "because": "It is a general word that the source applies to AI systems."
+    },
+    {
+      "id": "TN2",
+      "held": "no",
+      "because": "The guidelines use it as a settled heading."
+    }
+  ],
+  "reason": "The guidelines of a European Union expert group say that people should be able to make informed, autonomous decisions about AI systems. That is the position this library looks from.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Human agency",
+    "status": "established",
+    "used_by_others": "found"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "mandate",
+  "citation": "Mandate.",
+  "link": "https://ap2-protocol.org/ap2/specification/",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": null,
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S2",
+    "TX1",
+    "TS1"
+  ],
+  "questions": [
+    {
+      "id": "TX2",
+      "held": "pass",
+      "because": "A new search on 2027-01-01 found works by other authors on these mandates."
+    }
+  ],
+  "reason": "In this protocol the mandate is the record of what a person allowed an agent to buy. The specification defines it.",
+  "entry_limits": {
+    "must_not_repeat": "That the word has this meaning outside AP2.",
+    "checked": "On 2027-01-01 the entry opens with In AP2 and links to the specification."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Mandate",
+    "status": "emerging",
+    "used_by_others": "found"
+  }
+}

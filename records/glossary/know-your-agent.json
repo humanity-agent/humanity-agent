@@ -1,0 +1,54 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "know-your-agent",
+  "citation": "Know Your Agent.",
+  "link": "https://doi.org/10.69554/GKDE1079",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Know your agent: Enabling autonomous financial services, Journal of Digital Banking, 2025, abstract; and the journal's own page",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S2",
+    "TX1",
+    "TX2"
+  ],
+  "questions": [
+    {
+      "id": "TX1",
+      "held": "pass",
+      "because": "The article page says practice paper and does not mention review. The journal's own page says every article is peer reviewed."
+    },
+    {
+      "id": "TX2",
+      "held": "pass",
+      "because": "A New York State regulator uses the term for the same kind of check."
+    }
+  ],
+  "reason": "An article with the term as its title appeared in a journal that says it peer reviews every article. A state regulator uses the term too.",
+  "entry_limits": {
+    "must_not_repeat": "That the article was read in full.",
+    "checked": "On 2027-01-01 the entry says that the abstract was read and that one author works for a payment company."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "term": {
+    "title": "Know Your Agent",
+    "status": "emerging",
+    "used_by_others": "found"
+  }
+}
