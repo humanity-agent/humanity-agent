@@ -52,6 +52,38 @@
   "waits_for": null,
   "would_change": null,
   "history": [],
+  "overturned": {
+    "outcome": false,
+    "questions": [
+      {
+        "id": "S1",
+        "readers": [
+          "1",
+          "1",
+          "1"
+        ],
+        "held": "2"
+      },
+      {
+        "id": "TX1",
+        "readers": [
+          "fail",
+          "fail",
+          "fail"
+        ],
+        "held": "pass"
+      },
+      {
+        "id": "TX3",
+        "readers": [
+          "different",
+          "different",
+          "different"
+        ],
+        "held": "unverified"
+      }
+    ]
+  },
   "term": {
     "title": "Duty of loyalty (for agents)",
     "status": "emerging",

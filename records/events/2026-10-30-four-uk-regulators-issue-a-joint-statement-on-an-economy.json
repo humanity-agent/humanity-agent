@@ -45,6 +45,10 @@
       "waits_for": "The text of the joint statement, followed by three new readings."
     }
   ],
+  "overturned": {
+    "outcome": false,
+    "questions": []
+  },
   "event": {
     "date_from": "the record",
     "check_again": null

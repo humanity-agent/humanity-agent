@@ -37,5 +37,9 @@
   "entry_limits": null,
   "waits_for": null,
   "would_change": "A reading that shows the part on robots carries the paper's main argument. If you read it that way, please open an issue.",
-  "history": []
+  "history": [],
+  "overturned": {
+    "outcome": false,
+    "questions": []
+  }
 }

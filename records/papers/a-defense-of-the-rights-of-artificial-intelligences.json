@@ -46,5 +46,9 @@
   "entry_limits": null,
   "waits_for": "Two things: the published version or the accepted manuscript, and a statement from the journal or its publisher on how papers in this volume were reviewed.",
   "would_change": null,
-  "history": []
+  "history": [],
+  "overturned": {
+    "outcome": false,
+    "questions": []
+  }
 }

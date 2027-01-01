@@ -56,6 +56,10 @@
       "waits_for": null
     }
   ],
+  "overturned": {
+    "outcome": false,
+    "questions": []
+  },
   "term": {
     "title": "Algorithmic management",
     "status": "established",

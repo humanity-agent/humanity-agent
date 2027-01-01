@@ -40,6 +40,20 @@
   "waits_for": null,
   "would_change": null,
   "history": [],
+  "overturned": {
+    "outcome": false,
+    "questions": [
+      {
+        "id": "TN2",
+        "readers": [
+          "unknown",
+          "yes",
+          "yes"
+        ],
+        "held": "no"
+      }
+    ]
+  },
   "term": {
     "title": "Moral crumple zone",
     "status": "established",

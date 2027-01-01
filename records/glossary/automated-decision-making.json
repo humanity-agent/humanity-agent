@@ -37,6 +37,20 @@
   "waits_for": null,
   "would_change": null,
   "history": [],
+  "overturned": {
+    "outcome": false,
+    "questions": [
+      {
+        "id": "S1",
+        "readers": [
+          "0",
+          "cannot tell",
+          "cannot tell"
+        ],
+        "held": "1"
+      }
+    ]
+  },
   "term": {
     "title": "Automated decision-making",
     "status": "established",

@@ -40,6 +40,20 @@
   "waits_for": null,
   "would_change": null,
   "history": [],
+  "overturned": {
+    "outcome": true,
+    "questions": [
+      {
+        "id": "TX1",
+        "readers": [
+          "fail",
+          "fail",
+          "fail"
+        ],
+        "held": "pass"
+      }
+    ]
+  },
   "term": {
     "title": "Human-AI coevolution",
     "status": "emerging",

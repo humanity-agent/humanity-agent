@@ -46,6 +46,10 @@
       "waits_for": "The maintainer's decision on whether a peer-reviewed article that treats the term in one section is enough, or a journal article that has the term as its main subject."
     }
   ],
+  "overturned": {
+    "outcome": false,
+    "questions": []
+  },
   "term": {
     "title": "Multi-agent risk",
     "status": null,

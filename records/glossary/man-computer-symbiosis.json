@@ -36,6 +36,20 @@
   "waits_for": null,
   "would_change": null,
   "history": [],
+  "overturned": {
+    "outcome": false,
+    "questions": [
+      {
+        "id": "TN2",
+        "readers": [
+          "unknown",
+          "yes",
+          "unknown"
+        ],
+        "held": "no"
+      }
+    ]
+  },
   "term": {
     "title": "Man-computer symbiosis",
     "status": "established",

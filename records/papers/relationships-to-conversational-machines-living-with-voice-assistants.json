@@ -48,5 +48,9 @@
   },
   "waits_for": null,
   "would_change": null,
-  "history": []
+  "history": [],
+  "overturned": {
+    "outcome": false,
+    "questions": []
+  }
 }

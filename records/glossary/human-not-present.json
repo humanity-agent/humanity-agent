@@ -46,6 +46,29 @@
   "waits_for": null,
   "would_change": null,
   "history": [],
+  "overturned": {
+    "outcome": true,
+    "questions": [
+      {
+        "id": "S1",
+        "readers": [
+          "0",
+          "0",
+          "0"
+        ],
+        "held": "2"
+      },
+      {
+        "id": "TX3",
+        "readers": [
+          "different",
+          "different",
+          "different"
+        ],
+        "held": "unverified"
+      }
+    ]
+  },
   "term": {
     "title": "Human not present",
     "status": "emerging",

@@ -52,6 +52,10 @@
   "waits_for": null,
   "would_change": null,
   "history": [],
+  "overturned": {
+    "outcome": false,
+    "questions": []
+  },
   "term": {
     "title": "Automated contracting",
     "status": "established",

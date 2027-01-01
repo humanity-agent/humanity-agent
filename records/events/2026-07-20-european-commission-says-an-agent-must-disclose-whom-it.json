@@ -42,6 +42,20 @@
   "waits_for": null,
   "would_change": null,
   "history": [],
+  "overturned": {
+    "outcome": false,
+    "questions": [
+      {
+        "id": "ES2",
+        "readers": [
+          "no",
+          "no",
+          "no"
+        ],
+        "held": "yes"
+      }
+    ]
+  },
   "event": {
     "date_from": "the record",
     "check_again": null

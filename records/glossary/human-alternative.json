@@ -63,6 +63,10 @@
       "waits_for": null
     }
   ],
+  "overturned": {
+    "outcome": false,
+    "questions": []
+  },
   "term": {
     "title": "Human alternative",
     "status": "contested",

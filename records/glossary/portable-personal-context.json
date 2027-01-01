@@ -55,6 +55,10 @@
       "waits_for": null
     }
   ],
+  "overturned": {
+    "outcome": false,
+    "questions": []
+  },
   "term": {
     "title": "Portable personal context",
     "status": "emerging",

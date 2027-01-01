@@ -43,6 +43,10 @@
   "waits_for": null,
   "would_change": null,
   "history": [],
+  "overturned": {
+    "outcome": true,
+    "questions": []
+  },
   "term": {
     "title": "cMAS",
     "status": "established",

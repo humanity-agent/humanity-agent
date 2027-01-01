@@ -43,6 +43,20 @@
   "waits_for": null,
   "would_change": null,
   "history": [],
+  "overturned": {
+    "outcome": false,
+    "questions": [
+      {
+        "id": "EX3",
+        "readers": [
+          "announcement",
+          "announcement",
+          "announcement"
+        ],
+        "held": "pass"
+      }
+    ]
+  },
   "event": {
     "date_from": "the record",
     "check_again": null

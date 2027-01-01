@@ -42,6 +42,10 @@
   "waits_for": null,
   "would_change": "A peer-reviewed journal article that has the term as its main subject in this sense, and use in this sense by authors outside the coalition.",
   "history": [],
+  "overturned": {
+    "outcome": false,
+    "questions": []
+  },
   "term": {
     "title": "Reverse alignment",
     "status": null,

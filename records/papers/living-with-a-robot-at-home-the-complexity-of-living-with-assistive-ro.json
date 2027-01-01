@@ -31,5 +31,9 @@
   "entry_limits": null,
   "waits_for": null,
   "would_change": "A passage we missed about people living with a robot that acts by itself. A later study of such a robot in daily use would be read as a new proposal.",
-  "history": []
+  "history": [],
+  "overturned": {
+    "outcome": false,
+    "questions": []
+  }
 }

@@ -39,6 +39,20 @@
   "waits_for": null,
   "would_change": null,
   "history": [],
+  "overturned": {
+    "outcome": false,
+    "questions": [
+      {
+        "id": "S3",
+        "readers": [
+          "1",
+          "1",
+          "1"
+        ],
+        "held": "2"
+      }
+    ]
+  },
   "event": {
     "date_from": "the record",
     "check_again": null

@@ -31,6 +31,10 @@
   "waits_for": null,
   "would_change": null,
   "history": [],
+  "overturned": {
+    "outcome": false,
+    "questions": []
+  },
   "term": {
     "title": "Emotional dependence on AI",
     "status": "emerging",

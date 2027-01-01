@@ -35,5 +35,9 @@
   "entry_limits": null,
   "waits_for": "A sentence from the journal's own pages that says how its research articles are reviewed, or the article's received and accepted dates.",
   "would_change": null,
-  "history": []
+  "history": [],
+  "overturned": {
+    "outcome": false,
+    "questions": []
+  }
 }

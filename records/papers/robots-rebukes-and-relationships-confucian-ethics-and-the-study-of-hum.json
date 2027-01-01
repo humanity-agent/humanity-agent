@@ -54,5 +54,9 @@
       "reason": "The subject fits and the text shows that a referee read it. We hold the author's manuscript and cannot tell how far it differs from the published article.",
       "waits_for": "The published article, or a repository record that says this file is the accepted manuscript."
     }
-  ]
+  ],
+  "overturned": {
+    "outcome": false,
+    "questions": []
+  }
 }

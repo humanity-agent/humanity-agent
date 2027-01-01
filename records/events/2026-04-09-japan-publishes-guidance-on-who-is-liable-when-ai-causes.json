@@ -51,6 +51,10 @@
       "waits_for": null
     }
   ],
+  "overturned": {
+    "outcome": false,
+    "questions": []
+  },
   "event": {
     "date_from": "the actor's announcement",
     "check_again": null

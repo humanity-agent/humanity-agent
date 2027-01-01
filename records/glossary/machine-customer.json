@@ -47,6 +47,29 @@
   "waits_for": null,
   "would_change": null,
   "history": [],
+  "overturned": {
+    "outcome": false,
+    "questions": [
+      {
+        "id": "S3",
+        "readers": [
+          "1",
+          "1",
+          "1"
+        ],
+        "held": "2"
+      },
+      {
+        "id": "TX1",
+        "readers": [
+          "fail",
+          "fail",
+          "fail"
+        ],
+        "held": "pass"
+      }
+    ]
+  },
   "term": {
     "title": "Machine customer",
     "status": "emerging",

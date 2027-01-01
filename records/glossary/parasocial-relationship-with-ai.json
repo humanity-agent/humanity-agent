@@ -37,6 +37,20 @@
   "waits_for": null,
   "would_change": null,
   "history": [],
+  "overturned": {
+    "outcome": false,
+    "questions": [
+      {
+        "id": "TX2",
+        "readers": [
+          "unverified",
+          "unverified",
+          "unverified"
+        ],
+        "held": "pass"
+      }
+    ]
+  },
   "term": {
     "title": "Parasocial relationship (with AI)",
     "status": "contested",

@@ -57,5 +57,9 @@
       "reason": "The subject fits and the journal states its review process. We have read an earlier working paper, which differs from the published article in its number of studies.",
       "waits_for": "The published article or its accepted manuscript, followed by three new readings."
     }
-  ]
+  ],
+  "overturned": {
+    "outcome": false,
+    "questions": []
+  }
 }

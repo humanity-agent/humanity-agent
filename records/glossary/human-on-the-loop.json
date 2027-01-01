@@ -82,6 +82,10 @@
       "waits_for": null
     }
   ],
+  "overturned": {
+    "outcome": false,
+    "questions": []
+  },
   "term": {
     "title": "Human-on-the-loop",
     "status": "established",

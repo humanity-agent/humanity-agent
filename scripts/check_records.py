@@ -28,7 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 FIELDS = ["format", "shelf", "id", "citation", "link", "result", "decided_by", "decided_on", "standard",
           "readings", "source", "source_opened_by", "rests_on", "questions", "reason", "entry_limits",
-          "waits_for", "would_change", "history"]
+          "waits_for", "would_change", "history", "overturned"]
 RESULTS = {"listed", "wait", "not_listed"}
 WHO = {"maintainer", "Yui", "Claude"}
 USED = {"found", "only in preprints", "none found", "not checked"}
@@ -57,6 +57,16 @@ def main() -> int:
             bad.append(f"{rel}: id, shelf or format does not match the file")
         if r["result"] not in RESULTS or r["decided_by"] not in WHO or not set(r["readings"]) <= READINGS:
             bad.append(f"{rel}: result, decided_by or readings has a value records do not use")
+        ov = r["overturned"]
+        if not isinstance(ov, dict) or set(ov) != {"outcome", "questions"} or not isinstance(ov["outcome"], bool):
+            bad.append(f"{rel}: overturned is not in the shape records use")
+        else:
+            why = {q["id"]: q.get("because") for q in r["questions"]}
+            for q in ov["questions"]:
+                if not why.get(q["id"]):
+                    bad.append(f"{rel}: {q['id']} went against all readers and gives no reason")
+            if ov["outcome"] and not r["reason"]:
+                bad.append(f"{rel}: the decision went against all three readings and gives no reason")
         std = ROOT / "pipeline" / "standards" / shelf / f"{r['standard']}.json"
         if not std.exists():
             bad.append(f"{rel}: no standard file for version {r['standard']}")

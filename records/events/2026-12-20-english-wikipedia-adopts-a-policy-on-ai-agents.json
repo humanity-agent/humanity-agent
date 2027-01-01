@@ -33,6 +33,10 @@
   "waits_for": null,
   "would_change": null,
   "history": [],
+  "overturned": {
+    "outcome": false,
+    "questions": []
+  },
   "event": {
     "date_from": "page history",
     "check_again": null

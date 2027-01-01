@@ -49,5 +49,9 @@
       "reason": "The subject fits and the journal states its review process. We have read a draft and not the published article.",
       "waits_for": "The published article, or a repository record that says this file is the accepted manuscript."
     }
-  ]
+  ],
+  "overturned": {
+    "outcome": false,
+    "questions": []
+  }
 }

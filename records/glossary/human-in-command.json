@@ -3,9 +3,9 @@
   "shelf": "glossary",
   "id": "human-in-command",
   "citation": "Human-in-command.",
-  "link": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=60419",
-  "result": "wait",
-  "decided_by": "Yui",
+  "link": "https://doi.org/10.3389/frai.2021.737072",
+  "result": "not_listed",
+  "decided_by": "maintainer",
   "decided_on": "2027-01-01",
   "standard": "0.12",
   "readings": [
@@ -41,10 +41,10 @@
       "because": "The article is about variable autonomy."
     }
   ],
-  "reason": "The term keeps with a person the choice of whether a system is used at all. EU expert guidelines define it, and a journal article explains it briefly while studying something else. We have not found a peer-reviewed work with the term as its main subject.",
+  "reason": "The maintainer took it down. We found no reviewed work with human-in-command as its main subject. The one reviewed article we read that names it does so briefly, and the definition came from EU expert group guidance, which cannot stand alone as a source.",
   "entry_limits": null,
-  "waits_for": "A peer-reviewed work that has the term as its main subject in this sense.",
-  "would_change": null,
+  "waits_for": null,
+  "would_change": "A reviewed scholarly work with human-in-command as its main subject.",
   "history": [
     {
       "result": "listed",
@@ -61,11 +61,23 @@
       "standard": "0.12",
       "reason": "The term keeps with a person the choice of whether a system is used at all. Its only source is a set of expert guidelines, and we have not found a peer-reviewed work with the term as its main subject in this sense.",
       "waits_for": "A peer-reviewed work that has the term as its main subject in this sense."
+    },
+    {
+      "result": "wait",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.12",
+      "reason": "The term keeps with a person the choice of whether a system is used at all. EU expert guidelines define it, and a journal article explains it briefly while studying something else. We have not found a peer-reviewed work with the term as its main subject.",
+      "waits_for": "A peer-reviewed work that has the term as its main subject in this sense."
     }
   ],
+  "overturned": {
+    "outcome": false,
+    "questions": []
+  },
   "term": {
     "title": "Human-in-command",
-    "status": "established",
+    "status": null,
     "used_by_others": "found"
   }
 }

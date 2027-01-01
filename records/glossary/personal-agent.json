@@ -60,6 +60,20 @@
       "waits_for": "The maintainer's decision on whether to rename the entry Personal AI assistant, the name the journal article uses."
     }
   ],
+  "overturned": {
+    "outcome": false,
+    "questions": [
+      {
+        "id": "TX2",
+        "readers": [
+          "unverified",
+          "unverified",
+          "unverified"
+        ],
+        "held": "pass"
+      }
+    ]
+  },
   "term": {
     "title": "Personal AI assistant",
     "status": "emerging",
