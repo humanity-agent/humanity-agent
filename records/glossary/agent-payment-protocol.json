@@ -2,7 +2,7 @@
   "format": "record/0.1",
   "shelf": "glossary",
   "id": "agent-payment-protocol",
-  "citation": "Agent payment protocol.",
+  "citation": "Agentic payments.",
   "link": "https://doi.org/10.1017/err.2026.10103",
   "result": "listed",
   "decided_by": "Yui",
@@ -69,7 +69,7 @@
     "questions": []
   },
   "term": {
-    "title": "Agent payment protocol",
+    "title": "Agentic payments",
     "status": "emerging",
     "used_by_others": "found"
   }

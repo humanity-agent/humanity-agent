@@ -1,10 +1,10 @@
 ---
-title: "Agent payment protocol"
+title: "Agentic payments"
 group: "Money and commerce"
 groupOrder: 3
 order: 15
 status: "emerging"
-variants: "agentic payments; AP2 is one example"
+variants: "agent payment protocol; AP2 is one example"
 ---
 
 Agentic payments are payments an AI agent makes on its own, within limits set in advance. An agent payment protocol is a shared set of rules for them: how a person gives the agent authority to pay, and what evidence is kept of what was authorised. AP2 is one example.
