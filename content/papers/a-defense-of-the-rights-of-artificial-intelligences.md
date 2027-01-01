@@ -4,7 +4,7 @@ field: "Philosophy"
 year: 2015
 citation: "Schwitzgebel, E., & Garza, M. (2015). A Defense of the Rights of Artificial Intelligences. *Midwest Studies In Philosophy*, 39(1), 98-119. https://doi.org/10.1111/misp.12032"
 doi: "https://doi.org/10.1111/misp.12032"
-read: "Author's own copy: abstract, introduction, parts of sections 8 and 10, and the ending. The publisher's page was opened but shows no abstract."
+read: "Full text, in the author's own copy dated 15 September 2015. The publisher's page was opened but shows no abstract."
 ---
 
 Argues that possible AIs with human-like reasoning and feeling would deserve moral consideration similar to ours, and answers four objections. It holds that bringing such an AI into existence puts people in a social relationship with special duties, for which parent and child is the closest comparison. It also proposes that AIs should not lead people to over- or under-attribute moral status to them.
