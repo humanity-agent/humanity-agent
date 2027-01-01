@@ -1,0 +1,40 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2024-07-11-un-trade-law-body-adopts-a-model-law-on-contracts-made-b",
+  "citation": "United Nations Commission on International Trade Law. UN trade law body adopts a model law on contracts made by automated systems. 2024-07-11.",
+  "link": "https://documents.un.org/doc/undoc/gen/v24/055/72/pdf/v2405572.pdf",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "UN report, paragraph 239 and annex IV",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [],
+  "reason": "The Commission's own report records the adoption and prints the text. The entry says that it binds no one until a country enacts it.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

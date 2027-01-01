@@ -1,0 +1,43 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-12-03-new-york-s-financial-regulator-asks-what-happens-when-pe",
+  "citation": "New York State Department of Financial Services. New York's financial regulator asks what happens when people use agents for their money. 2026-12-03.",
+  "link": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Industry letter, English text, whole",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [],
+  "reason": "A regulator asks whose interest an agent serves when it handles a person's money. The entry says that it is a request and makes no rule.",
+  "entry_limits": {
+    "must_not_repeat": "That this is a rule.",
+    "checked": "On 2027-01-01 the entry says it is not a rule."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

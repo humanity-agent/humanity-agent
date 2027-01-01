@@ -1,0 +1,45 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2000-06-30-us-federal-law-recognises-contracts-made-by-electronic-a",
+  "citation": "United States Congress. US federal law recognises contracts made by \"electronic agents\". 2000-06-30.",
+  "link": "https://www.govinfo.gov/content/pkg/PLAW-106publ229/pdf/PLAW-106publ229.pdf",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Title I, section on electronic agents",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "S3",
+      "held": "1",
+      "because": "One provision in a wider law on electronic signatures, but it settles who is bound when software makes the deal."
+    }
+  ],
+  "reason": "An early law that lets software take part in making a contract and ties the result to a person. The provision is short, and it is exactly the point the entry makes.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}
