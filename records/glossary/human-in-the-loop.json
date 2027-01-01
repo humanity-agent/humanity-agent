@@ -3,7 +3,7 @@
   "shelf": "glossary",
   "id": "human-in-the-loop",
   "citation": "Human-in-the-loop.",
-  "link": "https://doi.org/10.1080/13600834.2021.1958860",
+  "link": "https://doi.org/10.1007/978-3-032-41269-0_8",
   "result": "listed",
   "decided_by": "Yui",
   "decided_on": "2027-01-01",
@@ -15,7 +15,7 @@
   ],
   "source": {
     "version": null,
-    "extent": "Approaching the human in the loop, Information & Communications Technology Law, 2022, full text; Constitutive vs. Corrective: A Causal Taxonomy of Human Runtime Involvement in AI Systems, AISoLA 2026 proceedings, full text of the authors' copy on arXiv; Let Me Take Over: Variable Autonomy for Meaningful Human Control, Frontiers in Artificial Intelligence, 2021, full text; Society-in-the-loop: programming the algorithmic social contract, Ethics and Information Technology, 2018, full text of the author's copy on arXiv; Ethics Guidelines for Trustworthy AI, section on human oversight; A survey of human-in-the-loop for machine learning, Future Generation Computer Systems, 2022, full text of the open copy on arXiv; The right to a human in the loop, Social Studies of Science, 2017, abstract",
+    "extent": "Constitutive vs. Corrective: A Causal Taxonomy of Human Runtime Involvement in AI Systems, AISoLA 2026 proceedings, full text of the authors' copy on arXiv; Bridging the Gap Between AI and Reality, AISoLA 2026 proceedings, front matter; Approaching the human in the loop, Information & Communications Technology Law, 2022, full text; Let Me Take Over: Variable Autonomy for Meaningful Human Control, Frontiers in Artificial Intelligence, 2021, full text; Society-in-the-loop: programming the algorithmic social contract, Ethics and Information Technology, 2018, full text of the author's copy on arXiv; Ethics Guidelines for Trustworthy AI, section on human oversight; A survey of human-in-the-loop for machine learning, Future Generation Computer Systems, 2022, full text of the open copy on arXiv; The right to a human in the loop, Social Studies of Science, 2017, abstract",
     "got": null
   },
   "source_opened_by": [
@@ -24,23 +24,24 @@
   "rests_on": [
     "S2",
     "S3",
-    "TX1"
+    "TX1",
+    "TS1"
   ],
   "questions": [
     {
       "id": "TX1",
       "held": "pass",
-      "because": "The main source is a journal article with the human in the loop in its title, its keywords and its research question. The publisher's page says all submissions are independently refereed."
+      "because": "The paper is in the proceedings of AISoLA 2026, and its main subject is how human-in-the-loop differs from human-on-the-loop. The preface says all submitted content went through single-blind review. One of the two authors also co-organized the track, and the preface does not say how that paper was handled."
     },
     {
       "id": "TX3",
       "held": "pass",
-      "because": "Two other journal articles we read in full use the term for a person with a part in how a system decides. They differ on how large that part is, and the entry says so."
+      "because": "Two journal articles we read in full also use the term for a person with a part in how a system decides. They are less strict than the main source, and the entry says so."
     },
     {
       "id": "TS1",
-      "held": "no",
-      "because": "The readers found the definition in another article in the material. The main source quotes the EU guidelines for it. The entry takes its wording from papers that define the term themselves, and names them."
+      "held": "yes",
+      "because": "The paper gives its own formal definition of the term."
     },
     {
       "id": "TN1",
@@ -50,13 +51,13 @@
     {
       "id": "TN2",
       "held": "no",
-      "because": "A 2026 paper says the term is used in confusing ways. It keeps the term and proposes a clearer definition, so the term itself is not in dispute."
+      "because": "All three readings found established too strong, because the main source calls the use of the term ambiguous. We kept it. The paper keeps the term and clarifies it, and another article we read in full calls it commonly used in research. The word is in settled use, its exact meaning is open, and the entry says so."
     }
   ],
-  "reason": "A refereed journal article has the person inside automated decisions as its subject. Other papers define the term in their own words and draw the line in different places. The entry gives these readings and names where each comes from.",
+  "reason": "A paper in reviewed conference proceedings has the term as a main subject and defines it in its own words. Its strict reading is a proposal, so the entry sets the broader readings of other sources beside it.",
   "entry_limits": {
-    "must_not_repeat": "That one definition is settled, that the 2026 paper reports how everyone uses the term, or that having a person in the loop means there is oversight.",
-    "checked": "On 2027-01-01 the entry gives the strict reading as a proposal, sets the broader readings beside it, and keeps the machine learning sense apart."
+    "must_not_repeat": "That the strict definition is settled or reports how everyone uses the term, or that having a person in the loop means there is oversight.",
+    "checked": "On 2027-01-01 the entry gives the main source's reading as a proposal, sets the broader readings beside it, and keeps the machine learning sense apart."
   },
   "waits_for": null,
   "would_change": null,
@@ -83,6 +84,14 @@
       "decided_on": "2027-01-01",
       "standard": "0.12",
       "reason": "A journal article studies the person inside semi-automated decisions and asks whether that person can really do what the role expects. It is open to read in full. The definition it quotes comes from EU expert guidelines, which stand beside it.",
+      "waits_for": null
+    },
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.12",
+      "reason": "A refereed journal article has the person inside automated decisions as its subject. Other papers define the term in their own words and draw the line in different places. The entry gives these readings and names where each comes from.",
       "waits_for": null
     }
   ],
