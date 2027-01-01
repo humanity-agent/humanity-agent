@@ -6,7 +6,7 @@ kind: "Law, ruling or guidance"
 who: "Infocomm Media Development Authority, Singapore"
 ---
 
-The Infocomm Media Development Authority launched its Model AI Governance Framework for Agentic AI. The current text, version 1.5, has sections on making humans meaningfully accountable and on end-user responsibility.
+The Infocomm Media Development Authority launched its Model AI Governance Framework for Agentic AI. The text read is version 1.5, published on 20 May 2026 and updated on 5 June. It says that organisations and people remain accountable for what their agents do, and has a section on end-user responsibility. The January version was not read.
 
 - **Why it is on the record:** It says what the people who deploy agents, and the people who use them, are each expected to do.
 - **Primary source:** https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/press-releases/2026/new-model-ai-governance-framework-for-agentic-ai (official announcement (the page opened with title and date only; the contents come from the framework text))

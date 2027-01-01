@@ -6,8 +6,8 @@ kind: "Law, ruling or guidance"
 who: "Cyberspace Administration of China, National Development and Reform Commission, Ministry of Industry and Information Technology"
 ---
 
-Three agencies announced opinions on the regulated application and development of agents. The notice says agents are changing how people live and work and how society is governed, and names nineteen typical uses, including in daily life and social governance.
+Three agencies announced opinions on the regulated application and development of agents. The text says agents are changing how people live and work and how society is governed, and sets out nineteen fields of use. It says users keep the final say over what an agent decides on its own, and that an agent may not go beyond what its user authorised.
 
-- **Why it is on the record:** A government planned for agents as part of everyday life.
+- **Why it is on the record:** A government planned for agents as part of everyday life, and said that the user keeps the final say.
 - **Primary source:** https://www.cac.gov.cn/2026-05/08/c_1779979789523320.htm (official text)
 - **Also opened:** [The announcement](https://www.cac.gov.cn/2026-05/08/c_1779979789472520.htm)
