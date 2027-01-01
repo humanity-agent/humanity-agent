@@ -2,12 +2,12 @@
   "format": "record/0.1",
   "shelf": "glossary",
   "id": "personal-agent",
-  "citation": "Personal agent.",
+  "citation": "Personal AI assistant.",
   "link": "https://doi.org/10.1007/s13347-025-00976-4",
-  "result": "wait",
-  "decided_by": "Claude",
+  "result": "listed",
+  "decided_by": "maintainer",
   "decided_on": "2027-01-01",
-  "standard": "0.11",
+  "standard": "0.12",
   "readings": [
     "needs a closer look",
     "needs a closer look",
@@ -19,8 +19,7 @@
     "got": null
   },
   "source_opened_by": [
-    "Yui",
-    "Claude"
+    "Yui"
   ],
   "rests_on": [
     "S2",
@@ -31,24 +30,38 @@
     {
       "id": "TX1",
       "held": "pass",
-      "because": "The readings were of the earlier source, a regulator's report. The entry now rests on a journal article and takes the name that article uses."
+      "because": "It is a journal article with personal AI assistants as its main subject."
     },
     {
       "id": "TX2",
       "held": "pass",
-      "because": "Other authors have published a journal article on personal AI agents, and UK regulators use that name too."
+      "because": "Other authors use the term in journal articles, and UK regulators write of personal AI agents."
+    },
+    {
+      "id": "TX3",
+      "held": "unverified",
+      "because": "The abstracts found use the words without saying what the assistants do."
     }
   ],
-  "reason": "A journal article has personal AI assistants as its main subject and defines them as agents acting for one user. The entry keeps the title Personal agent and lists the article's name under other names.",
+  "reason": "A journal article has personal AI assistants as its main subject and defines them as agents acting for one user. The maintainer agreed to rename the entry to the name that article uses.",
   "entry_limits": {
     "must_not_repeat": "That the article uses the words personal agent.",
-    "checked": "On 2027-01-01 the entry lists personal AI assistant, the name the article uses, under other names."
+    "checked": "On 2027-01-01 the title is Personal AI assistant and personal agent is listed under other names."
   },
-  "waits_for": "The maintainer's decision on whether to rename the entry Personal AI assistant, the name the journal article uses.",
+  "waits_for": null,
   "would_change": null,
-  "history": [],
+  "history": [
+    {
+      "result": "wait",
+      "decided_by": "Claude",
+      "decided_on": "2027-01-01",
+      "standard": "0.11",
+      "reason": "A journal article has personal AI assistants as its main subject and defines them as agents acting for one user. The entry keeps the title Personal agent and lists the article's name under other names.",
+      "waits_for": "The maintainer's decision on whether to rename the entry Personal AI assistant, the name the journal article uses."
+    }
+  ],
   "term": {
-    "title": "Personal agent",
+    "title": "Personal AI assistant",
     "status": "emerging",
     "used_by_others": "found"
   }

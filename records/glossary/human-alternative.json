@@ -3,11 +3,11 @@
   "shelf": "glossary",
   "id": "human-alternative",
   "citation": "Human alternative.",
-  "link": "https://bidenwhitehouse.archives.gov/ostp/ai-bill-of-rights/human-alternatives-consideration-and-fallback/",
+  "link": "https://proceedings.mlr.press/v356/cheng26a.html",
   "result": "listed",
   "decided_by": "Yui",
   "decided_on": "2027-01-01",
-  "standard": "0.10",
+  "standard": "0.12",
   "readings": [
     "suggests listing",
     "suggests listing",
@@ -15,10 +15,12 @@
   ],
   "source": {
     "version": null,
-    "extent": null,
+    "extent": "The law of human and AI decision-making, Proceedings of the AI for Law Workshop at ICML 2026, full text; and the preface to the proceedings; A Right to a Human Decision, Virginia Law Review, 2020, abstract",
     "got": null
   },
-  "source_opened_by": [],
+  "source_opened_by": [
+    "Yui"
+  ],
   "rests_on": [
     "S2",
     "S3",
@@ -26,19 +28,28 @@
   ],
   "questions": [
     {
-      "id": "TN2",
-      "held": "yes",
-      "because": "No sentence in the source disputes the term, so contested was too strong."
+      "id": "TX1",
+      "held": "pass",
+      "because": "The paper is in peer-reviewed workshop proceedings. Its main subject is the right to human decision, a name the entry lists, and one section is about a human alternative."
     }
   ],
-  "reason": "A government document says that people should be able to opt out of an automated system and reach a person. The document is archived, and the entry says so.",
+  "reason": "A peer-reviewed workshop paper has the right to human decision as its subject and treats opting out for a human alternative as one form of it. The government document the entry used before now stands beside it.",
   "entry_limits": {
     "must_not_repeat": "That this is a right in force.",
-    "checked": "On 2027-01-01 the entry calls it part of a blueprint that is now archived."
+    "checked": "On 2027-01-01 the entry reports the paper's finding that no law sets out a procedure for it."
   },
   "waits_for": null,
   "would_change": null,
-  "history": [],
+  "history": [
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.10",
+      "reason": "A government document says that people should be able to opt out of an automated system and reach a person. The document is archived, and the entry says so.",
+      "waits_for": null
+    }
+  ],
   "term": {
     "title": "Human alternative",
     "status": "emerging",

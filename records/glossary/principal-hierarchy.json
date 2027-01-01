@@ -4,10 +4,10 @@
   "id": "principal-hierarchy",
   "citation": "Principal hierarchy.",
   "link": "https://www.anthropic.com/constitution",
-  "result": "listed",
+  "result": "wait",
   "decided_by": "Yui",
   "decided_on": "2027-01-01",
-  "standard": "0.10",
+  "standard": "0.12",
   "readings": [
     "needs a closer look",
     "needs a closer look",
@@ -15,40 +15,44 @@
   ],
   "source": {
     "version": null,
-    "extent": null,
+    "extent": "To Whom Do Language Models Align? Measuring Principal Hierarchies Under High-Stakes Competing Demands, ICML 2026 workshop page, abstract",
     "got": null
   },
-  "source_opened_by": [],
+  "source_opened_by": [
+    "Yui"
+  ],
   "rests_on": [
-    "S2",
-    "TX1",
-    "TS1"
+    "TX1"
   ],
   "questions": [
     {
       "id": "TX1",
+      "held": "fail",
+      "because": "The source is the page of the company the term comes from."
+    },
+    {
+      "id": "TX2",
       "held": "pass",
-      "because": "It is the company's page, and it is also the policy text that defines the term."
-    },
-    {
-      "id": "TS1",
-      "held": "yes",
-      "because": "Two readers quoted the sentence that explains it."
-    },
-    {
-      "id": "TN2",
-      "held": "no",
-      "because": "The entry claims only that the term is emerging."
+      "because": "Other authors use the term in a workshop paper that is also a preprint."
     }
   ],
-  "reason": "The term says whose instructions an AI follows and in what order, so it tells a user that they are one voice among several. It comes from one company, and use by others is so far seen only in a preprint.",
+  "reason": "The term tells a user that they are one voice among several. Its source is one company's document. Other authors have made it the subject of a workshop paper, which we have not found in published proceedings.",
   "entry_limits": {
     "must_not_repeat": "That other companies use the term.",
     "checked": "On 2027-01-01 the entry ties it to Anthropic's document."
   },
-  "waits_for": null,
+  "waits_for": "A peer-reviewed work on the term in this sense, in a journal or in published conference proceedings.",
   "would_change": null,
-  "history": [],
+  "history": [
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.10",
+      "reason": "The term says whose instructions an AI follows and in what order, so it tells a user that they are one voice among several. It comes from one company, and use by others is so far seen only in a preprint.",
+      "waits_for": null
+    }
+  ],
   "term": {
     "title": "Principal hierarchy",
     "status": "emerging",

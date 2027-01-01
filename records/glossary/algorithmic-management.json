@@ -3,45 +3,45 @@
   "shelf": "glossary",
   "id": "algorithmic-management",
   "citation": "Algorithmic management.",
-  "link": "https://www.ilo.org/algorithmic-management-workplace",
+  "link": "https://doi.org/10.1177/20539517211020332",
   "result": "listed",
   "decided_by": "Yui",
   "decided_on": "2027-01-01",
-  "standard": "0.10",
+  "standard": "0.12",
   "readings": [
-    "suggests not listing",
-    "suggests not listing",
-    "needs a closer look"
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
   ],
   "source": {
     "version": null,
-    "extent": null,
+    "extent": "Algorithmic management in a work context, Big Data & Society, 2021, read in part",
     "got": null
   },
-  "source_opened_by": [],
+  "source_opened_by": [
+    "Yui"
+  ],
   "rests_on": [
     "S2",
     "S3",
     "TX1",
-    "TX2"
+    "TS1"
   ],
-  "questions": [
-    {
-      "id": "TX1",
-      "held": "pass",
-      "because": "The International Labour Organization is a United Nations agency, and the page gives its own definition."
-    },
-    {
-      "id": "TX2",
-      "held": "pass",
-      "because": "A new search on 2027-01-01 found many works on the term, among them an article in Big Data and Society from 2021."
-    }
-  ],
-  "reason": "The term names software that assigns, watches and judges people's work. A United Nations agency defines it and it is widely used in research.",
+  "questions": [],
+  "reason": "A journal article has the term as its main subject, defines it, and asks what it does to workers and managers. All three readings suggested listing it.",
   "entry_limits": null,
   "waits_for": null,
   "would_change": null,
-  "history": [],
+  "history": [
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.10",
+      "reason": "The term names software that assigns, watches and judges people's work. A United Nations agency defines it and it is widely used in research.",
+      "waits_for": null
+    }
+  ],
   "term": {
     "title": "Algorithmic management",
     "status": "established",

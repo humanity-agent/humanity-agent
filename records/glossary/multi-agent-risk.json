@@ -4,10 +4,10 @@
   "id": "multi-agent-risk",
   "citation": "Multi-agent risk.",
   "link": "https://doi.org/10.3390/ai7080298",
-  "result": "wait",
-  "decided_by": "Claude",
+  "result": "not_listed",
+  "decided_by": "maintainer",
   "decided_on": "2027-01-01",
-  "standard": "0.11",
+  "standard": "0.12",
   "readings": [
     "suggests not listing",
     "suggests not listing",
@@ -15,7 +15,7 @@
   ],
   "source": {
     "version": null,
-    "extent": "Agentic AI Safety: A Structured Review of Open Problems and Their Regulatory Anchoring, AI 7(8), 298, 2026, section on multi-agent safety; Model AI Governance Framework for Agentic AI, version 1.5, pages 11 and 12",
+    "extent": "Agentic AI Safety: A Structured Review of Open Problems and Their Regulatory Anchoring, AI, 2026, section on multi-agent safety; Model AI Governance Framework for Agentic AI, version 1.5, pages 11 and 12",
     "got": null
   },
   "source_opened_by": [
@@ -28,21 +28,27 @@
   "questions": [
     {
       "id": "TX1",
-      "held": "unverified",
-      "because": "A peer-reviewed review uses the term in this sense in one section. Whether a section is enough is for the maintainer to decide."
+      "held": "fail",
+      "because": "The peer-reviewed review treats the term in one section and does not have it as its main subject."
     }
   ],
-  "reason": "One public body's wording is not enough to settle a term. A peer-reviewed review uses the term in this sense, in one section and not as its main subject. The work that defines it is a preprint.",
-  "entry_limits": {
-    "must_not_repeat": "That the review has the term as its main subject.",
-    "checked": "On 2027-01-01 the entry names the review and says which section was read."
-  },
-  "waits_for": "The maintainer's decision on whether a peer-reviewed article that treats the term in one section is enough, or a journal article that has the term as its main subject.",
-  "would_change": null,
-  "history": [],
+  "reason": "The maintainer's view is that the two words, multi-agent and risk, hardly need a separate explanation. This is a judgment call. A peer-reviewed review uses the term in this sense, but only in one section, and the work that defines it is a preprint.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": "A peer-reviewed work that has the term as its main subject in this sense, or a good case that readers need it explained.",
+  "history": [
+    {
+      "result": "wait",
+      "decided_by": "Claude",
+      "decided_on": "2027-01-01",
+      "standard": "0.11",
+      "reason": "One public body's wording is not enough to settle a term. A peer-reviewed review uses the term in this sense, in one section and not as its main subject. The work that defines it is a preprint.",
+      "waits_for": "The maintainer's decision on whether a peer-reviewed article that treats the term in one section is enough, or a journal article that has the term as its main subject."
+    }
+  ],
   "term": {
     "title": "Multi-agent risk",
-    "status": "emerging",
-    "used_by_others": "not checked"
+    "status": null,
+    "used_by_others": "found"
   }
 }

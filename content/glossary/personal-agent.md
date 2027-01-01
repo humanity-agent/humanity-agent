@@ -1,10 +1,10 @@
 ---
-title: "Personal agent"
+title: "Personal AI assistant"
 group: "Foundations"
 groupOrder: 1
 order: 3
 status: "emerging"
-variants: "personal AI assistant; personal AI agent; advanced AI assistant"
+variants: "personal agent; personal AI agent; advanced AI assistant"
 ---
 
 An AI agent that plans and carries out actions for one person, in line with what that person expects. People usually give it instructions in everyday language.

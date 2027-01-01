@@ -3,34 +3,63 @@
   "shelf": "glossary",
   "id": "human-in-the-loop",
   "citation": "Human-in-the-loop.",
-  "link": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=60419",
+  "link": "https://doi.org/10.1177/0306312717699716",
   "result": "listed",
   "decided_by": "Yui",
   "decided_on": "2027-01-01",
-  "standard": "0.10",
+  "standard": "0.12",
   "readings": [
     "suggests listing",
     "suggests listing",
-    "suggests listing"
+    "needs a closer look"
   ],
   "source": {
     "version": null,
-    "extent": null,
+    "extent": "The right to a human in the loop, Social Studies of Science, 2017, abstract; A survey of human-in-the-loop for machine learning, Future Generation Computer Systems, 2022, introduction in part; Ethics Guidelines for Trustworthy AI, section on human oversight",
     "got": null
   },
-  "source_opened_by": [],
+  "source_opened_by": [
+    "Yui"
+  ],
   "rests_on": [
     "S2",
     "S3",
-    "TX1",
-    "TX2"
+    "TX1"
   ],
-  "questions": [],
-  "reason": "The term says where a person stands while a system decides. All three readings suggested listing it.",
-  "entry_limits": null,
+  "questions": [
+    {
+      "id": "TX1",
+      "held": "pass",
+      "because": "The source is a journal article with the term in its title and as its subject."
+    },
+    {
+      "id": "TS1",
+      "held": "no",
+      "because": "The abstract has no defining sentence. The definition comes from the EU guidelines, and the entry says so."
+    },
+    {
+      "id": "TN1",
+      "held": "no",
+      "because": "Machine learning research uses the words in another sense, and the entry says so."
+    }
+  ],
+  "reason": "A journal article has a person's right to a human in the loop as its subject, and a journal survey covers the term in machine learning. The definition comes from EU expert guidelines, which stand beside them.",
+  "entry_limits": {
+    "must_not_repeat": "That the journal article gives the definition.",
+    "checked": "On 2027-01-01 the entry names the guidelines as the origin of the definition and gives both senses."
+  },
   "waits_for": null,
   "would_change": null,
-  "history": [],
+  "history": [
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.10",
+      "reason": "The term says where a person stands while a system decides. All three readings suggested listing it.",
+      "waits_for": null
+    }
+  ],
   "term": {
     "title": "Human-in-the-loop",
     "status": "established",

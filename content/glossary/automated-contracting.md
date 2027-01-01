@@ -11,3 +11,4 @@ Using automated systems, including AI, to form or carry out contracts. The UN tr
 
 - **Where a person comes in:** Parties remain free to agree whether and how such systems are used in their contracts.
 - **Source:** [UNCITRAL Model Law on Automated Contracting](https://uncitral.un.org/en/mlac) (international model law)
+- **Full text:** [Model Law with Guide to Enactment](https://uncitral.un.org/sites/default/files/2424674e-mlautomatedcontracting-rev1-ebook.pdf) (52 pages)
