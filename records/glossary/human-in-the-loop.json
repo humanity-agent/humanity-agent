@@ -9,13 +9,13 @@
   "decided_on": "2027-01-01",
   "standard": "0.12",
   "readings": [
-    "something is missing",
-    "something is missing",
-    "something is missing"
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
   ],
   "source": {
     "version": null,
-    "extent": "Approaching the human in the loop, Information & Communications Technology Law, 2022, full text; The right to a human in the loop, Social Studies of Science, 2017, abstract; A survey of human-in-the-loop for machine learning, Future Generation Computer Systems, 2022, full text of the open copy on arXiv; Ethics Guidelines for Trustworthy AI, section on human oversight",
+    "extent": "Approaching the human in the loop, Information & Communications Technology Law, 2022, full text; Constitutive vs. Corrective: A Causal Taxonomy of Human Runtime Involvement in AI Systems, AISoLA 2026 proceedings, full text of the authors' copy on arXiv; Let Me Take Over: Variable Autonomy for Meaningful Human Control, Frontiers in Artificial Intelligence, 2021, full text; Society-in-the-loop: programming the algorithmic social contract, Ethics and Information Technology, 2018, full text of the author's copy on arXiv; Ethics Guidelines for Trustworthy AI, section on human oversight; A survey of human-in-the-loop for machine learning, Future Generation Computer Systems, 2022, full text of the open copy on arXiv; The right to a human in the loop, Social Studies of Science, 2017, abstract",
     "got": null
   },
   "source_opened_by": [
@@ -30,28 +30,33 @@
     {
       "id": "TX1",
       "held": "pass",
-      "because": "It is a journal article with the human in the loop in its title, its keywords and its research question."
+      "because": "The main source is a journal article with the human in the loop in its title, its keywords and its research question. The publisher's page says all submissions are independently refereed."
     },
     {
       "id": "TX3",
       "held": "pass",
-      "because": "Two other articles we read in full, one on robots and one on human agency, use the term for a person who keeps control over what a system decides or does."
+      "because": "Two other journal articles we read in full use the term for a person with a part in how a system decides. They differ on how large that part is, and the entry says so."
     },
     {
       "id": "TS1",
       "held": "no",
-      "because": "The article quotes the EU guidelines for the definition, and the entry names them."
+      "because": "The readers found the definition in another article in the material. The main source quotes the EU guidelines for it. The entry takes its wording from papers that define the term themselves, and names them."
     },
     {
       "id": "TN1",
       "held": "no",
-      "because": "Machine learning research uses the words in another sense, and the entry says so."
+      "because": "The sources draw the line in different places, and the entry gives the strict reading, the broader ones and the machine learning sense."
+    },
+    {
+      "id": "TN2",
+      "held": "no",
+      "because": "A 2026 paper says the term is used in confusing ways. It keeps the term and proposes a clearer definition, so the term itself is not in dispute."
     }
   ],
-  "reason": "A journal article studies the person inside semi-automated decisions and asks whether that person can really do what the role expects. It is open to read in full. The definition it quotes comes from EU expert guidelines, which stand beside it.",
+  "reason": "A refereed journal article has the person inside automated decisions as its subject. Other papers define the term in their own words and draw the line in different places. The entry gives these readings and names where each comes from.",
   "entry_limits": {
-    "must_not_repeat": "That the article wrote the definition, or that the term has a fixed legal meaning.",
-    "checked": "On 2027-01-01 the entry names the guidelines as the origin of the definition, reports what the source says about legal meaning, and gives both senses."
+    "must_not_repeat": "That one definition is settled, that the 2026 paper reports how everyone uses the term, or that having a person in the loop means there is oversight.",
+    "checked": "On 2027-01-01 the entry gives the strict reading as a proposal, sets the broader readings beside it, and keeps the machine learning sense apart."
   },
   "waits_for": null,
   "would_change": null,
@@ -70,6 +75,14 @@
       "decided_on": "2027-01-01",
       "standard": "0.12",
       "reason": "A journal article has a person's right to a human in the loop as its subject, and a journal survey covers the term in machine learning. The definition comes from EU expert guidelines, which stand beside them.",
+      "waits_for": null
+    },
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.12",
+      "reason": "A journal article studies the person inside semi-automated decisions and asks whether that person can really do what the role expects. It is open to read in full. The definition it quotes comes from EU expert guidelines, which stand beside it.",
       "waits_for": null
     }
   ],

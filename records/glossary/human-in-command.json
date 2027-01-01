@@ -9,13 +9,13 @@
   "decided_on": "2027-01-01",
   "standard": "0.12",
   "readings": [
-    "suggests listing",
-    "needs a closer look",
-    "needs a closer look"
+    "suggests not listing",
+    "suggests not listing",
+    "suggests not listing"
   ],
   "source": {
     "version": null,
-    "extent": "Ethics Guidelines for Trustworthy AI, section on human oversight",
+    "extent": "Let Me Take Over: Variable Autonomy for Meaningful Human Control, Frontiers in Artificial Intelligence, 2021, full text; Ethics Guidelines for Trustworthy AI, section on human oversight",
     "got": null
   },
   "source_opened_by": [
@@ -28,10 +28,20 @@
     {
       "id": "TX1",
       "held": "fail",
-      "because": "The only source is guidance from an expert group, which version 0.12 does not accept alone."
+      "because": "The article is peer reviewed, but its main subject is variable autonomy and it explains this term in one sentence. The EU guidelines are not an accepted kind alone."
+    },
+    {
+      "id": "TS1",
+      "held": "no",
+      "because": "The article says what the term requires and credits the term to the EU guidelines. The full definition is in the guidelines."
+    },
+    {
+      "id": "TS2",
+      "held": "no",
+      "because": "The article is about variable autonomy."
     }
   ],
-  "reason": "The term keeps with a person the choice of whether a system is used at all. Its only source is a set of expert guidelines, and we have not found a peer-reviewed work with the term as its main subject in this sense.",
+  "reason": "The term keeps with a person the choice of whether a system is used at all. EU expert guidelines define it, and a journal article explains it briefly while studying something else. We have not found a peer-reviewed work with the term as its main subject.",
   "entry_limits": null,
   "waits_for": "A peer-reviewed work that has the term as its main subject in this sense.",
   "would_change": null,
@@ -43,6 +53,14 @@
       "standard": "0.10",
       "reason": "The guidelines of a European Union expert group define the term, and it keeps with a person the choice of whether a system is used at all.",
       "waits_for": null
+    },
+    {
+      "result": "wait",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.12",
+      "reason": "The term keeps with a person the choice of whether a system is used at all. Its only source is a set of expert guidelines, and we have not found a peer-reviewed work with the term as its main subject in this sense.",
+      "waits_for": "A peer-reviewed work that has the term as its main subject in this sense."
     }
   ],
   "term": {
