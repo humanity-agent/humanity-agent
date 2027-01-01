@@ -15,7 +15,7 @@
   ],
   "source": {
     "version": null,
-    "extent": "Algorithmic management in a work context, Big Data & Society, 2021, read in part",
+    "extent": "Algorithmic management in a work context, Big Data & Society, 2021, full text",
     "got": null
   },
   "source_opened_by": [
@@ -27,8 +27,14 @@
     "TX1",
     "TS1"
   ],
-  "questions": [],
-  "reason": "A journal article has the term as its main subject, defines it, and asks what it does to workers and managers. All three readings suggested listing it.",
+  "questions": [
+    {
+      "id": "TX1",
+      "held": "pass",
+      "because": "It is a journal article with the term in its title and as its main subject."
+    }
+  ],
+  "reason": "A journal article has the term as its main subject, says what it means, and asks what it does to workers and managers. All three readings suggested listing it.",
   "entry_limits": null,
   "waits_for": null,
   "would_change": null,
@@ -39,6 +45,14 @@
       "decided_on": "2027-01-01",
       "standard": "0.10",
       "reason": "The term names software that assigns, watches and judges people's work. A United Nations agency defines it and it is widely used in research.",
+      "waits_for": null
+    },
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.12",
+      "reason": "A journal article has the term as its main subject, defines it, and asks what it does to workers and managers. All three readings suggested listing it.",
       "waits_for": null
     }
   ],

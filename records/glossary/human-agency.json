@@ -15,7 +15,7 @@
   ],
   "source": {
     "version": null,
-    "extent": "Enhancing human agency through redress in Artificial Intelligence Systems, AI & Society, 2022, abstract; Ethics Guidelines for Trustworthy AI, section on human agency",
+    "extent": "Enhancing human agency through redress in Artificial Intelligence Systems, AI & Society, 2022, full text; Ethics Guidelines for Trustworthy AI, section on human agency",
     "got": null
   },
   "source_opened_by": [
@@ -24,9 +24,15 @@
   "rests_on": [
     "S2",
     "S3",
-    "TX1"
+    "TX1",
+    "TS1"
   ],
   "questions": [
+    {
+      "id": "S1",
+      "held": "1",
+      "because": "The term is a general one. The source applies it to people who deal with AI systems."
+    },
     {
       "id": "TX1",
       "held": "pass",
@@ -34,14 +40,14 @@
     },
     {
       "id": "TS1",
-      "held": "no",
-      "because": "The abstract has no defining sentence. The definition comes from the EU guidelines, and the entry says so."
+      "held": "yes",
+      "because": "The article says in its own words what human agency means for people who use AI systems."
     }
   ],
-  "reason": "A journal article has human agency in AI systems as its subject and argues for ways to contest what a system decides. That is the position this library looks from.",
+  "reason": "A journal article says what human agency means for people who deal with AI systems and argues for ways to contest what a system decides. That is the position this library looks from.",
   "entry_limits": {
-    "must_not_repeat": "That the journal article gives the definition.",
-    "checked": "On 2027-01-01 the entry names the guidelines as the origin of the definition."
+    "must_not_repeat": "That people already have the means of redress the article argues for.",
+    "checked": "On 2027-01-01 the entry gives redress as the source's argument and names the guidelines as also used for the definition."
   },
   "waits_for": null,
   "would_change": null,
@@ -52,6 +58,14 @@
       "decided_on": "2027-01-01",
       "standard": "0.10",
       "reason": "The guidelines of a European Union expert group say that people should be able to make informed, autonomous decisions about AI systems. That is the position this library looks from.",
+      "waits_for": null
+    },
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.12",
+      "reason": "A journal article has human agency in AI systems as its subject and argues for ways to contest what a system decides. That is the position this library looks from.",
       "waits_for": null
     }
   ],

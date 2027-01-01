@@ -9,13 +9,13 @@
   "decided_on": "2027-01-01",
   "standard": "0.12",
   "readings": [
+    "suggests listing",
     "needs a closer look",
-    "needs a closer look",
-    "needs a closer look"
+    "suggests listing"
   ],
   "source": {
     "version": null,
-    "extent": "Trusted Autonomy Between Humans and Robots: Toward Human-on-the-Loop in Robotics and Autonomous Systems, IEEE Systems, Man, and Cybernetics Magazine, 2017, abstract and the visible part of one section; and the magazine's information for authors; Ethics Guidelines for Trustworthy AI, section on human oversight",
+    "extent": "Trusted Autonomy Between Humans and Robots: Toward Human-on-the-Loop in Robotics and Autonomous Systems, IEEE Systems, Man, and Cybernetics Magazine, 2017, full text; and the magazine's About page on IEEE Xplore; Ethics Guidelines for Trustworthy AI, section on human oversight",
     "got": null
   },
   "source_opened_by": [
@@ -24,29 +24,35 @@
   "rests_on": [
     "S2",
     "S3",
-    "TX1"
+    "TX1",
+    "TS1"
   ],
   "questions": [
     {
       "id": "TX1",
       "held": "pass",
-      "because": "The readers noted that the article page does not mention review. The magazine's own page says every paper is reviewed."
+      "because": "The article has the term in its title and as its subject. The magazine's own page says every published article was reviewed by at least two independent reviewers."
     },
     {
       "id": "TX3",
-      "held": "unverified",
-      "because": "The part of the article we could read does not define the term, so its meaning could not be compared."
+      "held": "pass",
+      "because": "Another journal article we read in full uses the term for people who monitor and supervise an AI system and can intervene if necessary."
     },
     {
       "id": "TS1",
-      "held": "unknown",
-      "because": "The rest of the article is behind a sign-in. The definition comes from the EU guidelines, and the entry says so."
+      "held": "yes",
+      "because": "The article states what such systems are, and credits an earlier working paper for it."
+    },
+    {
+      "id": "TN1",
+      "held": "no",
+      "because": "The EU guidelines word the term differently, and the entry gives both."
     }
   ],
-  "reason": "A reviewed article has the term in its title and asks what it takes for a person to trust such a system. The definition comes from EU expert guidelines, which stand beside it.",
+  "reason": "A reviewed article defines the term and asks what it takes for a person to trust a system they supervise. The EU expert guidelines word it differently, and the entry gives both.",
   "entry_limits": {
-    "must_not_repeat": "That the article gives the definition, or that it was read in full.",
-    "checked": "On 2027-01-01 the entry says what was read and names the guidelines as the origin of the definition."
+    "must_not_repeat": "That the article coined the term, or that it covers AI systems of every kind. It is about robots and autonomous systems.",
+    "checked": "On 2027-01-01 the definition follows the full text of the article and gives the EU wording beside it."
   },
   "waits_for": null,
   "would_change": null,
@@ -57,6 +63,14 @@
       "decided_on": "2027-01-01",
       "standard": "0.10",
       "reason": "The term names a person who watches a system and can step in. All three readings suggested listing it.",
+      "waits_for": null
+    },
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.12",
+      "reason": "A reviewed article has the term in its title and asks what it takes for a person to trust such a system. The definition comes from EU expert guidelines, which stand beside it.",
       "waits_for": null
     }
   ],

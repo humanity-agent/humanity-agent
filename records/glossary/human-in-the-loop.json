@@ -3,19 +3,19 @@
   "shelf": "glossary",
   "id": "human-in-the-loop",
   "citation": "Human-in-the-loop.",
-  "link": "https://doi.org/10.1177/0306312717699716",
+  "link": "https://doi.org/10.1080/13600834.2021.1958860",
   "result": "listed",
   "decided_by": "Yui",
   "decided_on": "2027-01-01",
   "standard": "0.12",
   "readings": [
-    "suggests listing",
-    "suggests listing",
-    "needs a closer look"
+    "something is missing",
+    "something is missing",
+    "something is missing"
   ],
   "source": {
     "version": null,
-    "extent": "The right to a human in the loop, Social Studies of Science, 2017, abstract; A survey of human-in-the-loop for machine learning, Future Generation Computer Systems, 2022, introduction in part; Ethics Guidelines for Trustworthy AI, section on human oversight",
+    "extent": "Approaching the human in the loop, Information & Communications Technology Law, 2022, full text; The right to a human in the loop, Social Studies of Science, 2017, abstract; A survey of human-in-the-loop for machine learning, Future Generation Computer Systems, 2022, full text of the open copy on arXiv; Ethics Guidelines for Trustworthy AI, section on human oversight",
     "got": null
   },
   "source_opened_by": [
@@ -30,12 +30,17 @@
     {
       "id": "TX1",
       "held": "pass",
-      "because": "The source is a journal article with the term in its title and as its subject."
+      "because": "It is a journal article with the human in the loop in its title, its keywords and its research question."
+    },
+    {
+      "id": "TX3",
+      "held": "pass",
+      "because": "Two other articles we read in full, one on robots and one on human agency, use the term for a person who keeps control over what a system decides or does."
     },
     {
       "id": "TS1",
       "held": "no",
-      "because": "The abstract has no defining sentence. The definition comes from the EU guidelines, and the entry says so."
+      "because": "The article quotes the EU guidelines for the definition, and the entry names them."
     },
     {
       "id": "TN1",
@@ -43,10 +48,10 @@
       "because": "Machine learning research uses the words in another sense, and the entry says so."
     }
   ],
-  "reason": "A journal article has a person's right to a human in the loop as its subject, and a journal survey covers the term in machine learning. The definition comes from EU expert guidelines, which stand beside them.",
+  "reason": "A journal article studies the person inside semi-automated decisions and asks whether that person can really do what the role expects. It is open to read in full. The definition it quotes comes from EU expert guidelines, which stand beside it.",
   "entry_limits": {
-    "must_not_repeat": "That the journal article gives the definition.",
-    "checked": "On 2027-01-01 the entry names the guidelines as the origin of the definition and gives both senses."
+    "must_not_repeat": "That the article wrote the definition, or that the term has a fixed legal meaning.",
+    "checked": "On 2027-01-01 the entry names the guidelines as the origin of the definition, reports what the source says about legal meaning, and gives both senses."
   },
   "waits_for": null,
   "would_change": null,
@@ -57,6 +62,14 @@
       "decided_on": "2027-01-01",
       "standard": "0.10",
       "reason": "The term says where a person stands while a system decides. All three readings suggested listing it.",
+      "waits_for": null
+    },
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.12",
+      "reason": "A journal article has a person's right to a human in the loop as its subject, and a journal survey covers the term in machine learning. The definition comes from EU expert guidelines, which stand beside them.",
       "waits_for": null
     }
   ],
