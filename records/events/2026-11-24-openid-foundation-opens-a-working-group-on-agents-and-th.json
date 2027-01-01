@@ -1,0 +1,49 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-11-24-openid-foundation-opens-a-working-group-on-agents-and-th",
+  "citation": "OpenID Foundation. OpenID Foundation opens a working group on agents and the people they act for. 2026-11-24.",
+  "link": "https://openid.net/announcing-the-agent-auth-aauth-working-group/",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Foundation announcement, 24 November 2026",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "EX3",
+      "held": "pass",
+      "because": "The announcement is where the foundation records the start of the group."
+    }
+  ],
+  "reason": "Standards work on the tie between an agent and its person, including consent and oversight.",
+  "entry_limits": {
+    "must_not_repeat": "That a finished specification exists.",
+    "checked": "On 2027-01-01 the entry says the group will write specifications."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2024-02-14-tribunal-holds-an-airline-responsible-for-what-its-chatb",
+  "citation": "British Columbia Civil Resolution Tribunal, Canada. Tribunal holds an airline responsible for what its chatbot told a customer. 2024-02-14.",
+  "link": "https://decisions.civilresolutionbc.ca/crt/crtd/en/item/525448/index.do?iframe=true",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Decision, date line and reasons",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [],
+  "reason": "The decision itself was read, and the entry's two findings are in it.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

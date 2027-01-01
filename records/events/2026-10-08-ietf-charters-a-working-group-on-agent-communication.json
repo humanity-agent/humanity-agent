@@ -1,0 +1,50 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-10-08-ietf-charters-a-working-group-on-agent-communication",
+  "citation": "Internet Engineering Task Force. IETF charters a working group on agent communication. 2026-10-08.",
+  "link": "https://datatracker.ietf.org/wg/agentproto/history/",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Working group history; Charter",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "S2",
+      "held": "1",
+      "because": "The readers saw only the history page. The charter names the human user the agent acts for."
+    },
+    {
+      "id": "S3",
+      "held": "1",
+      "because": "Mostly protocol work, with the user's identity and permissions among its concerns."
+    }
+  ],
+  "reason": "The charter puts a human user among those an agent acts for and separates the agent's identity from the user's. The history page alone did not show this.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

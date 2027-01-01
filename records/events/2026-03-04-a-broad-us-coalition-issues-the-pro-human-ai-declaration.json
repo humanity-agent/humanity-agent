@@ -1,0 +1,49 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-03-04-a-broad-us-coalition-issues-the-pro-human-ai-declaration",
+  "citation": "Coalition of organisations and individuals; published by the Future of Life Institute. A broad US coalition issues the Pro-Human AI Declaration. 2026-03-04.",
+  "link": "https://humanstatement.org/",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Declaration, whole text",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "ES2",
+      "held": "no",
+      "because": "The declaration's site gives March 2026 without a day. The day comes from the publisher's press release."
+    }
+  ],
+  "reason": "A statement on the place AI should take in people's relationships. Every principle the entry names is in the text.",
+  "entry_limits": {
+    "must_not_repeat": "That the declaration itself is dated 4 March 2026.",
+    "checked": "On 2027-01-01 the entry was corrected on this point."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the actor's announcement",
+    "check_again": null
+  }
+}

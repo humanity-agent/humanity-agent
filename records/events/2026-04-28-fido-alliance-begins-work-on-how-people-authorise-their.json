@@ -1,0 +1,49 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-04-28-fido-alliance-begins-work-on-how-people-authorise-their",
+  "citation": "FIDO Alliance. FIDO Alliance begins work on how people authorise their agents. 2026-04-28.",
+  "link": "https://fidoalliance.org/fido-alliance-to-develop-standards-for-trusted-ai-agent-interactions/",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "FIDO Alliance announcement, 28 April 2026",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "EX3",
+      "held": "pass",
+      "because": "The announcement is where the alliance records the start of the group."
+    }
+  ],
+  "reason": "Standards work on how a person authorises an agent. The entry reports the start of the work and claims no finished standard.",
+  "entry_limits": {
+    "must_not_repeat": "That a finished standard exists.",
+    "checked": "On 2027-01-01 the entry speaks only of work begun."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

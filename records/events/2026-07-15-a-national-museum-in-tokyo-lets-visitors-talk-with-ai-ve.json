@@ -1,0 +1,49 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-07-15-a-national-museum-in-tokyo-lets-visitors-talk-with-ai-ve",
+  "citation": "Miraikan, Japan, with Sony Computer Science Laboratories and Koozyt, Inc.. A national museum in Tokyo lets visitors talk with AI versions of its own staff. 2026-07-15.",
+  "link": "https://www.miraikan.jst.go.jp/events/202607154637.html",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Museum event page, in Japanese",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "EX3",
+      "held": "pass",
+      "because": "The museum's event page is the record of the trial it opened."
+    }
+  ],
+  "reason": "Members of the public talked with AI modelled on named kinds of staff, with consent, in a public museum. The entry leaves out one of the three organisers.",
+  "entry_limits": {
+    "must_not_repeat": "That only Miraikan and Sony CSL ran the trial.",
+    "checked": "On 2027-01-01 the entry was corrected on this point."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

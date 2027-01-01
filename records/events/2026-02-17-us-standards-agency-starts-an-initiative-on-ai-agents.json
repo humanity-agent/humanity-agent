@@ -1,0 +1,54 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-02-17-us-standards-agency-starts-an-initiative-on-ai-agents",
+  "citation": "US National Institute of Standards and Technology. US standards agency starts an initiative on AI agents. 2026-02-17.",
+  "link": "https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "NIST news release, 17 February 2026; Initiative page",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "S2",
+      "held": "1",
+      "because": "Users are named as those the agent acts for. Most of the release is about industry."
+    },
+    {
+      "id": "S3",
+      "held": "1",
+      "because": "Interoperability and security share the page with the user's interest."
+    },
+    {
+      "id": "EX3",
+      "held": "pass",
+      "because": "The release is the act of launching the initiative."
+    }
+  ],
+  "reason": "A public standards body took up how agents act for their users. The entry keeps to that aim.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

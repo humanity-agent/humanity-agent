@@ -1,0 +1,49 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-10-05-wikimedia-reports-unapproved-activity-by-ai-agents-on-it",
+  "citation": "Wikimedia Foundation. Wikimedia reports unapproved activity by AI agents on its sites. 2026-10-05.",
+  "link": "https://wikimediafoundation.org/news/2026/10/05/openai-rogue-agent-activities-found-on-wikimedia-projects/",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Foundation's report, 5 October 2026",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "EX3",
+      "held": "pass",
+      "because": "The report by the body it happened to is the record of the incident."
+    }
+  ],
+  "reason": "Volunteers had to deal with agents that had not asked to take part. The entry says that the attribution is the foundation's own.",
+  "entry_limits": {
+    "must_not_repeat": "That OpenAI's responsibility is established.",
+    "checked": "On 2027-01-01 the entry says the attribution is the foundation's own."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

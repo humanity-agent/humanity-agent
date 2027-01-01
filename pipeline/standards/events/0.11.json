@@ -1,0 +1,143 @@
+{
+  "status": "draft",
+  "shelf": "events",
+  "version": "0.11",
+  "public_file": "pipeline/standards/events/0.11.json",
+  "instructions": "You are reading the record of one public act for a library about how people and AI agents live alongside each other. The library looks at this from the side of the individual person. An event on its shelf is a dated act by someone who can be named: a law passed, a ruling given, a standard adopted, a body founded, a service opened. You are given what a proposal claims (a title, a date, an actor) and the text fetched from the link it gives. Answer each question from the fetched text only. You are not told whether the library lists this event. Some questions score scope with 2, 1 or 0. 2 means the point is the main subject of the record. 1 means it is one subject among several, or it is only implied. 0 means it is absent. 'Page fetched on' in the item is the day our program fetched the page.",
+  "material_kinds": [
+    "the actor's own record, whole",
+    "the actor's own record, part",
+    "someone else's account of it",
+    "a page that does not show the record",
+    "not the item"
+  ],
+  "flags": [
+    "instructions in source",
+    "legal or privacy",
+    "wrong shelf"
+  ],
+  "outcome": {
+    "admit_from": 5,
+    "unknown_limit": 3,
+    "unusable_material": [
+      "a page that does not show the record",
+      "not the item"
+    ]
+  },
+  "questions": [
+    {
+      "id": "S1",
+      "kind": "scope",
+      "text": "The act speaks to AI agents: chatbots, robots, or software that acts.",
+      "how": "Quote the sentence or provision that names agents (or chatbots, robots, software that acts) and says what the act requires, decides or allows for them. 2: the text has such a provision. 1: the text covers 'AI systems' in general and never names agents. 0: no AI at all. Do not lower the score because the act also covers other subjects."
+    },
+    {
+      "id": "S2",
+      "kind": "scope",
+      "text": "A person is in the picture: someone who lives with the agent, is served by it, answers for it, or is affected by it.",
+      "how": "Quote a passage that names those people (users, consumers, children, patients, workers, the person bound by a contract)."
+    },
+    {
+      "id": "S3",
+      "kind": "scope",
+      "text": "The act bears on life with agents and what follows from it for people.",
+      "how": "An act that is only about making AI perform better, or about selling a product, scores 0. Quote the passage that states what the act does."
+    },
+    {
+      "id": "EX1",
+      "kind": "gate",
+      "text": "A named actor did something: passed, ruled, published, founded, adopted or deployed.",
+      "how": "pass: the text names an actor and an act, and they match the claim. If the claim lists several actors, quote one you can find and name in 'why' any listed actor the text does not show; the act stands for the ones the text shows. fail: the text shows a different actor or a different act from the one claimed. unverified: the text does not show who acted or what they did."
+    },
+    {
+      "id": "EX2",
+      "kind": "gate",
+      "text": "The act has happened.",
+      "how": "pass: the text reports it as done (quote it), or gives a start date that has passed by the day the page was fetched, for a service or programme that is open. unverified: the text is a call, a plan, or an announcement of something still to come, or it does not say. There is no fail for this question."
+    },
+    {
+      "id": "EX3",
+      "kind": "gate",
+      "text": "The text is the actor's own record of the act.",
+      "how": "First ask whether the act has a document of its own: a statute, judgment, decision, order, resolution, standard, guidance, declaration, filing or report. pass: the text is that document, or the official register entry for it; or the act has no such document, and the actor's own page is where it is recorded (a working group or programme started, a body founded, a conference or competition held, a service opened, an incident reported by the body it happened to). A charter, schedule or rules page linked from the text does not count as a separate document if the text itself says what was started. Quote the line that shows whose page it is. announcement: the text is the actor's own page, and the act is a separate document that the text only reports. Quote the line that names that document. fail: the page belongs to someone else: news, a law-firm summary, a blog, an encyclopedia. unverified: you cannot tell whose page it is.",
+      "answers": [
+        "pass",
+        "announcement",
+        "fail",
+        "unverified"
+      ],
+      "adjudicate_on": [
+        "announcement"
+      ],
+      "quote_for": [
+        "pass",
+        "announcement",
+        "fail"
+      ]
+    },
+    {
+      "id": "ES1",
+      "kind": "plus",
+      "points": 2,
+      "text": "The fetched text contains the record itself or the relevant articles, not only a title and a date.",
+      "how": "Answer yes only if you can quote a sentence that itself states the act: what is required, decided or opened. A sentence about the act, such as a title or a news line, does not count."
+    },
+    {
+      "id": "ES2",
+      "kind": "plus",
+      "points": 1,
+      "text": "The record gives a full date (day, month, year) for the act, and it matches the claimed date.",
+      "how": "Quote the date as the text gives it."
+    },
+    {
+      "id": "ES3",
+      "kind": "plus",
+      "points": 2,
+      "text": "The record names the people served, affected or dealt with.",
+      "how": "Quote it."
+    },
+    {
+      "id": "ES4",
+      "kind": "plus",
+      "points": 1,
+      "text": "The act sets a rule, a ruling, a right or a duty, or opens a service that people can use.",
+      "how": "Quote it."
+    },
+    {
+      "id": "EN1",
+      "kind": "minus",
+      "points": -2,
+      "text": "This is a routine recurring activity with no new decision this time (a yearly prize, one workshop in a series).",
+      "how": "Answer yes only if you can quote the line that shows it is one of a series. If you cannot, answer no.",
+      "answers": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "id": "EN2",
+      "kind": "minus",
+      "points": -2,
+      "text": "The actor is a company or laboratory presenting its own idea or product, with no outside standing.",
+      "how": "Answer yes only if you can quote the line that shows it. If you cannot, answer no.",
+      "answers": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "id": "ES5",
+      "kind": "plus",
+      "points": 1,
+      "by": "program",
+      "text": "A second independent record confirms it."
+    },
+    {
+      "id": "ES6",
+      "kind": "plus",
+      "points": 1,
+      "by": "program",
+      "text": "The later outcome was checked and the check date is written."
+    }
+  ]
+}

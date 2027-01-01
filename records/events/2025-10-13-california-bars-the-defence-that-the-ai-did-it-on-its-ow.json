@@ -1,0 +1,45 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2025-10-13-california-bars-the-defence-that-the-ai-did-it-on-its-ow",
+  "citation": "State of California. California bars the defence that \\\"the AI did it on its own\\\". 2025-10-13.",
+  "link": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB316",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "AB 316, section 1714.46, whole text",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "S1",
+      "held": "1",
+      "because": "The law says artificial intelligence and never says agent. It is about AI said to have acted on its own."
+    }
+  ],
+  "reason": "The law keeps people and companies answerable when an AI is said to have acted alone. That is the library's question even though the word agent is absent.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

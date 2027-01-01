@@ -36,7 +36,8 @@ Tell us which record you mean and what you see differently. A passage from the s
 | Part | Today |
 |---|---|
 | Papers | Every paper on the site has a record. |
-| Terms and events | The standards are drafts. Entries are being read against them, and there are no records yet. |
+| Events | The standard is a draft. Each event has a record under `records/events/`. |
+| Terms | The standard is a draft. Entries are being read against it, and there are no records yet. |
 | Open calls | They come from another directory and do not go through this path. |
 | Checks on GitHub | A proposed change is checked for wording, for whether the site still builds, and for whether the records are well formed. |
 | Trial on GitHub | A maintainer can start a run that looks up the public record of one paper. It changes nothing. |

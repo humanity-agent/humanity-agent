@@ -1,0 +1,43 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-08-04-us-appeals-court-says-the-user-not-the-ai-company-access",
+  "citation": "US Court of Appeals for the Ninth Circuit. US appeals court says the user, not the AI company, accessed the website. 2026-08-04.",
+  "link": "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/08/04/26-1444.pdf",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Opinion, summary and conclusion",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [],
+  "reason": "The ruling treats access by a person's agent as access by the person, under the laws before the court. The entry keeps the court's own limits.",
+  "entry_limits": {
+    "must_not_repeat": "That the court set a general rule for AI agents.",
+    "checked": "On 2027-01-01 the entry says it did not."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

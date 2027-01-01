@@ -13,7 +13,9 @@ This check fails when a record is malformed or disagrees with the library:
     would change the decision
   - the made-up example no longer gives the suggestions it states
 
-A paper on the site with no record is only mentioned. A newly proposed paper has none yet.
+  - an event record that does not say where its date comes from
+
+A paper or event on the site with no record is only mentioned. A newly proposed one has none yet.
 """
 from __future__ import annotations
 
@@ -28,6 +30,7 @@ FIELDS = ["format", "shelf", "id", "citation", "link", "result", "decided_by", "
           "waits_for", "would_change", "history"]
 RESULTS = {"listed", "wait", "not_listed"}
 WHO = {"maintainer", "Yui", "Claude"}
+DATE_FROM = {"the record", "the actor's announcement", "press", "page history"}
 READINGS = {"suggests listing", "needs a closer look", "something is missing", "suggests not listing"}
 
 
@@ -40,8 +43,9 @@ def main() -> int:
         except ValueError as e:
             bad.append(f"{rel}: not valid JSON ({e})")
             continue
-        missing = [f for f in FIELDS if f not in r]
-        extra = [f for f in r if f not in FIELDS]
+        fields = FIELDS + (["event"] if p.parent.name == "events" else [])
+        missing = [f for f in fields if f not in r]
+        extra = [f for f in r if f not in fields]
         if missing or extra:
             bad.append(f"{rel}: missing {missing}, not allowed {extra}")
             continue
@@ -68,11 +72,18 @@ def main() -> int:
             bad.append(f"{rel}: wait without waits_for")
         if r["result"] == "not_listed" and not (r["would_change"] and r["rests_on"]):
             bad.append(f"{rel}: not_listed without would_change or rests_on")
+        if shelf == "events":
+            ev = r["event"] or {}
+            again = ev.get("check_again")
+            ok = set(ev) == {"date_from", "check_again"} and ev.get("date_from") in DATE_FROM
+            if not ok or not (again is None or set(again) == {"on", "for"}):
+                bad.append(f"{rel}: event does not say where the date comes from, or check_again is malformed")
         if not (r["reason"] or "").strip():
             bad.append(f"{rel}: no reason")
-    for p in sorted((ROOT / "content" / "papers").glob("*.md")):
-        if ("papers", p.stem) not in seen:
-            notes.append(f"content/papers/{p.name}: no record yet")
+    for shelf in ("papers", "events"):
+        for p in sorted((ROOT / "content" / shelf).glob("*.md")):
+            if (shelf, p.stem) not in seen:
+                notes.append(f"content/{shelf}/{p.name}: no record yet")
     ex = subprocess.run([sys.executable, str(ROOT / "pipeline" / "outcome.py"),
                          str(ROOT / "pipeline" / "standards" / "papers" / "0.12.json"),
                          str(ROOT / "pipeline" / "examples" / "made-up-paper.json")], capture_output=True, text=True)

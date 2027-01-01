@@ -1,0 +1,46 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2022-04-11-china-s-top-court-publishes-an-ai-companion-case-as-a-mo",
+  "citation": "Supreme People's Court of China; Beijing Internet Court. China's top court publishes an \\\"AI companion\\\" case as a model personality-rights ruling. 2022-04-11.",
+  "link": "https://www.court.gov.cn/zixun/xiangqing/354261.html",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Case 4, the AI companion app",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "S3",
+      "held": "2",
+      "because": "The case is one of several on the page, but it is the whole of the act this entry records."
+    }
+  ],
+  "reason": "The Supreme People's Court published the case on its own site. It decides what may be done with a real person inside a companion app.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

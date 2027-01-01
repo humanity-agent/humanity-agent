@@ -1,0 +1,43 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-11-01-privacy-authorities-adopt-a-resolution-on-ai-agents",
+  "citation": "Global Privacy Assembly. Privacy authorities adopt a resolution on AI agents. 2026-11-01.",
+  "link": "https://www.priv.gc.ca/en/about-the-opc/what-we-do/international-collaboration/international-privacy-networks/res-20261119-gpa-ai-agentic/",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Resolution, date line and emphasis on accountability",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [],
+  "reason": "Privacy authorities state that duties to people continue when an agent acts. The entry shows that the day is not given.",
+  "entry_limits": {
+    "must_not_repeat": "That the resolution was adopted on 1 November. The file name only holds the month.",
+    "checked": "On 2027-01-01 the entry says the day is not given."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

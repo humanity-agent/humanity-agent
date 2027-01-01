@@ -1,0 +1,60 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-09-01-first-ai-philosophy-competition-announced",
+  "citation": "Zachary Goodsell and Elliott Thornley; funded by Forethought Research. First AI Philosophy Competition announced. 2026-09-01.",
+  "link": "https://www.zacharygoodsell.com/ai-philosophy-competition",
+  "result": "listed",
+  "decided_by": "maintainer",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "suggests not listing",
+    "suggests not listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Competition page",
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S3",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "S1",
+      "held": "1",
+      "because": "AI writes the essays. The page does not speak of agents."
+    },
+    {
+      "id": "S2",
+      "held": "1",
+      "because": "People enter, report how the work was made, and judge it."
+    },
+    {
+      "id": "S3",
+      "held": "1",
+      "because": "The stated purpose is to gauge what AI can do. What bears on people is that a community judges AI work in its own field in the open."
+    },
+    {
+      "id": "EX3",
+      "held": "pass",
+      "because": "The organisers' page is the record of the competition."
+    }
+  ],
+  "reason": "Listed by the maintainer. Two of three readings suggested not listing it, because the page speaks of AI ability. The maintainer listed it for the other side of the event: philosophers judging AI work in public.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the actor's announcement",
+    "check_again": {
+      "on": "2027-02-01",
+      "for": "Competition results"
+    }
+  }
+}

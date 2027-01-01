@@ -1,0 +1,49 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2025-09-11-us-regulator-orders-seven-companies-to-explain-their-ai",
+  "citation": "US Federal Trade Commission. US regulator orders seven companies to explain their AI companion chatbots. 2025-09-11.",
+  "link": "https://www.ftc.gov/system/files/ftc_gov/pdf/AICompanionChatbot6%28b%29Order.pdf",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Order template, FTC matter P254500; FTC announcement",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "ES2",
+      "held": "no",
+      "because": "The order is an undated template. The date comes from the announcement."
+    }
+  ],
+  "reason": "The order itself shows what the regulator asked about companion chatbots. The entry should say that its date is that of the announcement.",
+  "entry_limits": {
+    "must_not_repeat": "That the order itself is dated 11 September 2025.",
+    "checked": "On 2027-01-01 the entry was corrected on this point."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the actor's announcement",
+    "check_again": null
+  }
+}

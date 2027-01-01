@@ -1,0 +1,46 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-03-09-uk-regulator-says-a-business-answers-for-its-ai-agent-as",
+  "citation": "UK Competition and Markets Authority. UK regulator says a business answers for its AI agent as it does for an employee. 2026-03-09.",
+  "link": "https://www.gov.uk/government/publications/complying-with-consumer-law-when-using-ai-agents/complying-with-consumer-law-when-using-ai-agents",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "CMA guidance, opening section",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "ES2",
+      "held": "no",
+      "because": "The text shows its update date. The first publication date is on the publication page."
+    }
+  ],
+  "reason": "The guidance says plainly who answers to the customer. The entry states that the later version is the one read.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

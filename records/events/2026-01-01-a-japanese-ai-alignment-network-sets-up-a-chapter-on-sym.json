@@ -1,0 +1,50 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-01-01-a-japanese-ai-alignment-network-sets-up-a-chapter-on-sym",
+  "citation": "AI Alignment Network (ALIGN), Japan. A Japanese AI alignment network sets up a chapter on symbiosis between humans and AI. 2026-01-01.",
+  "link": "https://intelligence-symbiosis.net/en/",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Chapter site, founding notice",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "S1",
+      "held": "1",
+      "because": "The chapter speaks of AI in general."
+    },
+    {
+      "id": "EX3",
+      "held": "pass",
+      "because": "The chapter's own dated notice is the record of its founding."
+    }
+  ],
+  "reason": "A standing group whose stated purpose is humans and AI living in symbiosis. The founding is dated and signed by the body that did it.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

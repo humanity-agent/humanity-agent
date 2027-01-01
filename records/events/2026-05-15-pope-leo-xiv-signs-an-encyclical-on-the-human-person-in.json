@@ -1,0 +1,43 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-05-15-pope-leo-xiv-signs-an-encyclical-on-the-human-person-in",
+  "citation": "Pope Leo XIV, Holy See. Pope Leo XIV signs an encyclical on the human person in the time of AI. 2026-05-15.",
+  "link": "https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html",
+  "result": "listed",
+  "decided_by": "maintainer",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Passage on artificial imitation of human communication, and closing date",
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "S1",
+      "held": "1",
+      "because": "The letter covers AI and much else. One passage speaks directly of simulated relationships."
+    }
+  ],
+  "reason": "Listed by the maintainer. A major religious institution took a position on people forming bonds with machines, and the entry keeps to that passage.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

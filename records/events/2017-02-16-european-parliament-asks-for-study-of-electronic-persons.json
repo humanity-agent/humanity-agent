@@ -1,0 +1,40 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2017-02-16-european-parliament-asks-for-study-of-electronic-persons",
+  "citation": "European Parliament. European Parliament asks for study of \\\"electronic persons\\\" status. 2017-02-16.",
+  "link": "https://www.europarl.europa.eu/doceo/document/TA-8-2017-0051_EN.html",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Paragraph on options for liability",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [],
+  "reason": "The adopted text asks who answers for damage by an autonomous machine. The entry states that the status was an option to consider and that no law was made.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-01-22-singapore-launches-a-governance-framework-for-ai-agents",
+  "citation": "Infocomm Media Development Authority, Singapore. Singapore launches a governance framework for AI agents. 2026-01-22.",
+  "link": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/press-releases/2026/new-model-ai-governance-framework-for-agentic-ai",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "something is missing",
+    "something is missing",
+    "something is missing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "IMDA announcement; Framework version 1.5, cover, summary, changes and section 2.2",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "S2",
+      "held": "2",
+      "because": "The framework names deployers, human overseers and end users, and says what each should do."
+    },
+    {
+      "id": "EX3",
+      "held": "pass",
+      "because": "The framework carries the authority's name and was read."
+    }
+  ],
+  "reason": "The readings saw an almost empty announcement page. The framework answers what they could not. The launch date comes from the announcement and the contents from a later version, so the entry must keep the two apart.",
+  "entry_limits": {
+    "must_not_repeat": "That the contents described are those of the January version.",
+    "checked": "On 2027-01-01 the entry was corrected on this point."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the actor's announcement",
+    "check_again": null
+  }
+}

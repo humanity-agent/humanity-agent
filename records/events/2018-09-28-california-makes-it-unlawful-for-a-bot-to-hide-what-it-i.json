@@ -1,0 +1,40 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2018-09-28-california-makes-it-unlawful-for-a-bot-to-hide-what-it-i",
+  "citation": "State of California. California makes it unlawful for a bot to hide what it is in order to sell or sway a vote. 2018-09-28.",
+  "link": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=201720180SB1001",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Chaptered bill, heading and section 17941",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [],
+  "reason": "The statute gives people a limited protection against being deceived about dealing with a bot. Date and terms match the entry.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

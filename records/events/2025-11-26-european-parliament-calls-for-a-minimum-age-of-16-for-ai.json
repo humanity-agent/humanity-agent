@@ -1,0 +1,48 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2025-11-26-european-parliament-calls-for-a-minimum-age-of-16-for-ai",
+  "citation": "European Parliament. European Parliament calls for a minimum age of 16 for AI companions. 2025-11-26.",
+  "link": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:C_202601708",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "suggests listing",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Adopted text, paragraph on a digital age limit; HowTheyVote, roll-call page; Parliament's Legislative Observatory summary",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "S3",
+      "held": "1",
+      "because": "AI companions are one of several services the resolution covers."
+    }
+  ],
+  "reason": "The resolution names AI companions and proposes an age limit for them. The vote count in the entry is right. Its sentence on access from 13 goes further than the text and must be corrected.",
+  "entry_limits": {
+    "must_not_repeat": "That Parliament called for access to AI companions from the age of 13. It asked a panel to assess that limit.",
+    "checked": "On 2027-01-01 the entry was corrected on this point."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2025-05-20-us-court-lets-most-claims-over-a-teenager-s-death-and-an",
+  "citation": "US District Court, Middle District of Florida. US court lets most claims over a teenager's death and an AI companion app go forward. 2025-05-20.",
+  "link": "https://storage.courtlistener.com/recap/gov.uscourts.flmd.433581/gov.uscourts.flmd.433581.115.0.pdf",
+  "result": "listed",
+  "decided_by": "maintainer",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Order, conclusion and section on speech",
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [],
+  "reason": "The ruling let a family's case against the maker of a companion app go forward. The entry says that no one was found liable and how the case ended.",
+  "entry_limits": {
+    "must_not_repeat": "That the court found the company liable, or that the case ended in a ruling on liability.",
+    "checked": "On 2027-01-01 the entry says that it did not."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-01-20-ieee-publishes-a-standard-for-people-to-set-their-own-pr",
+  "citation": "IEEE Standards Association. IEEE publishes a standard for people to set their own privacy terms with services and AI agents. 2026-01-20.",
+  "link": "https://standards.ieee.org/ieee/7012/7192",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Standard's official page",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [],
+  "reason": "The official page gives the scope and both dates. The full standard is paid and was not read, and the entry says so.",
+  "entry_limits": {
+    "must_not_repeat": "Any detail of the standard beyond the scope printed on its official page.",
+    "checked": "On 2027-01-01 the entry keeps to that page."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

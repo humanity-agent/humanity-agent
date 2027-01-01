@@ -1,0 +1,59 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2013-08-07-first-international-conference-on-human-agent-interactio",
+  "citation": "HAI conference organisers. First International Conference on Human-Agent Interaction. 2013-08-07.",
+  "link": "https://hai-conference.net/ihai2013/",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "something is missing",
+    "something is missing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Conference home page",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "S1",
+      "held": "2",
+      "because": "Human-agent interaction is the name and subject of the conference."
+    },
+    {
+      "id": "S2",
+      "held": "1",
+      "because": "People are in the name of the field. The page says little more about them."
+    },
+    {
+      "id": "S3",
+      "held": "1",
+      "because": "The page shows a meeting on the subject and no rule or finding."
+    },
+    {
+      "id": "EX3",
+      "held": "pass",
+      "because": "A conference has no other founding document. Its own site is the record."
+    }
+  ],
+  "reason": "The first meeting of the series devoted to how people and agents deal with each other. The organisers' own site gives the date and place, and the later proceedings notice shows it took place.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-04-09-japan-publishes-guidance-on-who-is-liable-when-ai-causes",
+  "citation": "Japan's Ministry of Economy, Trade and Industry. Japan publishes guidance on who is liable when AI causes harm. 2026-04-09.",
+  "link": "https://www.meti.go.jp/english/press/2026/0409_002.html",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "METI announcement, our saved copy",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S2",
+    "S3"
+  ],
+  "questions": [
+    {
+      "id": "S1",
+      "held": "1",
+      "because": "AI in general, with agents in the appendix."
+    },
+    {
+      "id": "S2",
+      "held": "2",
+      "because": "It is about who is liable to people who are harmed."
+    },
+    {
+      "id": "EX3",
+      "held": "announcement",
+      "because": "The guidance is a separate document and was not opened."
+    }
+  ],
+  "reason": "The ministry's own announcement states what the guidance covers, and the entry says no more than that. The guidance itself has not been read, and the entry says so.",
+  "entry_limits": {
+    "must_not_repeat": "Any conclusion of the guidance on who is liable.",
+    "checked": "On 2027-01-01 the entry keeps to the announcement."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

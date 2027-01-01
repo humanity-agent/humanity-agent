@@ -1,0 +1,59 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2025-04-08-japan-s-science-funding-agency-opens-research-areas-on-l",
+  "citation": "Japan Science and Technology Agency (JST). Japan's science funding agency opens research areas on living and working with AI. 2025-04-08.",
+  "link": "https://www.jst.go.jp/pr/info/info1763/index.html",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "JST bulletin no. 1763, 8 April 2025",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S3",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "S1",
+      "held": "1",
+      "because": "The bulletin speaks of AI in general."
+    },
+    {
+      "id": "S2",
+      "held": "1",
+      "because": "People appear as the society that lives with AI."
+    },
+    {
+      "id": "S3",
+      "held": "1",
+      "because": "Two of the ten areas are about living with AI. The entry says so."
+    },
+    {
+      "id": "EX3",
+      "held": "pass",
+      "because": "A numbered bulletin of the agency is the act of opening the calls."
+    }
+  ],
+  "reason": "A national funder opened two research areas on humans and AI living together. The subject scores are low because the bulletin covers ten areas, and the entry limits itself to the two that fit.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

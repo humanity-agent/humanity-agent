@@ -1,0 +1,49 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-07-20-european-commission-says-an-agent-must-disclose-whom-it",
+  "citation": "European Commission. European Commission says an agent must disclose whom it acts for. 2026-07-20.",
+  "link": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:C_202606005",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Text of 20 July 2026, C(2026) 5054 final, paragraphs 5 and 31, copy on a third-party site; Official Journal text, 12 November 2026",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "ES2",
+      "held": "yes",
+      "because": "The readers saw the November text. The July text is dated 20 July 2026 and has the same sentence."
+    }
+  ],
+  "reason": "The sentence the entry rests on was already in the July text, so the July date stands. The entry should say that the linked text is the later one.",
+  "entry_limits": {
+    "must_not_repeat": "That the guidelines are binding.",
+    "checked": "On 2027-01-01 the entry says they are non-binding."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

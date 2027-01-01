@@ -1,0 +1,40 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-10-14-state-attorneys-general-seek-protection-for-users-in-an",
+  "citation": "New York Attorney General and a coalition of 39 other attorneys general. State attorneys general seek protection for users in an AI companion company's bankruptcy. 2026-10-14.",
+  "link": "https://ag.ny.gov/sites/default/files/court-filings/alaska-et-al-v-characters-technologies-inc-notice-of-interest-2026.pdf",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Court filing, pages 1 to 3",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [],
+  "reason": "The filing asks what becomes of people's private conversations when a companion company fails. The number of attorneys general in the entry is right.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

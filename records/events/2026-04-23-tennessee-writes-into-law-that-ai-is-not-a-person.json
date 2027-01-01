@@ -1,0 +1,52 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-04-23-tennessee-writes-into-law-that-ai-is-not-a-person",
+  "citation": "State of Tennessee. Tennessee writes into law that AI is not a \\\"person\\\". 2026-04-23.",
+  "link": "https://publications.tnsosfiles.com/acts/114/pub/pc0781.pdf",
+  "result": "listed",
+  "decided_by": "maintainer",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Public Chapter 781, whole text",
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S3",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "S1",
+      "held": "1",
+      "because": "It names AI among other kinds of machine."
+    },
+    {
+      "id": "S2",
+      "held": "1",
+      "because": "It defines who counts as a person. It names no one affected."
+    },
+    {
+      "id": "ES2",
+      "held": "unknown",
+      "because": "The approval day is handwritten and our text copy does not show it."
+    }
+  ],
+  "reason": "Listed by the maintainer. The law draws the line between a person and a machine for one state's statutes.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

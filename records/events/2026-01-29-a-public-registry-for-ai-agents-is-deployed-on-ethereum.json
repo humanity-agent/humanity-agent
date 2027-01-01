@@ -1,0 +1,58 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-01-29-a-public-registry-for-ai-agents-is-deployed-on-ethereum",
+  "citation": "ERC-8004 authors. A public registry for AI agents is deployed on Ethereum. 2026-01-29.",
+  "link": "https://github.com/erc-8004/erc-8004-contracts/commit/f5a8cbb06ce80db9fc78fb2366cd75e3c9be4a40",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests not listing",
+    "suggests not listing",
+    "suggests not listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Deployment commit, 29 January 2026; ERC-8004 specification, identity registry",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "S2",
+      "held": "1",
+      "because": "The readers saw only the commit. The specification gives every registered agent an owner."
+    },
+    {
+      "id": "S3",
+      "held": "1",
+      "because": "It lets others look up an agent and the address that owns it."
+    },
+    {
+      "id": "EX3",
+      "held": "pass",
+      "because": "The commit is the project's own record of the deployment."
+    }
+  ],
+  "reason": "All three readings suggested not listing it because the page they saw has no person in it. The specification does: each agent in the registry has an owner. This is the weakest case on the shelf, and the entry must name the owner for it to belong here.",
+  "entry_limits": {
+    "must_not_repeat": "That the registry shows who the person behind an agent is. It shows an owner's address.",
+    "checked": "On 2027-01-01 the entry was corrected on this point."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

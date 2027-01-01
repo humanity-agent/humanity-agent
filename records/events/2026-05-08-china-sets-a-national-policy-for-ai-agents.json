@@ -1,0 +1,43 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-05-08-china-sets-a-national-policy-for-ai-agents",
+  "citation": "Cyberspace Administration of China, National Development and Reform Commission, Ministry of Industry and Information Technology. China sets a national policy for AI agents. 2026-05-08.",
+  "link": "https://www.cac.gov.cn/2026-05/08/c_1779979789523320.htm",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Opinions, whole text",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [],
+  "reason": "A national policy on agents that also says what the user decides. The full text is stronger on this than the entry, which was written from the notice.",
+  "entry_limits": {
+    "must_not_repeat": "That the notice names the nineteen uses without saying that the full text was read.",
+    "checked": "On 2027-01-01 the entry was corrected on this point."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

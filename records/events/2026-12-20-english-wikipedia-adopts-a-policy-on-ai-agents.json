@@ -1,0 +1,40 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-12-20-english-wikipedia-adopts-a-policy-on-ai-agents",
+  "citation": "English Wikipedia community. English Wikipedia adopts a policy on AI agents. 2026-12-20.",
+  "link": "https://en.wikipedia.org/wiki/Wikipedia:AIAGENT",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Policy text",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [],
+  "reason": "A community of volunteers set the terms on which agents may take part and named who answers for them. The entry says that its date comes from the page history.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "page history",
+    "check_again": null
+  }
+}

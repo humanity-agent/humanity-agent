@@ -1,0 +1,48 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2025-10-22-agents4science-a-conference-with-ai-as-main-authors-and",
+  "citation": "Conference chairs from Stanford University and Together AI. Agents4Science, a conference with AI as main authors and reviewers. 2025-10-22.",
+  "link": "https://agents4science.stanford.edu",
+  "result": "listed",
+  "decided_by": "maintainer",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Conference home page",
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S1",
+    "S3",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "S2",
+      "held": "1",
+      "because": "People appear as co-authors and organisers who must disclose how AI was used."
+    },
+    {
+      "id": "EX3",
+      "held": "pass",
+      "because": "The conference's own site is the record of the conference."
+    }
+  ],
+  "reason": "A public test of how credit and disclosure work when an AI is named as author beside people.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": null
+  }
+}

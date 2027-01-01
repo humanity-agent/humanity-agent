@@ -1,0 +1,60 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-04-06-fbi-counts-complaints-of-crime-that-involved-ai",
+  "citation": "FBI Internet Crime Complaint Center, United States. FBI counts complaints of crime that involved AI. 2026-04-06.",
+  "link": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+  "result": "listed",
+  "decided_by": "maintainer",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Report, tables and section on AI in cybercrime",
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "S2",
+    "EX3"
+  ],
+  "questions": [
+    {
+      "id": "S1",
+      "held": "1",
+      "because": "The report speaks of AI used in crime, such as cloned voices and fake profiles."
+    },
+    {
+      "id": "S2",
+      "held": "2",
+      "because": "The count is of people who reported being harmed."
+    },
+    {
+      "id": "S3",
+      "held": "1",
+      "because": "One section of a report on all internet crime."
+    },
+    {
+      "id": "EN1",
+      "held": "yes",
+      "because": "It is a yearly report."
+    }
+  ],
+  "reason": "Listed by the maintainer for its official count of people who reported harm involving AI. It is a yearly report and AI is one section of it. Later editions are not listed by default.",
+  "entry_limits": {
+    "must_not_repeat": "That the figures count all such crime. They cover what was reported to the centre.",
+    "checked": "On 2027-01-01 the entry says so."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "press",
+    "check_again": null
+  }
+}

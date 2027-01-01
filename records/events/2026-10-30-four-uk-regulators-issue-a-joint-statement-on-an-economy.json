@@ -1,0 +1,52 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2026-10-30-four-uk-regulators-issue-a-joint-statement-on-an-economy",
+  "citation": "Digital Regulation Cooperation Forum (CMA, FCA, ICO and Ofcom). Four UK regulators issue a joint statement on an economy with AI agents. 2026-10-30.",
+  "link": "https://www.gov.uk/government/publications/complying-with-consumer-law-when-using-ai-agents",
+  "result": "wait",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "something is missing",
+    "something is missing",
+    "something is missing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "CMA publication page; The statement on the DRCF site",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "EX3",
+    "ES1"
+  ],
+  "questions": [
+    {
+      "id": "EX3",
+      "held": "announcement",
+      "because": "The statement is a separate document and we have not read it."
+    },
+    {
+      "id": "ES1",
+      "held": "no",
+      "because": "The page we read mentions the statement and does not give its contents."
+    }
+  ],
+  "reason": "The subject fits: it is about the agent a person has of their own. We have only a member's page that mentions the statement. The entry stays on the site, with its note that the statement was blocked, until the statement is read.",
+  "entry_limits": {
+    "must_not_repeat": "What the statement says beyond what the CMA page reports.",
+    "checked": "On 2027-01-01 the entry says the statement itself was blocked."
+  },
+  "waits_for": "The text of the joint statement, followed by three new readings.",
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the actor's announcement",
+    "check_again": null
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "format": "record/0.1",
+  "shelf": "events",
+  "id": "2025-04-10-italy-s-data-protection-authority-fines-the-company-behi",
+  "citation": "Italian Data Protection Authority (Garante). Italy's data protection authority fines the company behind the Replika companion. 2025-04-10.",
+  "link": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10130115",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.10",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Decision of 10 April 2025, operative part; Authority's press release, 19 May 2025",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "EX3"
+  ],
+  "questions": [],
+  "reason": "The decision was read. The amount of the fine is missing from its published copy and comes from the authority's own press release, so the entry must say where the figure is from.",
+  "entry_limits": {
+    "must_not_repeat": "That the decision as published states the fine of 5 million euros.",
+    "checked": "On 2027-01-01 the entry was corrected on this point."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "event": {
+    "date_from": "the record",
+    "check_again": {
+      "on": null,
+      "for": "Outcome of the court challenge"
+    }
+  }
+}
