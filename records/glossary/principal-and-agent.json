@@ -7,7 +7,7 @@
   "result": "listed",
   "decided_by": "Yui",
   "decided_on": "2027-01-01",
-  "standard": "0.10",
+  "standard": "0.13",
   "readings": [
     "suggests not listing",
     "suggests not listing",
@@ -15,7 +15,7 @@
   ],
   "source": {
     "version": null,
-    "extent": "California Civil Code sections 2295 to 2300, stored text the readers used",
+    "extent": "Governing AI Agents, 101 Notre Dame Law Review 335 (2026), pages 335 to 342 and 353 to 366; AI Agents in Payments: Applications, Risks and Regulations, European Journal of Risk Regulation 17(3), 2026, page 895",
     "got": null
   },
   "source_opened_by": [
@@ -25,23 +25,38 @@
     "S1",
     "S2",
     "TX1",
-    "TX2"
+    "TX2",
+    "TX3"
   ],
   "questions": [
     {
       "id": "S1",
       "held": "1",
-      "because": "The search material missed the field. A new search found articles from 2026 that apply the relation to AI agents."
+      "because": "The program gave the readers economics papers from 1979 and 1987. Two law articles from 2026 apply the relation to AI agents."
+    },
+    {
+      "id": "TX3",
+      "held": "pass",
+      "because": "The papers the readers saw use the economic sense. The two law articles use the legal sense the entry gives. The entry now names both senses."
     }
   ],
-  "reason": "The law has long had words for one party acting for another, and they are now being applied to AI agents. The entry says that the source does not settle whether software can be an agent in this sense.",
+  "reason": "The three readings declined it because the search had returned only older economics papers. We read two law articles from 2026 that apply the legal relation to AI agents. The entry gives the legal meaning and notes the economic one.",
   "entry_limits": {
     "must_not_repeat": "That software is an agent in this legal sense.",
     "checked": "On 2027-01-01 the entry says that the source leaves this open."
   },
   "waits_for": null,
   "would_change": null,
-  "history": [],
+  "history": [
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.10",
+      "reason": "The law has long had words for one party acting for another, and they are now being applied to AI agents. The entry says that the source does not settle whether software can be an agent in this sense.",
+      "waits_for": null
+    }
+  ],
   "overturned": {
     "outcome": true,
     "questions": [
@@ -53,6 +68,15 @@
           "0"
         ],
         "held": "1"
+      },
+      {
+        "id": "TX3",
+        "readers": [
+          "different",
+          "different",
+          "different"
+        ],
+        "held": "pass"
       }
     ]
   },

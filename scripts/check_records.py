@@ -31,7 +31,7 @@ FIELDS = ["format", "shelf", "id", "citation", "link", "result", "decided_by", "
           "waits_for", "would_change", "history", "overturned"]
 RESULTS = {"listed", "wait", "not_listed"}
 WHO = {"maintainer", "Yui", "Claude"}
-USED = {"found", "only in preprints", "none found", "not checked"}
+USED = {"found", "only in preprints", "one work only", "none found", "not checked"}
 DATE_FROM = {"the record", "the actor's announcement", "press", "page history"}
 READINGS = {"suggests listing", "needs a closer look", "something is missing", "suggests not listing"}
 

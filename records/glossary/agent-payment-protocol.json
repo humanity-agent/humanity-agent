@@ -3,36 +3,43 @@
   "shelf": "glossary",
   "id": "agent-payment-protocol",
   "citation": "Agent payment protocol.",
-  "link": "https://ap2-protocol.org/ap2/specification/",
+  "link": "https://doi.org/10.1017/err.2026.10103",
   "result": "listed",
   "decided_by": "Yui",
   "decided_on": "2027-01-01",
-  "standard": "0.10",
+  "standard": "0.13",
   "readings": [
-    "needs a closer look",
-    "needs a closer look",
+    "suggests not listing",
+    "suggests not listing",
     "needs a closer look"
   ],
   "source": {
     "version": null,
-    "extent": null,
+    "extent": "AI Agents in Payments: Applications, Risks and Regulations, European Journal of Risk Regulation 17(3), 2026, full text; European Journal of Risk Regulation, Review process page",
     "got": null
   },
-  "source_opened_by": [],
+  "source_opened_by": [
+    "Yui"
+  ],
   "rests_on": [
     "S2",
     "TX1"
   ],
   "questions": [
     {
-      "id": "TS1",
-      "held": "no",
-      "because": "The specification defines one protocol of this kind, AP2, and not the general term."
+      "id": "S2",
+      "held": "2",
+      "because": "The term turns on what a person authorised and who answers for the payment."
     },
     {
-      "id": "TS2",
-      "held": "no",
-      "because": "Same reason as TS1."
+      "id": "TX1",
+      "held": "pass",
+      "because": "The entry now cites a peer-reviewed article about agentic payments, a name the entry lists. The specification stays as an example."
+    },
+    {
+      "id": "TX2",
+      "held": "unverified",
+      "because": "One of the two works the program found is now the source. The other is a preprint."
     },
     {
       "id": "TN2",
@@ -40,11 +47,23 @@
       "because": "The entry claims only that the term is emerging."
     }
   ],
-  "reason": "The source is the text of a specification for payments an agent makes for a user. It is one example of the kind of protocol the term names, and it turns on what the person authorised.",
-  "entry_limits": null,
+  "reason": "Two of three readings declined it because the source was one protocol's specification. We replaced it with a peer-reviewed article that defines agentic payments and describes the protocols for them. Use by others has to be searched again, since that article is now the source.",
+  "entry_limits": {
+    "must_not_repeat": "That AP2 is the general name for such protocols.",
+    "checked": "On 2027-01-01 the entry calls AP2 one example."
+  },
   "waits_for": null,
   "would_change": null,
-  "history": [],
+  "history": [
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.10",
+      "reason": "The source is the text of a specification for payments an agent makes for a user. It is one example of the kind of protocol the term names, and it turns on what the person authorised.",
+      "waits_for": null
+    }
+  ],
   "overturned": {
     "outcome": false,
     "questions": []

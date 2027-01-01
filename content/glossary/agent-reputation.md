@@ -3,11 +3,12 @@ title: "Agent reputation"
 group: "Identity and trust"
 groupOrder: 2
 order: 11
-status: "emerging"
+status: "established"
 variants: "reputation registry; on-chain agent reputation"
 ---
 
-A record of feedback about an agent that others can look up before dealing with it. ERC-8004 proposes one shared public registry for this.
+What others believe or report about an agent's past behaviour, used to decide whether to deal with it. Researchers have modelled this for software agents for more than twenty years, and their definitions differ. ERC-8004, a draft, proposes one shared public registry of feedback about agents.
 
-- **Where a person comes in:** People and other clients can leave feedback, and a person can use the record to judge a stranger's agent.
-- **Source:** [ERC-8004: Trustless Agents](https://eips.ethereum.org/EIPS/eip-8004) (draft specification)
+- **Where a person comes in:** People can be among those who give, pass on or use such reports, and a person can use them to judge a stranger's agent.
+- **Source:** [Using a functional ontology of reputation to interoperate different agent reputation models](https://doi.org/10.1590/s0104-65002005000300006) (journal article: Journal of the Brazilian Computer Society, 2005; full text read)
+- **Example:** [ERC-8004: Trustless Agents](https://eips.ethereum.org/EIPS/eip-8004) (draft specification)

@@ -3,19 +3,19 @@
   "shelf": "glossary",
   "id": "automated-contracting",
   "citation": "Automated contracting.",
-  "link": "https://uncitral.un.org/en/mlac",
+  "link": "https://uncitral.un.org/sites/default/files/2424674e-mlautomatedcontracting-rev1-ebook.pdf",
   "result": "listed",
   "decided_by": "Yui",
   "decided_on": "2027-01-01",
-  "standard": "0.10",
+  "standard": "0.13",
   "readings": [
-    "something is missing",
-    "needs a closer look",
-    "needs a closer look"
+    "suggests not listing",
+    "suggests not listing",
+    "suggests not listing"
   ],
   "source": {
     "version": null,
-    "extent": "UNCITRAL page on the Model Law on Automated Contracting",
+    "extent": "UNCITRAL Model Law on Automated Contracting, articles 1 to 10, and the Guide to Enactment up to its comments on article 4",
     "got": null
   },
   "source_opened_by": [
@@ -27,34 +27,46 @@
   ],
   "questions": [
     {
-      "id": "S2",
-      "held": "1",
-      "because": "The parties matter as those who choose and are bound."
-    },
-    {
       "id": "TX1",
       "held": "pass",
-      "because": "It is the official page of the body that adopted the model law."
+      "because": "The readers were given the introductory page. The entry now cites the model law itself, a legal text that uses the term and sets out what it covers."
     },
     {
       "id": "TS2",
       "held": "yes",
-      "because": "The page is about a model law that carries the term in its title."
-    },
-    {
-      "id": "TN2",
-      "held": "no",
-      "because": "A term in the title of an adopted model law can be called established."
+      "because": "The model law carries the term in its title."
     }
   ],
-  "reason": "The term is the title of a model law adopted by the UN trade law body, and it covers contracts made or carried out by AI.",
-  "entry_limits": null,
+  "reason": "The three readings declined it because they saw only an introductory page. We opened the model law and made it the source. It carries the term in its title, says what it covers, and says to whom the actions of an automated system are attributed.",
+  "entry_limits": {
+    "must_not_repeat": "That the model law is itself binding law.",
+    "checked": "On 2027-01-01 the entry calls it a model law and a text for countries to enact."
+  },
   "waits_for": null,
   "would_change": null,
-  "history": [],
+  "history": [
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.10",
+      "reason": "The term is the title of a model law adopted by the UN trade law body, and it covers contracts made or carried out by AI.",
+      "waits_for": null
+    }
+  ],
   "overturned": {
-    "outcome": false,
-    "questions": []
+    "outcome": true,
+    "questions": [
+      {
+        "id": "TX1",
+        "readers": [
+          "fail",
+          "fail",
+          "fail"
+        ],
+        "held": "pass"
+      }
+    ]
   },
   "term": {
     "title": "Automated contracting",

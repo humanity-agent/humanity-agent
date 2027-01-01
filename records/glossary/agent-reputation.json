@@ -3,87 +3,83 @@
   "shelf": "glossary",
   "id": "agent-reputation",
   "citation": "Agent reputation.",
-  "link": "https://eips.ethereum.org/EIPS/eip-8004",
+  "link": "https://doi.org/10.1590/s0104-65002005000300006",
   "result": "listed",
   "decided_by": "Yui",
   "decided_on": "2027-01-01",
-  "standard": "0.10",
+  "standard": "0.13",
   "readings": [
     "suggests not listing",
-    "needs a closer look",
-    "needs a closer look"
+    "suggests not listing",
+    "suggests not listing"
   ],
   "source": {
     "version": null,
-    "extent": null,
+    "extent": "Using a functional ontology of reputation to interoperate different agent reputation models, Journal of the Brazilian Computer Society 11(2), 2005, full text; Journal of the Brazilian Computer Society, Submissions page",
     "got": null
   },
-  "source_opened_by": [],
+  "source_opened_by": [
+    "Yui"
+  ],
   "rests_on": [
-    "S3",
-    "TX1"
+    "TX1",
+    "TX2"
   ],
   "questions": [
     {
-      "id": "S2",
-      "held": "1",
-      "because": "People can leave feedback and consult it, but the text is mainly about registries."
-    },
-    {
       "id": "TX1",
       "held": "pass",
-      "because": "It is the text of a specification. Its draft status is stated in the entry."
-    },
-    {
-      "id": "TX3",
-      "held": "unverified",
-      "because": "The field works the program found include one about agents in professional hockey."
-    },
-    {
-      "id": "TS2",
-      "held": "no",
-      "because": "Reputation is one of three registries in the proposal."
+      "because": "The readers were right about the earlier source, a draft that does not define the term. The entry now cites an article on agent reputation in a peer-reviewed journal."
     },
     {
       "id": "TN2",
-      "held": "yes",
-      "because": "No sentence in the source disputes the term, so contested was too strong."
+      "held": "no",
+      "because": "The readers judged the old label, contested. The entry now says established, and the 2005 article already describes a large body of work on agent reputation."
     }
   ],
-  "reason": "The draft specification sets out a shared registry of feedback about agents, which a person could use to judge an agent they do not know. The term is new, and the entry now calls it emerging.",
+  "reason": "The three readings declined it because the source was a draft specification that does not define the term. We accept that and have replaced the source with a journal article on agent reputation. The entry says that definitions differ, and it keeps ERC-8004 as a present-day example.",
   "entry_limits": {
-    "must_not_repeat": "That ERC-8004 is a finished standard.",
-    "checked": "On 2027-01-01 the entry says that ERC-8004 proposes the registry and labels it a draft specification."
+    "must_not_repeat": "That ERC-8004 is a finished standard, or that researchers share one definition.",
+    "checked": "On 2027-01-01 the entry calls ERC-8004 a draft and says that definitions differ."
   },
   "waits_for": null,
   "would_change": null,
-  "history": [],
+  "history": [
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.10",
+      "reason": "The draft specification sets out a shared registry of feedback about agents, which a person could use to judge an agent they do not know. The term is new, and the entry now calls it emerging.",
+      "waits_for": null
+    }
+  ],
   "overturned": {
-    "outcome": false,
+    "outcome": true,
     "questions": [
       {
-        "id": "TX3",
+        "id": "TX1",
         "readers": [
-          "pass",
-          "different",
-          "different"
+          "fail",
+          "fail",
+          "fail"
         ],
-        "held": "unverified"
+        "held": "pass"
       },
       {
         "id": "TN2",
         "readers": [
-          "unknown",
-          "unknown",
-          "unknown"
+          "yes",
+          "yes",
+          "yes"
         ],
-        "held": "yes"
+        "held": "no"
       }
     ]
   },
   "term": {
     "title": "Agent reputation",
-    "status": "emerging",
+    "status": "established",
     "used_by_others": "found"
   }
 }

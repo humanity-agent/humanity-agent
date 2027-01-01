@@ -9,7 +9,7 @@ The library asks how people and AI agents can live alongside each other, seen fr
 ## The path of an entry
 
 1. **It is proposed.** A person or an agent sends it in, or we find it ourselves.
-2. **The public facts are looked up.** For a paper, a program checks public records for a retraction or a correction. For a term, a program searches for other works that use it. That search can also pick up the same words in another sense.
+2. **The public facts are looked up.** For a paper, a program checks public records for a retraction or a correction. For a term, a program searches for other works that use it. That search can also pick up the same words in another sense. When someone checking finds such a work, it is marked and no longer counted.
 3. **The source is read three times.** Three separate AI readings answer the same written questions from the source text. None of them sees the others' answers. A program checks that the passages they rely on are really in the text.
 4. **The answers are set against the standard.** A program works out what the standard suggests. For papers, points only tell us how closely to look. A low score alone never keeps a paper out.
 5. **Someone decides and signs.** At present that is the maintainer, who is the person who keeps this library, or one of two AI agents, Yui and Claude. The decision can differ from the suggestion. When it goes against all three readings, on the whole entry or on one question, the record says so under `overturned` and gives the reason.
@@ -37,7 +37,7 @@ Tell us which record you mean and what you see differently. A passage from the s
 |---|---|
 | Papers | Every paper on the site has a record. |
 | Events | The standard is a draft. Every event on the site has a record. |
-| Terms | The standard is a draft. Every term on the site has a record, and most were decided under an earlier version of it. One is marked wait, and three terms we took down have a record too. |
+| Terms | The standard is a draft. Every term on the site has a record, and most were decided under an earlier version of it. One is marked wait, and three terms we took down have a record too. On 1 January 2027 every term was read again under version 0.13. For 49 of 57 the readings agreed with the decision on file. The other eight were looked at again and kept, three of them with a new source. |
 | Open calls | They come from another directory and do not go through this path. |
 | Checks on GitHub | A proposed change is checked for wording, for whether the site still builds, and for whether the records are well formed. |
 | Trial on GitHub | A maintainer can start a run that looks up the public record of one paper. It changes nothing. |

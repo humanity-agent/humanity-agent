@@ -7,7 +7,7 @@
   "result": "listed",
   "decided_by": "Yui",
   "decided_on": "2027-01-01",
-  "standard": "0.10",
+  "standard": "0.13",
   "readings": [
     "needs a closer look",
     "needs a closer look",
@@ -15,7 +15,7 @@
   ],
   "source": {
     "version": null,
-    "extent": null,
+    "extent": "How chatbots' social presence communication enhances consumer engagement, Journal of Research in Interactive Marketing 15(3), 2021, abstract; How does a service chatbot build parasocial relationships with customers?, Internet Research 36(7), 2026, abstract",
     "got": null
   },
   "source_opened_by": [],
@@ -28,32 +28,46 @@
   "questions": [
     {
       "id": "TX2",
-      "held": "pass",
-      "because": "A new search on 2027-01-01 found works by other authors that use the term for AI."
+      "held": "unverified",
+      "because": "Of the two works we had counted, one is about interaction with a chatbot. The other is about customers and brands."
+    },
+    {
+      "id": "TN2",
+      "held": "no",
+      "because": "The readers saw only the review. The preprint named in the entry argues in its title against using the word for human-agent relations."
     }
   ],
-  "reason": "A peer-reviewed systematic review has the term as its subject and defines it. The entry also says that some researchers reject it for AI.",
+  "reason": "A peer-reviewed systematic review has the term as its subject and defines it. The label contested stays because a preprint named in the entry rejects the word for AI. We had counted two other works as use by others, and on reading their abstracts only one fits.",
   "entry_limits": null,
   "waits_for": null,
   "would_change": null,
-  "history": [],
+  "history": [
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.10",
+      "reason": "A peer-reviewed systematic review has the term as its subject and defines it. The entry also says that some researchers reject it for AI.",
+      "waits_for": null
+    }
+  ],
   "overturned": {
     "outcome": false,
     "questions": [
       {
-        "id": "TX2",
+        "id": "TN2",
         "readers": [
-          "unverified",
-          "unverified",
-          "unverified"
+          "yes",
+          "yes",
+          "yes"
         ],
-        "held": "pass"
+        "held": "no"
       }
     ]
   },
   "term": {
     "title": "Parasocial relationship (with AI)",
     "status": "contested",
-    "used_by_others": "found"
+    "used_by_others": "one work only"
   }
 }

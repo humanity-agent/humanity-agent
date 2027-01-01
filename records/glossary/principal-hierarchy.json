@@ -7,10 +7,10 @@
   "result": "wait",
   "decided_by": "Yui",
   "decided_on": "2027-01-01",
-  "standard": "0.12",
+  "standard": "0.13",
   "readings": [
-    "needs a closer look",
-    "needs a closer look",
+    "suggests not listing",
+    "suggests not listing",
     "suggests not listing"
   ],
   "source": {
@@ -32,11 +32,11 @@
     },
     {
       "id": "TX2",
-      "held": "pass",
-      "because": "Other authors use the term in a workshop paper that is also a preprint."
+      "held": "unverified",
+      "because": "We know of one work by other authors, a workshop paper that is also a preprint. One is not enough."
     }
   ],
-  "reason": "The term tells a user that they are one voice among several. Its source is one company's document. Other authors have made it the subject of a workshop paper, which we have not found in published proceedings.",
+  "reason": "The term tells a user that they are one voice among several. Its source is one company's document. Other authors have made it the subject of one workshop paper, which we have not found in published proceedings.",
   "entry_limits": {
     "must_not_repeat": "That other companies use the term.",
     "checked": "On 2027-01-01 the entry ties it to Anthropic's document."
@@ -51,15 +51,23 @@
       "standard": "0.10",
       "reason": "The term says whose instructions an AI follows and in what order, so it tells a user that they are one voice among several. It comes from one company, and use by others is so far seen only in a preprint.",
       "waits_for": null
+    },
+    {
+      "result": "wait",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.12",
+      "reason": "The term tells a user that they are one voice among several. Its source is one company's document. Other authors have made it the subject of a workshop paper, which we have not found in published proceedings.",
+      "waits_for": "A peer-reviewed work on the term in this sense, in a journal or in published conference proceedings."
     }
   ],
   "overturned": {
-    "outcome": false,
+    "outcome": true,
     "questions": []
   },
   "term": {
     "title": "Principal hierarchy",
     "status": "emerging",
-    "used_by_others": "only in preprints"
+    "used_by_others": "one work only"
   }
 }
