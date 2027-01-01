@@ -1,0 +1,36 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "ai-agents-and-the-law",
+  "citation": "Riedl, M. O., & Desai, D. R. (2025). AI Agents and the Law. Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society, 8(3), 2189-2198. https://doi.org/10.1609/aies.v8i3.36705",
+  "link": "https://doi.org/10.1609/aies.v8i3.36705",
+  "result": "listed",
+  "decided_by": "Claude",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Full text, 10 pages.",
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "PX1",
+    "PX2",
+    "PX3",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "questions": [],
+  "reason": "About software agents that act for a user, and what follows for the user and third parties in agency law. The text is silent on review; the venue's own page states doubly-anonymized review. Read in full, in the proceedings version.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": []
+}

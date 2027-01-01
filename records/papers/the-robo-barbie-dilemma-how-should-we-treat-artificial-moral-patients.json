@@ -1,0 +1,36 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "the-robo-barbie-dilemma-how-should-we-treat-artificial-moral-patients",
+  "citation": "Luck, M., Montefiore, T., & Bartel, C. (2025). The Robo-Barbie Dilemma: How should we treat artificial moral patients? The Philosophical Quarterly, advance online publication. https://doi.org/10.1093/pq/pqaf048",
+  "link": "https://doi.org/10.1093/pq/pqaf048",
+  "result": "listed",
+  "decided_by": "Claude",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": "published version",
+    "extent": "Full text, published version.",
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "PX1",
+    "PX2",
+    "PX3",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "questions": [],
+  "reason": "About how a person should treat an artificial being that resembles a moral patient, and what that conduct does to the person. Two anonymous reviewers are thanked. Read in full, published version.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": []
+}

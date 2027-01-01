@@ -1,0 +1,36 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "exploring-the-effects-of-chatbot-anthropomorphism-and-human-empathy-on",
+  "citation": "Li, J., Zhu, Z., Zhang, R., & Lee, Y.-C. (2025). Exploring the Effects of Chatbot Anthropomorphism and Human Empathy on Human Prosocial Behavior Toward Chatbots. Proceedings of the ACM on Human-Computer Interaction, 9(7), 1-29. https://doi.org/10.1145/3757596",
+  "link": "https://doi.org/10.1145/3757596",
+  "result": "listed",
+  "decided_by": "Claude",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Full text, 29 pages.",
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "PX1",
+    "PX2",
+    "PX3",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "questions": [],
+  "reason": "About how people come to feel for and help a chatbot. Received, revised and accepted dates are shown and reviewers are thanked. Read in full, published version.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": []
+}

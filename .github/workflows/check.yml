@@ -21,6 +21,17 @@ jobs:
           python-version: "3.12"
       - name: Prose check
         run: python scripts/check_prose.py | tee -a "$GITHUB_STEP_SUMMARY"
+  records:
+    # Fails when a decision record is malformed or disagrees with the library.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check the decision records
+        run: python scripts/check_records.py | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
   build:
     runs-on: ubuntu-latest
     steps:

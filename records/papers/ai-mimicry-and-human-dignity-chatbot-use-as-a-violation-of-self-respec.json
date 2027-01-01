@@ -1,0 +1,36 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "ai-mimicry-and-human-dignity-chatbot-use-as-a-violation-of-self-respec",
+  "citation": "van der Rijt, J.-W., Coelho Mollo, D., & Vaassen, B. (2026). AI Mimicry and Human Dignity: Chatbot Use as a Violation of Self-Respect. Journal of Applied Philosophy, 43(1), 95-111. https://doi.org/10.1111/japp.70037",
+  "link": "https://doi.org/10.1111/japp.70037",
+  "result": "listed",
+  "decided_by": "Claude",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Full text, 17 pages.",
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "PX1",
+    "PX2",
+    "PX3",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "questions": [],
+  "reason": "About conversational chatbots and what using them does to the user's dignity. The article thanks the journal's referees. Read in full, published version.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": []
+}

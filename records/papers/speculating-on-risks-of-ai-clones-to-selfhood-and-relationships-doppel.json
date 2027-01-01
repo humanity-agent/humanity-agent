@@ -1,0 +1,47 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "speculating-on-risks-of-ai-clones-to-selfhood-and-relationships-doppel",
+  "citation": "Lee, P. Y. K., Ma, N. F., Kim, I.-J., & Yoon, D. (2023). Speculating on Risks of AI Clones to Selfhood and Relationships: Doppelganger-phobia, Identity Fragmentation, and Living Memories. Proceedings of the ACM on Human-Computer Interaction, 7(CSCW1), 1-28. https://doi.org/10.1145/3579524",
+  "link": "https://doi.org/10.1145/3579524",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Full text, 28 pages.",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "PX1",
+    "PX2",
+    "PX3",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "questions": [
+    {
+      "id": "PN1",
+      "held": "yes",
+      "because": "The abstract words a concern as an effect. The study asked 20 people about imagined scenarios."
+    }
+  ],
+  "reason": "Peer reviewed, read in full, and about what a copy of a person could mean for that person and those close to them. One line in the abstract reads as an effect where the study has concerns.",
+  "entry_limits": {
+    "must_not_repeat": "That AI clones damage a person's sense of self, as a finding.",
+    "checked": "The entry presents these as the participants' concerns and says the scenarios were imagined."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": []
+}

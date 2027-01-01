@@ -1,0 +1,47 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "i-hear-you-i-feel-you-encouraging-deep-self-disclosure-through-a-chatb",
+  "citation": "Lee, Y.-C., Yamashita, N., Huang, Y., & Fu, W. (2020). \"I Hear You, I Feel You\": Encouraging Deep Self-disclosure through a Chatbot. Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems, 1-12. https://doi.org/10.1145/3313831.3376175",
+  "link": "https://doi.org/10.1145/3313831.3376175",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Full text, 12 pages.",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "PX1",
+    "PX2",
+    "PX3",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "questions": [
+    {
+      "id": "PN1",
+      "held": "yes",
+      "because": "The abstract leaves out that the effect was found for sensitive questions and hardly at all for journaling."
+    }
+  ],
+  "reason": "Peer reviewed, read in full, and about what people tell a chatbot that talks about itself. The abstract is wider than the result, and the paper's own conclusion corrects it.",
+  "entry_limits": {
+    "must_not_repeat": "That the chatbot drew deeper disclosure in general, unless the journaling result is given too.",
+    "checked": "The entry limits the effect to sensitive questions and states the journaling result."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": []
+}

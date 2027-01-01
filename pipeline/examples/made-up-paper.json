@@ -1,0 +1,29 @@
+{
+  "note": "This case is made up. No such paper exists. It is here so that outcome.py has something to work on.",
+  "standard": "papers/0.12",
+  "program": {"PX3": "pass", "PS6": "no", "PN4": "no"},
+  "readings": [
+    {
+      "material_is": "full text",
+      "flags": [],
+      "answers": {"S1": "2", "S2": "2", "S3": "2", "PX1": "pass", "PX2": "pass",
+                  "PS1": "yes", "PS2": "yes", "PS3": "yes", "PS4": "n/a", "PS5": "no",
+                  "PN1": "no", "PN3": "no"}
+    },
+    {
+      "material_is": "full text",
+      "flags": [],
+      "answers": {"S1": "2", "S2": "1", "S3": "2", "PX1": "pass", "PX2": "pass",
+                  "PS1": "yes", "PS2": "yes", "PS3": "yes", "PS4": "n/a", "PS5": "yes",
+                  "PN1": "no", "PN3": "no"}
+    },
+    {
+      "material_is": "full text",
+      "flags": [],
+      "answers": {"S1": "2", "S2": "2", "S3": "2", "PX1": "pass", "PX2": "unverified",
+                  "PS1": "yes", "PS2": "yes", "PS3": "no", "PS4": "n/a", "PS5": "no",
+                  "PN1": "no", "PN3": "no"}
+    }
+  ],
+  "expect": ["ADMIT", "ADJUDICATE", "ADJUDICATE"]
+}

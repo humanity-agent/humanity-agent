@@ -1,0 +1,50 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "a-defense-of-the-rights-of-artificial-intelligences",
+  "citation": "Schwitzgebel, E., & Garza, M. (2015). A Defense of the Rights of Artificial Intelligences. Midwest Studies In Philosophy, 39(1), 98-119. https://doi.org/10.1111/misp.12032",
+  "link": "https://doi.org/10.1111/misp.12032",
+  "result": "wait",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "something is missing",
+    "something is missing",
+    "something is missing"
+  ],
+  "source": {
+    "version": "author's own copy",
+    "extent": "Full text, in the author's own copy dated 15 September 2015. The publisher's page was opened but shows no abstract.",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "PX1",
+    "PX2"
+  ],
+  "questions": [
+    {
+      "id": "PX1",
+      "held": "unverified",
+      "because": "Neither the text nor the journal page we checked says how this paper was reviewed."
+    },
+    {
+      "id": "PX2",
+      "held": "unverified",
+      "because": "The copy we hold is an author's draft that still carries a note to the editors."
+    },
+    {
+      "id": "S2",
+      "held": "2",
+      "because": "What people owe to the AIs they make, buy or adopt is argued in its own sections and carries into the design advice."
+    }
+  ],
+  "reason": "The subject fits. We have not yet read the published version, and we have not found how the journal reviewed it.",
+  "entry_limits": null,
+  "waits_for": "Two things: the published version or the accepted manuscript, and a statement from the journal or its publisher on how papers in this volume were reviewed.",
+  "would_change": null,
+  "history": []
+}

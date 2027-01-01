@@ -1,0 +1,52 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "relationships-to-conversational-machines-living-with-voice-assistants",
+  "citation": "Velkovska, J., Zouinar, M., & Veyrier, C.-A. (2020). Relationships to \"conversational\" machines: Living with voice assistants at home. Réseaux, no. 220-221, 47-79. https://doi.org/10.3917/res.220.0047",
+  "link": "https://doi.org/10.3917/res.220.0047",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Full text in French, 33 pages.",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "PX1",
+    "PX2",
+    "PX3",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "questions": [
+    {
+      "id": "PN1",
+      "held": "no",
+      "because": "The conclusion ties its results to this inquiry."
+    },
+    {
+      "id": "PN3",
+      "held": "unknown",
+      "because": "One phase studied a prototype made at Orange, and the text does not say where the authors work."
+    }
+  ],
+  "reason": "About how people live with voice assistants at home. The article is silent on review, and the journal's own page states double-blind review. Read in full, in the published French version.",
+  "entry_limits": {
+    "must_not_repeat": "That the version read in full is the English translation.",
+    "checked": "On 1 January 2027 the entry says the text read is the French original and notes the prototype made at Orange."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": []
+}

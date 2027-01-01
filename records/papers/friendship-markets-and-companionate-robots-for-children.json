@@ -1,0 +1,41 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "friendship-markets-and-companionate-robots-for-children",
+  "citation": "Healy, M. (2023). Friendship, markets, and companionate robots for children. Journal of Philosophy of Education, 57(3), 661-677. https://doi.org/10.1093/jopedu/qhad039",
+  "link": "https://doi.org/10.1093/jopedu/qhad039",
+  "result": "not_listed",
+  "decided_by": "maintainer",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": null,
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S3"
+  ],
+  "questions": [
+    {
+      "id": "S1",
+      "held": 1,
+      "because": "Companion robots for children are one of three cases. The other two are renting a friend and paid companionship."
+    },
+    {
+      "id": "S3",
+      "held": 1,
+      "because": "The question is what the market does to friendship. Life with robots is one part of it."
+    }
+  ],
+  "reason": "This paper is about friendship and the market, and robots for children are one of its three cases. This shelf is for papers whose main subject is life with agents, so we left it out. The journal states that its papers are peer reviewed, and the decision says nothing against the work.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": "A reading that shows the part on robots carries the paper's main argument. If you read it that way, please open an issue.",
+  "history": []
+}

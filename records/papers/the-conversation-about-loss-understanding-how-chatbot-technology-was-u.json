@@ -1,0 +1,47 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "the-conversation-about-loss-understanding-how-chatbot-technology-was-u",
+  "citation": "Xygkou, A., Siriaraya, P., Covaci, A., Prigerson, H. G., Neimeyer, R., Ang, C. S., & She, W.-J. (2023). The \"Conversation\" about Loss: Understanding How Chatbot Technology was Used in Supporting People in Grief. Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems, 1-15. https://doi.org/10.1145/3544548.3581154",
+  "link": "https://doi.org/10.1145/3544548.3581154",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Full text, 15 pages.",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "PX1",
+    "PX2",
+    "PX3",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "questions": [
+    {
+      "id": "PN1",
+      "held": "yes",
+      "because": "The conclusion uses the language of cause for what ten people said they felt."
+    }
+  ],
+  "reason": "Published at a venue that states its review process, read in full, and about people who used chatbots while grieving. The conclusion words its finding as cause and effect, which interviews with ten people cannot show.",
+  "entry_limits": {
+    "must_not_repeat": "That talking with a chatbot rebuilt identity or social connection, as a cause.",
+    "checked": "The entry makes no causal claim and says what ten people cannot show."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": []
+}

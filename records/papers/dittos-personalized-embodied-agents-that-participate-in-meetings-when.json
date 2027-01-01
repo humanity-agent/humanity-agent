@@ -1,0 +1,42 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "dittos-personalized-embodied-agents-that-participate-in-meetings-when",
+  "citation": "Leong, J., Tang, J., Cutrell, E., Junuzovic, S., Baribault, G. P., & Inkpen, K. (2024). Dittos: Personalized, Embodied Agents That Participate in Meetings When You Are Unavailable. Proceedings of the ACM on Human-Computer Interaction, 8(CSCW2), 1-28. https://doi.org/10.1145/3687033",
+  "link": "https://doi.org/10.1145/3687033",
+  "result": "listed",
+  "decided_by": "Claude",
+  "decided_on": "2027-01-01",
+  "standard": "0.12",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Full text, 28 pages.",
+    "got": null
+  },
+  "source_opened_by": [
+    "Claude",
+    "Yui"
+  ],
+  "rests_on": [
+    "PX1",
+    "PX2",
+    "PX3",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "questions": [],
+  "reason": "About an agent that stands in for an absent person in meetings, studied from the side of the person represented and the colleagues who meet it. Received, revised and accepted dates are shown. In the trial the agent was driven by a person; what the paper studies is the idea of an autonomous stand-in and how people respond to it, so the subject is still an agent acting for someone. All six authors list one company and the paper has no competing-interest statement, which costs it two points; it still meets the line.",
+  "entry_limits": {
+    "must_not_repeat": "That an autonomous agent was tested.",
+    "checked": "On 2027-01-01 the entry says the absent colleague drove the Ditto and notes the shared affiliation."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": []
+}

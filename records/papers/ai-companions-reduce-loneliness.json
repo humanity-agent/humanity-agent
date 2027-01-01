@@ -1,0 +1,61 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "ai-companions-reduce-loneliness",
+  "citation": "De Freitas, J., Oğuz-Uğuralp, Z., Uğuralp, A. K., & Puntoni, S. (2026). AI Companions Reduce Loneliness. Journal of Consumer Research, 52(6), 1126-1148. https://doi.org/10.1093/jcr/ucaf040",
+  "link": "https://doi.org/10.1093/jcr/ucaf040",
+  "result": "listed",
+  "decided_by": "Claude",
+  "decided_on": "2027-01-01",
+  "standard": "0.12",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": "working-paper version",
+    "extent": "Full text of the working-paper version, 62 pages. That version reports six studies; the published article reports five.",
+    "got": null
+  },
+  "source_opened_by": [
+    "Claude",
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "PX1",
+    "PX2"
+  ],
+  "questions": [
+    {
+      "id": "PX2",
+      "held": "unverified",
+      "because": "The copy we hold is a working paper with six studies. The published article reports five."
+    },
+    {
+      "id": "PN1",
+      "held": "yes",
+      "because": "The abstract speaks of AI companions in general. The authors say the apps they tested were set up to be caring and friendly. This is to be checked again on the published text."
+    }
+  ],
+  "reason": "About what AI companions do for people who feel lonely. The journal's own page states its review process. Read in full in a working paper, and the DOI record confirms publication. The abstract is wider than the result, and the entry says how the apps were set up.",
+  "entry_limits": {
+    "must_not_repeat": "That AI companions in general reduce loneliness, unless it says the apps tested were set up to be caring and friendly.",
+    "checked": "On 1 January 2027 the entry says the apps were set up to be caring and friendly."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [
+    {
+      "result": "wait",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.11",
+      "reason": "The subject fits and the journal states its review process. We have read an earlier working paper, which differs from the published article in its number of studies.",
+      "waits_for": "The published article or its accepted manuscript, followed by three new readings."
+    }
+  ]
+}

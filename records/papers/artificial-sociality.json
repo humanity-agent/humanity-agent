@@ -1,0 +1,44 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "artificial-sociality",
+  "citation": "Natale, S., & Depounti, I. (2024). Artificial Sociality. Human-Machine Communication, 7, 83-98. https://doi.org/10.30658/hmc.7.5",
+  "link": "https://doi.org/10.30658/hmc.7.5",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Full text, 16 pages.",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "PX1",
+    "PX2",
+    "PX3",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "questions": [
+    {
+      "id": "PN1",
+      "held": "no",
+      "because": "The conclusion reports what the authors argued. The body gives the argument for going beyond Replika and names its limits."
+    }
+  ],
+  "reason": "About what it means for people that machines can appear social. The article is silent on review, and the journal's own page states double-anonymized review. Read in full, published version.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": []
+}

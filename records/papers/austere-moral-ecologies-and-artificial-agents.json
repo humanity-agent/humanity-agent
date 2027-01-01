@@ -1,0 +1,36 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "austere-moral-ecologies-and-artificial-agents",
+  "citation": "Vargas, M. (2026). Austere Moral Ecologies and Artificial Agents. Modern Theology, 42(3), 592-611. https://doi.org/10.1111/moth.70074",
+  "link": "https://doi.org/10.1111/moth.70074",
+  "result": "listed",
+  "decided_by": "Claude",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Full text, 20 pages.",
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "PX1",
+    "PX2",
+    "PX3",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "questions": [],
+  "reason": "About agentic systems deployed in institutions and what that does to people's moral agency. The article thanks two anonymous referees. Read in full, published version.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": []
+}

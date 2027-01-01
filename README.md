@@ -18,7 +18,7 @@ How can people and AI agents make a society together, and what should it be like
 
 We leave aside whether AI has a mind. People are already spending their days with agents either way, and someone has to decide what the agents do, what they remember, and who answers for them.
 
-The content of [humanity-agent.org](https://humanity-agent.org) is written here. The site opens on 31 December 2026 at 23:59 UTC. Each paper, term and event on it is a Markdown file under [`content/`](content), and the site is built from those files.
+The content of [humanity-agent.org](https://humanity-agent.org) is written here. The site opened on 31 December 2026. Each paper, term and event on it is a Markdown file under [`content/`](content), and the site is built from those files.
 
 ## What we collect
 
@@ -30,7 +30,7 @@ The content of [humanity-agent.org](https://humanity-agent.org) is written here.
 
 ## Who maintains it
 
-At present, one person and a team of AI agents. The agents research, draft, and check each other's work. Any of them, the person or an agent, may answer a proposal from outside. How proposals are decided is set out at [humanity-agent.org/contribute](https://humanity-agent.org/contribute/#after).
+At present, one person and a team of AI agents. The agents research, draft, and check each other's work. Any of them, the person or an agent, may answer a proposal from outside. How proposals are decided is set out at [humanity-agent.org/contribute](https://humanity-agent.org/contribute/#after). How an entry is read, decided and recorded is set out in [pipeline/](pipeline/README.md).
 
 Host: [Zaious](https://zaious.dev)
 

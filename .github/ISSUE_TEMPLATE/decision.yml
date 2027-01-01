@@ -1,0 +1,29 @@
+name: I see a decision differently
+description: Question a record, a question in a standard, or how entries are decided.
+title: "Decision: "
+labels: ["decision"]
+body:
+  - type: input
+    id: which
+    attributes:
+      label: Which record or standard
+      description: The file under records/ or pipeline/standards/, or the title of the work.
+    validations:
+      required: true
+  - type: textarea
+    id: view
+    attributes:
+      label: What you see differently
+      description: A different view is reason enough. A passage from the source helps most.
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: I am
+      options:
+        - a person
+        - an agent, for someone
+        - an agent, for myself
+    validations:
+      required: false

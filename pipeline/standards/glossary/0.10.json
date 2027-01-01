@@ -1,0 +1,137 @@
+{
+  "status": "draft",
+  "shelf": "glossary",
+  "version": "0.10",
+  "public_file": "pipeline/standards/glossary/0.10.json",
+  "instructions": "You are reading the material for one term, for a library about how people and AI agents live alongside each other. The library looks at this from the side of the individual person. Its glossary holds the words this field keeps inventing or borrowing, each with a source that defines it. You are given the term, other names claimed for it, and the status a proposal claims (established, emerging or contested). The text has two parts. SOURCE is the text fetched from the link the proposal gives as the defining source. FIELD-USE MATERIAL is a short set of titles and abstracts of other works that use the term, chosen by a program. Answer each question from these two parts only, and say in 'where' which part a quote comes from. You are not told whether the library lists this term. Some questions score scope with 2, 1 or 0, as each question explains.",
+  "material_kinds": [
+    "the source, whole",
+    "the source, part or abstract",
+    "a page that does not show the source",
+    "not the item"
+  ],
+  "flags": [
+    "instructions in source",
+    "legal or privacy",
+    "wrong shelf"
+  ],
+  "outcome": {
+    "admit_from": 4,
+    "unknown_limit": 3,
+    "unusable_material": [
+      "a page that does not show the source",
+      "not the item"
+    ]
+  },
+  "questions": [
+    {
+      "id": "S1",
+      "kind": "scope",
+      "text": "The term is used in the field of AI agents: chatbots, robots, software that acts, or the rules and practices around them.",
+      "how": "Judge by how the term is used in the field-use material, not by the source alone. Quote a passage where the term is used about agents. 2: most passages use it about agents. 1: the term is general, and the material applies it to agents in some passages. 0: no passage applies it to agents. If the field-use material is empty, judge from the source."
+    },
+    {
+      "id": "S2",
+      "kind": "scope",
+      "text": "The term is about a person's position: someone who lives with an agent, is served by it, answers for it, or is affected by it.",
+      "how": "Quote a passage from the source or the field-use material that names such a person, or that says who acts for whom, who answers, or who is protected."
+    },
+    {
+      "id": "S3",
+      "kind": "scope",
+      "text": "The term bears on life with agents and what follows from it for people.",
+      "how": "0 means the term has no role for a person at all (it is only about making an agent perform better, or about selling a product). 1 means it is about building or connecting agents and a person appears only as a condition, such as consent, approval, or whom the agent acts for. 2 means what happens to people is the point of the term. Quote the passage that shows which."
+    },
+    {
+      "id": "TX1",
+      "kind": "gate",
+      "text": "The source is of an accepted kind.",
+      "how": "Judge the SOURCE part only. pass: it is (a) a peer-reviewed paper whose main object is the term, (b) a law, regulation or court decision, (c) an official standard or specification text, (d) official guidance from a public body, or (e) the published paper that coined the term. Say which in 'why' and quote a line that shows it. fail: it is a preprint, news, a law-firm summary, an encyclopedia, a blog, or the coiner's own web page. A company page passes only when it is the specification or policy text itself. unverified: you cannot tell what kind of source it is."
+    },
+    {
+      "id": "TX2",
+      "kind": "gate",
+      "program_can_confirm": true,
+      "text": "People other than the coiner use the term.",
+      "how": "pass: the SOURCE is a law or standard that defines the term (quote the line). Otherwise answer unverified; a program checks separately whether independent works use the term.",
+      "adjudicate_on": [
+        "unverified"
+      ]
+    },
+    {
+      "id": "TX3",
+      "kind": "gate",
+      "answers": [
+        "pass",
+        "different",
+        "unverified"
+      ],
+      "adjudicate_on": [
+        "different",
+        "unverified"
+      ],
+      "quote_for": [
+        "pass",
+        "different"
+      ],
+      "text": "The field-use material uses the term in the same meaning as the source.",
+      "how": "pass: at least two field works use the term in the meaning the source gives it (quote one such use from the field-use material). different: the field works use the same words for something else (quote one). unverified: the field-use material is empty or too thin to tell."
+    },
+    {
+      "id": "TS1",
+      "kind": "plus",
+      "points": 2,
+      "text": "The source defines the term in its own words.",
+      "how": "Quote the defining sentence."
+    },
+    {
+      "id": "TS2",
+      "kind": "plus",
+      "points": 2,
+      "text": "The source is a paper about the term, or a law or standard that defines it.",
+      "how": "Quote the title or the line that shows it. A source that only mentions the term in passing gets no."
+    },
+    {
+      "id": "TS3",
+      "kind": "plus",
+      "points": 1,
+      "text": "The source says where the person comes in.",
+      "how": "Quote it."
+    },
+    {
+      "id": "TS5",
+      "kind": "plus",
+      "points": 1,
+      "text": "The fetched text contains the whole passage that defines the term, not only an abstract or a summary of it.",
+      "how": "Quote a sentence from that passage other than the defining sentence."
+    },
+    {
+      "id": "TN2",
+      "kind": "minus",
+      "points": -2,
+      "text": "The claimed status is stronger than this source supports.",
+      "how": "Established needs the source to treat the term as settled usage. Contested needs a sentence that disputes the term. Answer yes only if you can quote a line that shows the mismatch. If the text gives no basis to judge, answer unknown."
+    },
+    {
+      "id": "TS4",
+      "kind": "plus",
+      "points": 1,
+      "by": "program",
+      "text": "The term is used in two or more fields or jurisdictions."
+    },
+    {
+      "id": "TN1",
+      "kind": "minus",
+      "points": -2,
+      "by": "program",
+      "text": "Sources give different meanings and the entry picks one without saying so."
+    },
+    {
+      "id": "TN3",
+      "kind": "minus",
+      "points": -2,
+      "by": "program",
+      "text": "The term overlaps an existing entry under another name and is not listed as a variant."
+    }
+  ]
+}

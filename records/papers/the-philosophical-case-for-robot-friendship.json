@@ -1,0 +1,53 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "the-philosophical-case-for-robot-friendship",
+  "citation": "Danaher, J. (2019). The Philosophical Case for Robot Friendship. Journal of Posthuman Studies, 3(1), 5-24. https://doi.org/10.5325/jpoststud.3.1.0005",
+  "link": "https://doi.org/10.5325/jpoststud.3.1.0005",
+  "result": "listed",
+  "decided_by": "Claude",
+  "decided_on": "2027-01-01",
+  "standard": "0.12",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": "pre-publication draft",
+    "extent": "Full text of the author's pre-publication draft, 24 pages.",
+    "got": null
+  },
+  "source_opened_by": [
+    "Claude",
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "PX1",
+    "PX2"
+  ],
+  "questions": [
+    {
+      "id": "PX2",
+      "held": "unverified",
+      "because": "The text calls itself a draft and does not say it is the accepted manuscript."
+    }
+  ],
+  "reason": "About whether a person can be friends with a robot. The journal's own page states double-anonymized review. Read in full in the author's draft, and the DOI record confirms publication.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [
+    {
+      "result": "wait",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.11",
+      "reason": "The subject fits and the journal states its review process. We have read a draft and not the published article.",
+      "waits_for": "The published article, or a repository record that says this file is the accepted manuscript."
+    }
+  ]
+}

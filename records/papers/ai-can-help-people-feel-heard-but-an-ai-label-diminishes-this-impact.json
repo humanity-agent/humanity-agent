@@ -1,0 +1,47 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "ai-can-help-people-feel-heard-but-an-ai-label-diminishes-this-impact",
+  "citation": "Yin, Y., Jia, N., & Wakslak, C. J. (2024). AI can help people feel heard, but an AI label diminishes this impact. Proceedings of the National Academy of Sciences, 121(14), e2319112121. https://doi.org/10.1073/pnas.2319112121",
+  "link": "https://doi.org/10.1073/pnas.2319112121",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Full text, 9 pages.",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "PX1",
+    "PX2",
+    "PX3",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "questions": [
+    {
+      "id": "PN1",
+      "held": "yes",
+      "because": "The abstract states an advantage in detecting emotions. The results show it for four emotions out of six."
+    }
+  ],
+  "reason": "Peer reviewed, read in full, and about how being answered by an AI feels to the person. One line in the abstract is wider than the result.",
+  "entry_limits": {
+    "must_not_repeat": "That AI is better at detecting emotions, unless it says four of six. That AI makes people feel more heard than people do, unless it says who those people were.",
+    "checked": "The entry does not mention emotion detection, and it says the human replies came from untrained people recruited online."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": []
+}

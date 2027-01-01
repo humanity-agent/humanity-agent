@@ -1,0 +1,35 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "living-with-a-robot-at-home-the-complexity-of-living-with-assistive-ro",
+  "citation": "Hung et al. (2026). Living with a robot at home: the complexity of living with assistive robots in everyday life. Frontiers in Dementia. https://doi.org/10.3389/frdem.2026.1843555",
+  "link": "https://doi.org/10.3389/frdem.2026.1843555",
+  "result": "not_listed",
+  "decided_by": "maintainer",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": null,
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1"
+  ],
+  "questions": [
+    {
+      "id": "S1",
+      "held": 1,
+      "because": "The standard does not count a robot that a person steers from a distance. In the Canadian study, family members controlled the robot. The robot in the United States study was shown in a demonstration."
+    }
+  ],
+  "reason": "The paper brings together two studies. In the first, families steered a telepresence robot from a distance. In the second, people gave their views after watching a demonstration of a delivery robot, and the authors say plainly that this shows expected use. This shelf is for life with agents that act by themselves, so we left it out. The decision is about the shelf and says nothing against the work.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": "A passage we missed about people living with a robot that acts by itself. A later study of such a robot in daily use would be read as a new proposal.",
+  "history": []
+}

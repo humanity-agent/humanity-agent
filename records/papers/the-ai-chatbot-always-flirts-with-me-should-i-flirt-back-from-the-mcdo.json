@@ -1,0 +1,47 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "the-ai-chatbot-always-flirts-with-me-should-i-flirt-back-from-the-mcdo",
+  "citation": "Lin, B. (2024). The AI Chatbot Always Flirts With Me, Should I Flirt Back: From the McDonaldization of Friendship to the Robotization of Love. Social Media + Society, 10(4), 20563051241296229. https://doi.org/10.1177/20563051241296229",
+  "link": "https://doi.org/10.1177/20563051241296229",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Full text, 13 pages.",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "PX1",
+    "PX2",
+    "PX3",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "questions": [
+    {
+      "id": "PN1",
+      "held": "yes",
+      "because": "The closing prediction is about humanity. The evidence is 71 posts from one forum group. 'I would say' marks it as the author's view and does not narrow who it covers."
+    }
+  ],
+  "reason": "Peer reviewed, read in full, and about what friendship and love become when a chatbot offers both. The closing prediction is much wider than the evidence.",
+  "entry_limits": {
+    "must_not_repeat": "That humanity will be transformed in this way, as a finding.",
+    "checked": "The entry says the paper proposes the term, and states that it rests on 71 posts from one forum group."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": []
+}

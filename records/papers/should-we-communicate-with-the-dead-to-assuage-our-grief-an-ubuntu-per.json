@@ -1,0 +1,36 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "should-we-communicate-with-the-dead-to-assuage-our-grief-an-ubuntu-per",
+  "citation": "Wright, C. (2024). Should we communicate with the dead to assuage our grief? An Ubuntu perspective on using griefbots. Data & Policy. https://doi.org/10.1017/dap.2024.61",
+  "link": "https://doi.org/10.1017/dap.2024.61",
+  "result": "listed",
+  "decided_by": "maintainer",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": "published version",
+    "extent": "Full text, published version, 10 pages.",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "PX1"
+  ],
+  "questions": [],
+  "reason": "In scope. Accepted by the journal on the strength of the conference's review; treated like the conference papers already listed.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": []
+}

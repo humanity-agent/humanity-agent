@@ -1,0 +1,36 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "chatbot-fictionalism-and-empathetic-ai-should-we-worry-about-ai-when-a",
+  "citation": "Friend, S., & Goffin, K. (2026). Chatbot-fictionalism and empathetic AI: Should we worry about AI when AI worries about us? Philosophical Psychology, 39(6), 2719-2742. https://doi.org/10.1080/09515089.2025.2525320",
+  "link": "https://doi.org/10.1080/09515089.2025.2525320",
+  "result": "listed",
+  "decided_by": "Claude",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Full text, 25 pages.",
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "PX1",
+    "PX2",
+    "PX3",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "questions": [],
+  "reason": "About companion bots and griefbots and the people who use them. Received and accepted dates and an anonymous referee are shown. Read in full, published version.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": []
+}

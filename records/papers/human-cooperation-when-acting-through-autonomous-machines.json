@@ -1,0 +1,47 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "human-cooperation-when-acting-through-autonomous-machines",
+  "citation": "de Melo, C. M., Marsella, S., & Gratch, J. (2019). Human Cooperation When Acting Through Autonomous Machines. Proceedings of the National Academy of Sciences, 116(9), 3482-3487. https://doi.org/10.1073/pnas.1817656116",
+  "link": "https://doi.org/10.1073/pnas.1817656116",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Full text, 6 pages.",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "PX1",
+    "PX2",
+    "PX3",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "questions": [
+    {
+      "id": "PN1",
+      "held": "yes",
+      "because": "The Discussion says more than experiment 3 shows across all rounds."
+    }
+  ],
+  "reason": "Peer reviewed, read in full, and about how people act when a machine acts for them. One sentence in the Discussion goes further than experiment 3 supports.",
+  "entry_limits": {
+    "must_not_repeat": "That the effect held in experiment 3, unless the overall result is given too.",
+    "checked": "The entry does not make this claim."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": []
+}

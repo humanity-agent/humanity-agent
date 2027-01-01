@@ -1,0 +1,47 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "adverse-reactions-to-the-use-of-large-language-models-in-social-intera",
+  "citation": "Dvorak, F., Stumpf, R., Fehrler, S., & Fischbacher, U. (2025). Adverse reactions to the use of large language models in social interactions. PNAS Nexus, 4(4), pgaf112. https://doi.org/10.1093/pnasnexus/pgaf112",
+  "link": "https://doi.org/10.1093/pnasnexus/pgaf112",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Full text, 11 pages.",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "PX1",
+    "PX2",
+    "PX3",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "questions": [
+    {
+      "id": "PN1",
+      "held": "no",
+      "because": "The sentence is about decisions, and for decisions shown alone the results support it."
+    }
+  ],
+  "reason": "Peer reviewed, read in full, and about how people treat one another when an AI may be deciding for the other side.",
+  "entry_limits": {
+    "must_not_repeat": "That people cannot tell AI from human, unless it says this was for decisions shown without a written justification.",
+    "checked": "The entry makes no claim about detection."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": []
+}

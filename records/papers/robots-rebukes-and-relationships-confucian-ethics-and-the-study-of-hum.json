@@ -1,0 +1,58 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "robots-rebukes-and-relationships-confucian-ethics-and-the-study-of-hum",
+  "citation": "Elder, A. (2023). Robots, Rebukes, and Relationships: Confucian Ethics and the Study of Human-Robot Interactions. Res Philosophica, 100(1), 43-62. https://doi.org/10.11612/resphil.2261",
+  "link": "https://doi.org/10.11612/resphil.2261",
+  "result": "listed",
+  "decided_by": "Claude",
+  "decided_on": "2027-01-01",
+  "standard": "0.12",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": "author's manuscript",
+    "extent": "Full text of the author's manuscript, 28 pages.",
+    "got": null
+  },
+  "source_opened_by": [
+    "Claude",
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "PX1",
+    "PX2"
+  ],
+  "questions": [
+    {
+      "id": "PX1",
+      "held": "pass",
+      "because": "The author thanks this journal's referee, which shows that the paper was reviewed."
+    },
+    {
+      "id": "PX2",
+      "held": "unverified",
+      "because": "The manuscript was revised after review, but it does not say it is the accepted version."
+    }
+  ],
+  "reason": "About how people relate to robots, seen through Confucian ethics. The author thanks the journal's referee. Read in full in the author's manuscript, and the DOI record confirms publication.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": [
+    {
+      "result": "wait",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.11",
+      "reason": "The subject fits and the text shows that a referee read it. We hold the author's manuscript and cannot tell how far it differs from the published article.",
+      "waits_for": "The published article, or a repository record that says this file is the accepted manuscript."
+    }
+  ]
+}

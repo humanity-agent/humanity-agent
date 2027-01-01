@@ -1,0 +1,44 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "toward-an-affective-sense-of-life-artificial-intelligence-animacy-and",
+  "citation": "White, D., & Katsuno, H. (2021). Toward an Affective Sense of Life: Artificial Intelligence, Animacy, and Amusement at a Robot Pet Memorial Service in Japan. Cultural Anthropology, 36(2), 222-251. https://doi.org/10.14506/ca36.2.03",
+  "link": "https://doi.org/10.14506/ca36.2.03",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Full text, 30 pages.",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "PX1",
+    "PX2",
+    "PX3",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "questions": [
+    {
+      "id": "PN1",
+      "held": "no",
+      "because": "The conclusion names its context, and the introduction says how narrow the scene is."
+    }
+  ],
+  "reason": "Peer reviewed, read in full, and about how people care for and say farewell to robot pets.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": []
+}

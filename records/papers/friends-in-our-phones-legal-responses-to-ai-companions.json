@@ -1,0 +1,39 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "friends-in-our-phones-legal-responses-to-ai-companions",
+  "citation": "Gavaghan, C., & King, M. (2026). Friends in our phones? Legal responses to AI companions. Information & Communications Technology Law, advance online publication. https://doi.org/10.1080/13600834.2026.2721014",
+  "link": "https://doi.org/10.1080/13600834.2026.2721014",
+  "result": "wait",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "something is missing",
+    "something is missing",
+    "something is missing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Full text, 12 pages.",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "PX1"
+  ],
+  "questions": [
+    {
+      "id": "PX1",
+      "held": "unverified",
+      "because": "The article does not show its review, and we could not open the journal's policy page."
+    }
+  ],
+  "reason": "The subject fits and the published version was read in full. The only thing missing is evidence of how the journal reviews its articles.",
+  "entry_limits": null,
+  "waits_for": "A sentence from the journal's own pages that says how its research articles are reviewed, or the article's received and accepted dates.",
+  "would_change": null,
+  "history": []
+}

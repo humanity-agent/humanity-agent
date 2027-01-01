@@ -1,0 +1,36 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "children-robot-friendship-moral-agency-and-aristotelian-virtue-develop",
+  "citation": "Constantinescu, M., Uszkai, R., Vică, C., & Voinea, C. (2022). Children-Robot Friendship, Moral Agency, and Aristotelian Virtue Development. Frontiers in Robotics and AI, 9, 818489. https://doi.org/10.3389/frobt.2022.818489",
+  "link": "https://doi.org/10.3389/frobt.2022.818489",
+  "result": "listed",
+  "decided_by": "Claude",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Full text, 11 pages.",
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "PX1",
+    "PX2",
+    "PX3",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "questions": [],
+  "reason": "About companion robots and children's moral development. Received and accepted dates, a handling editor and reviewers are named. Read in full, published version.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": []
+}

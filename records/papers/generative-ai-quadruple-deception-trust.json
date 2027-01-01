@@ -1,0 +1,36 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "generative-ai-quadruple-deception-trust",
+  "citation": "Simon, J. (2026). Generative AI, Quadruple Deception & Trust. Social Epistemology, 40(1), 101-115. https://doi.org/10.1080/02691728.2025.2491087",
+  "link": "https://doi.org/10.1080/02691728.2025.2491087",
+  "result": "listed",
+  "decided_by": "maintainer",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": "published version",
+    "extent": "Full text, published version, 16 pages.",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "S1",
+    "S2",
+    "S3",
+    "PX1"
+  ],
+  "questions": [],
+  "reason": "About what being misled by a chatbot does to a person's trust. The article shows received and accepted dates. Read in full, published version. We have not been able to open the journal's own page on how it reviews.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": []
+}

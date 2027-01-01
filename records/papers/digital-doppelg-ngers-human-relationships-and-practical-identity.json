@@ -1,0 +1,36 @@
+{
+  "format": "record/0.1",
+  "shelf": "papers",
+  "id": "digital-doppelg-ngers-human-relationships-and-practical-identity",
+  "citation": "Voinea, C., Porsdam Mann, S., Savulescu, J., & Earp, B. D. (2026). Digital Doppelgängers, Human Relationships, and Practical Identity. Bioethics, 40(5), 435-444. https://doi.org/10.1111/bioe.70026",
+  "link": "https://doi.org/10.1111/bioe.70026",
+  "result": "listed",
+  "decided_by": "Claude",
+  "decided_on": "2027-01-01",
+  "standard": "0.11",
+  "readings": [
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
+  ],
+  "source": {
+    "version": null,
+    "extent": "Full text, 10 pages.",
+    "got": null
+  },
+  "source_opened_by": [],
+  "rests_on": [
+    "PX1",
+    "PX2",
+    "PX3",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "questions": [],
+  "reason": "About conversational agents that imitate particular people and what relating to them does to a person's identity. Received, revised and accepted dates are shown. Read in full, published version.",
+  "entry_limits": null,
+  "waits_for": null,
+  "would_change": null,
+  "history": []
+}

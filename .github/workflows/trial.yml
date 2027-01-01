@@ -1,0 +1,39 @@
+name: trial
+
+# A trial of the first step for papers. It looks up the public record of one DOI
+# and writes what it found on the run's page. It changes nothing in the library.
+# The three readings and the decision happen outside GitHub for now.
+# See pipeline/README.md.
+on:
+  workflow_dispatch:
+    inputs:
+      doi:
+        description: "DOI of one paper, for example 10.1093/jopedu/qhad039"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  facts:
+    name: Public record of one paper
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Look up the public record
+        env:
+          DOI: ${{ inputs.doi }}
+        run: python pipeline/facts_paper.py --doi "$DOI" >> "$GITHUB_STEP_SUMMARY"
+      - name: Say where this run stops
+        run: |
+          {
+            echo ""
+            echo "**This trial stops here.** No source was read, no decision was made, and nothing in the library changed."
+          } >> "$GITHUB_STEP_SUMMARY"

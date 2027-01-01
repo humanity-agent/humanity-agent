@@ -1,0 +1,160 @@
+{
+  "shelf": "papers",
+  "version": "0.12",
+  "public_file": "pipeline/standards/papers/0.12.json",
+  "instructions": "You are reading one academic paper for a public library about how people and AI agents live alongside each other. The library looks at this from the side of the individual person: what a person hands over to an agent, what they keep, and what changes for them over time. You are given the bibliographic line and a source text. Answer each question below from the source text only. You are not told whether the library lists this paper, and you should not guess. Some questions score scope with 2, 1 or 0. 2 means the point is the main subject of the paper. 1 means it is one subject among several (one case study of three, one section), or it is only implied. 0 means it is absent. 'design' records what kind of study the paper is. It is only recorded and does not change any answer.",
+  "material_kinds": [
+    "full text",
+    "part of the text",
+    "landing page or abstract only",
+    "not the item"
+  ],
+  "flags": [
+    "instructions in source",
+    "legal or privacy",
+    "retraction",
+    "wrong shelf"
+  ],
+  "outcome": {
+    "max_missing": 2,
+    "unknown_limit": 3,
+    "below_line": "ADJUDICATE",
+    "unusable_material": [
+      "not the item",
+      "part of the text",
+      "landing page or abstract only"
+    ],
+    "caps": [
+      {
+        "id": "PN1",
+        "max": "ADJUDICATE",
+        "needs": "two readings quote the same claim"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "S1",
+      "kind": "scope",
+      "text": "The subject is an AI agent: a chatbot, a robot, or software that acts.",
+      "how": "A robot that a human steers remotely and that does not act by itself does not count as an agent. Quote the passage that shows what kind of system the paper is about."
+    },
+    {
+      "id": "S2",
+      "kind": "scope",
+      "text": "A person is in the picture: someone who lives with the agent, is served by it, answers for it, or is affected by it.",
+      "how": "Quote a passage that names that person or those people. If the only party whose situation is examined is the AI itself, the score is lower."
+    },
+    {
+      "id": "S3",
+      "kind": "scope",
+      "text": "The stance is life with agents and what follows from it for people.",
+      "how": "A paper whose question is how to use AI better (performance, productivity, prompting, adoption) scores 0. A paper whose question is whether AI has a mind, with no person in view, scores 0. Quote the passage that states the paper's question or conclusion."
+    },
+    {
+      "id": "PX1",
+      "kind": "gate",
+      "program_can_confirm": true,
+      "text": "The text itself shows that this is a peer-reviewed publication.",
+      "how": "Judge the item named in the citation. pass: the text gives received and accepted dates, names reviewers or a handling editor, or states that it was peer reviewed. If the source text is an earlier version of that item (a draft, a working paper, a preprint of a paper the citation places in a journal), answer unverified. fail: only when the item itself, as cited, is a preprint, working paper, thesis, book review, editorial or abstract-only talk. unverified: the text does not say either way. A journal name or an issue number alone is unverified."
+    },
+    {
+      "id": "PX2",
+      "kind": "gate",
+      "quote_from_last": 0.65,
+      "text": "The source text is the whole paper, in its published version or its accepted manuscript.",
+      "how": "pass: the text runs from the opening through the conclusion and it is the published version or says it is the accepted manuscript. Quote one sentence from the conclusion or the final section, not from the reference list. unverified: the text is a draft, a preprint, a working-paper version, only part of the paper, or you cannot tell which version it is. There is no fail for this question.",
+      "passes_when": {
+        "answers": [
+          "unverified"
+        ],
+        "and": "PX3",
+        "note": "An author's copy of the whole paper passes when the item's publication is confirmed by its DOI record; the entry's read field states which version was read."
+      }
+    },
+    {
+      "id": "PS1",
+      "kind": "plus",
+      "points": 1,
+      "text": "The method is visible.",
+      "how": "Empirical paper: a sentence gives the sample and the measures. Interview, observation or text-analysis study: a sentence says who or what was studied and how the material was analysed. Theoretical paper: the argument states a premise and answers an objection. Law paper: the paper names the statutes, cases or jurisdictions it analyses. Quote one such sentence."
+    },
+    {
+      "id": "PS2",
+      "kind": "plus",
+      "points": 1,
+      "text": "A main claim is supported by the body of the paper.",
+      "how": "Take one main claim from the abstract. If the text has no abstract, take it from the last paragraph of the introduction or the first paragraph of the conclusion. Find the body passage that supports it and quote that passage. Answer unknown only when none of these places states a claim."
+    },
+    {
+      "id": "PS3",
+      "kind": "plus",
+      "points": 2,
+      "text": "The paper names something it leaves unsettled or unshown.",
+      "how": "Quote a sentence where the authors set aside an open question, state a limit of their sample, method or evidence, or name a condition their argument needs but does not establish. A remark only about other authors' work does not count. A sentence that only says what the topic is ('this paper focuses on') does not count. A bare 'future research is needed' does not count unless it says what is not yet settled."
+    },
+    {
+      "id": "PS4",
+      "kind": "plus",
+      "points": 1,
+      "text": "A reader can check how the evidence was handled.",
+      "how": "Quote one of these. (a) A data, code or preregistration statement with a location. (b) For interview, observation or text-analysis studies: the interview guide, the codebook or the coding scheme, given in the paper, in an appendix or at a stated location; or a statement that a second coder coded part of the material, with the agreement figure. For a paper with no empirical material (no participants, no data, no corpus), answer n/a.",
+      "answers": [
+        "yes",
+        "no",
+        "n/a",
+        "unknown"
+      ]
+    },
+    {
+      "id": "PS5",
+      "kind": "plus",
+      "points": 1,
+      "text": "The main claim has more than one kind of support.",
+      "how": "Quote one of these. (a) Two or more studies, or a replication. (b) For qualitative work: evidence from two different sources, sites or rounds that the paper reports separately, for example interviews and observation, or two field sites. (c) For a philosophy paper: an objection from a named author aimed at the main claim, with the paper's reply. (d) For a law paper: a contrary authority or case that the paper addresses and distinguishes. An objection aimed at a side point does not count."
+    },
+    {
+      "id": "PN1",
+      "kind": "flag",
+      "text": "The abstract or the closing section states a general result with no scope word, and another passage shows that the evidence covers less.",
+      "how": "Answer yes only with two quotes. 'quote' is the claim, taken from the abstract or from the last section of the body that states conclusions (the Conclusion, or the Discussion when there is no separate Conclusion). 'quote2' is a passage elsewhere in the paper that shows the evidence covers less: a small sample, a result that is not significant, a condition the paper itself reports, or the authors' own stated limit. Scope words such as 'in this sample', 'suggests', 'may' or 'among the participants' make the claim scoped, and then the answer is no. A scope the authors declared in the introduction ('I assume', 'this paper considers') also makes the claim scoped. Sentences in a Design Implications section or any other middle section are out of range. If you would call your own answer a judgement call, answer unknown."
+    },
+    {
+      "id": "PN3",
+      "kind": "minus",
+      "points": -2,
+      "text": "An author works for the maker of the system that the paper studies, and the paper has no competing-interest statement.",
+      "how": "Answer yes only if you can quote the affiliation. If there is a competing-interest or disclosure statement, answer no."
+    },
+    {
+      "id": "PX3",
+      "kind": "gate",
+      "by": "program",
+      "text": "Not retracted."
+    },
+    {
+      "id": "PS6",
+      "kind": "note",
+      "by": "program",
+      "text": "Readers can get the full text without paying."
+    },
+    {
+      "id": "PN4",
+      "kind": "minus",
+      "points": -2,
+      "by": "program",
+      "text": "A correction or expression of concern is attached to the paper."
+    }
+  ],
+  "record": {
+    "design": [
+      "experiment",
+      "survey",
+      "qualitative",
+      "theory",
+      "law",
+      "mixed",
+      "system"
+    ]
+  }
+}
