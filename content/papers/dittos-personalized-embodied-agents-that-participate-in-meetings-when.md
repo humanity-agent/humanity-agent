@@ -10,5 +10,5 @@ read: "Full text, 28 pages."
 Studied "Dittos", agents that look and sound like an absent person and stand in for them in meetings, through focus groups (n = 24) and a simulated trial with ten groups (n = 39). They evoked presence and trust, but raised issues of etiquette, reputation and accountability.
 
 - **Peer-review evidence:** Proceedings of the ACM on Human-Computer Interaction, vol. 8, CSCW2; research article page in the ACM Digital Library.
-- **What it leaves open:** All participants came from one large technology company. No autonomous agent was tested: in the trial the absent colleague secretly drove the Ditto, with a researcher helping.
+- **What it leaves open:** All participants came from one large technology company. No autonomous agent was tested: in the trial the absent colleague secretly drove the Ditto, with a researcher helping. All six authors list a Microsoft affiliation, and the paper has no competing-interest statement.
 - **Why it fits the coexistence stance:** It is about being represented by an agent in front of colleagues.
