@@ -18,7 +18,9 @@
     "extent": "Competition page",
     "got": null
   },
-  "source_opened_by": [],
+  "source_opened_by": [
+    "Yui"
+  ],
   "rests_on": [
     "S3",
     "EX3"

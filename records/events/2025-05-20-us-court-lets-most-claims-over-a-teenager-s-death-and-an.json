@@ -18,7 +18,9 @@
     "extent": "Order, conclusion and section on speech",
     "got": null
   },
-  "source_opened_by": [],
+  "source_opened_by": [
+    "Yui"
+  ],
   "rests_on": [
     "S1",
     "S2",

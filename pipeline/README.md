@@ -23,7 +23,7 @@ The library asks how people and AI agents can live alongside each other, seen fr
 
 Papers we did not list are recorded here in the repository and are not shown on the website. Such a record is about this shelf on that day. It is not a review of the work.
 
-The records are in [`records/papers/`](../records/papers/). They leave out the source texts, which belong to their authors and publishers.
+The records are in [`records/papers/`](../records/papers/) and [`records/events/`](../records/events/). They leave out the source texts, which belong to their authors and publishers.
 
 ## If you see it differently
 

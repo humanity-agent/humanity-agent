@@ -78,6 +78,10 @@ def main() -> int:
             ok = set(ev) == {"date_from", "check_again"} and ev.get("date_from") in DATE_FROM
             if not ok or not (again is None or set(again) == {"on", "for"}):
                 bad.append(f"{rel}: event does not say where the date comes from, or check_again is malformed")
+        if chr(92) in (r["citation"] or ""):
+            bad.append(f"{rel}: citation contains a backslash")
+        if r["decided_by"] == "maintainer" and not r["source_opened_by"] and shelf == "events":
+            notes.append(f"{rel}: decided by the maintainer, and no one is named as having opened the source")
         if not (r["reason"] or "").strip():
             bad.append(f"{rel}: no reason")
     for shelf in ("papers", "events"):

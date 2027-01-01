@@ -15,7 +15,7 @@
   ],
   "source": {
     "version": null,
-    "extent": "METI announcement, our saved copy",
+    "extent": "METI announcement, English page; METI announcement, Japanese page",
     "got": null
   },
   "source_opened_by": [
@@ -51,7 +51,7 @@
   "would_change": null,
   "history": [],
   "event": {
-    "date_from": "the record",
+    "date_from": "the actor's announcement",
     "check_again": null
   }
 }

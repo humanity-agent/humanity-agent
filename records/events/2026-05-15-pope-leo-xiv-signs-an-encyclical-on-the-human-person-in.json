@@ -18,7 +18,9 @@
     "extent": "Passage on artificial imitation of human communication, and closing date",
     "got": null
   },
-  "source_opened_by": [],
+  "source_opened_by": [
+    "Yui"
+  ],
   "rests_on": [
     "S2",
     "S3",

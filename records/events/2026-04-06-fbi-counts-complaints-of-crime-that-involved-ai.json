@@ -18,7 +18,9 @@
     "extent": "Report, tables and section on AI in cybercrime",
     "got": null
   },
-  "source_opened_by": [],
+  "source_opened_by": [
+    "Yui"
+  ],
   "rests_on": [
     "S2",
     "EX3"
