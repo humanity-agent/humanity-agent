@@ -9,13 +9,13 @@
   "decided_on": "2027-01-01",
   "standard": "0.13",
   "readings": [
-    "suggests not listing",
-    "suggests not listing",
-    "suggests not listing"
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
   ],
   "source": {
     "version": null,
-    "extent": "Using a functional ontology of reputation to interoperate different agent reputation models, Journal of the Brazilian Computer Society 11(2), 2005, full text; Journal of the Brazilian Computer Society, Submissions page",
+    "extent": "Using a functional ontology of reputation to interoperate different agent reputation models, Journal of the Brazilian Computer Society 11(2), 2005, full text; Journal of the Brazilian Computer Society, Submissions page; Using Blockchain in a Reputation-Based Model for Grouping Agents in the Internet of Things, IEEE Transactions on Engineering Management, 2019, abstract; A specification of the Agent Reputation and Trust (ART) testbed, AAMAS 2005, title and index record only",
     "got": null
   },
   "source_opened_by": [
@@ -27,17 +27,27 @@
   ],
   "questions": [
     {
-      "id": "TX1",
-      "held": "pass",
-      "because": "The readers were right about the earlier source, a draft that does not define the term. The entry now cites an article on agent reputation in a peer-reviewed journal."
+      "id": "S2",
+      "held": "1",
+      "because": "The term is about how agents are judged. A person comes in as one who rates an agent or relies on the rating."
     },
     {
-      "id": "TN2",
+      "id": "S3",
+      "held": "1",
+      "because": "The source studies models of reputation. What they mean for people is a smaller part of it."
+    },
+    {
+      "id": "TX2",
+      "held": "pass",
+      "because": "A 2005 conference paper and a 2019 journal article by other authors use the term for software agents."
+    },
+    {
+      "id": "TS1",
       "held": "no",
-      "because": "The readers judged the old label, contested. The entry now says established, and the 2005 article already describes a large body of work on agent reputation."
+      "because": "The source defines reputation in general and says that studies of agent reputation each define their own concepts."
     }
   ],
-  "reason": "The three readings declined it because the source was a draft specification that does not define the term. We accept that and have replaced the source with a journal article on agent reputation. The entry says that definitions differ, and it keeps ERC-8004 as a present-day example.",
+  "reason": "A peer-reviewed article takes agent reputation as its subject and compares several models of it. It says each study defines its own concepts, so the entry says that definitions differ. ERC-8004 stays as a present-day example.",
   "entry_limits": {
     "must_not_repeat": "That ERC-8004 is a finished standard, or that researchers share one definition.",
     "checked": "On 2027-01-01 the entry calls ERC-8004 a draft and says that definitions differ."
@@ -52,28 +62,27 @@
       "standard": "0.10",
       "reason": "The draft specification sets out a shared registry of feedback about agents, which a person could use to judge an agent they do not know. The term is new, and the entry now calls it emerging.",
       "waits_for": null
+    },
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.13",
+      "reason": "The three readings declined it because the source was a draft specification that does not define the term. We accept that and have replaced the source with a journal article on agent reputation. The entry says that definitions differ, and it keeps ERC-8004 as a present-day example.",
+      "waits_for": null
     }
   ],
   "overturned": {
-    "outcome": true,
+    "outcome": false,
     "questions": [
       {
-        "id": "TX1",
+        "id": "TX2",
         "readers": [
-          "fail",
-          "fail",
-          "fail"
+          "unverified",
+          "unverified",
+          "unverified"
         ],
         "held": "pass"
-      },
-      {
-        "id": "TN2",
-        "readers": [
-          "yes",
-          "yes",
-          "yes"
-        ],
-        "held": "no"
       }
     ]
   },

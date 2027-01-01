@@ -7,11 +7,11 @@
   "result": "listed",
   "decided_by": "Yui",
   "decided_on": "2027-01-01",
-  "standard": "0.10",
+  "standard": "0.13",
   "readings": [
-    "needs a closer look",
-    "needs a closer look",
-    "needs a closer look"
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
   ],
   "source": {
     "version": null,
@@ -26,28 +26,32 @@
   ],
   "questions": [
     {
-      "id": "S2",
-      "held": "1",
-      "because": "The question is the standing of the AI. People come in through who answers for it."
-    },
-    {
-      "id": "TS1",
-      "held": "yes",
-      "because": "Two readers quoted the source's own account of what the term means."
+      "id": "TN2",
+      "held": "no",
+      "because": "The readers judged the old label, contested. The sentence they quoted disputes whether the law should grant such a status. No sentence disputes the word, so the entry now says established."
     }
   ],
-  "reason": "A peer-reviewed law article has the question as its subject. Whether an AI can hold rights and duties decides whom a person can hold to account.",
+  "reason": "A peer-reviewed law article has the question as its subject. Whether an AI can hold rights and duties decides whom a person can hold to account. The entry reports that many reject the idea.",
   "entry_limits": null,
   "waits_for": null,
   "would_change": null,
-  "history": [],
+  "history": [
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.10",
+      "reason": "A peer-reviewed law article has the question as its subject. Whether an AI can hold rights and duties decides whom a person can hold to account.",
+      "waits_for": null
+    }
+  ],
   "overturned": {
     "outcome": false,
     "questions": []
   },
   "term": {
     "title": "AI legal personhood",
-    "status": "contested",
+    "status": "established",
     "used_by_others": "found"
   }
 }

@@ -7,7 +7,7 @@
   "result": "listed",
   "decided_by": "Yui",
   "decided_on": "2027-01-01",
-  "standard": "0.10",
+  "standard": "0.13",
   "readings": [
     "suggests listing",
     "suggests listing",
@@ -15,29 +15,48 @@
   ],
   "source": {
     "version": null,
-    "extent": null,
+    "extent": "Four Responsibility Gaps with Artificial Intelligence, Philosophy & Technology, 2021, the passages on fatalism and deflationism",
     "got": null
   },
-  "source_opened_by": [],
+  "source_opened_by": [
+    "Yui"
+  ],
   "rests_on": [
     "S2",
     "S3",
-    "TX1",
-    "TX2"
+    "TX1"
   ],
-  "questions": [],
-  "reason": "The term asks who answers to a person when a machine acts and no one seems responsible. All three readings suggested listing it.",
-  "entry_limits": null,
+  "questions": [
+    {
+      "id": "TN2",
+      "held": "no",
+      "because": "The readers judged the old label, contested. The debate they quote is about whether the gap is new or a problem. Both sides use the word, so the entry now says established."
+    }
+  ],
+  "reason": "The term asks who answers to a person when a machine acts and no one seems responsible. All three readings suggested listing it. The term is in settled use, and the entry reports the disagreement about the gap itself.",
+  "entry_limits": {
+    "must_not_repeat": "That everyone accepts there is such a gap.",
+    "checked": "On 2027-01-01 the entry says that critics hold the gap is not new, or not a problem."
+  },
   "waits_for": null,
   "would_change": null,
-  "history": [],
+  "history": [
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.10",
+      "reason": "The term asks who answers to a person when a machine acts and no one seems responsible. All three readings suggested listing it.",
+      "waits_for": null
+    }
+  ],
   "overturned": {
     "outcome": false,
     "questions": []
   },
   "term": {
     "title": "Responsibility gap",
-    "status": "contested",
+    "status": "established",
     "used_by_others": "found"
   }
 }

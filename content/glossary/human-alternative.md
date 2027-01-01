@@ -3,7 +3,7 @@ title: "Human alternative"
 group: "Law and responsibility"
 groupOrder: 5
 order: 32
-status: "contested"
+status: "emerging"
 variants: "right to human decision; human fallback; right to a human"
 ---
 

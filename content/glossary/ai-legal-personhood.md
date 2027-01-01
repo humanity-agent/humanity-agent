@@ -3,7 +3,7 @@ title: "AI legal personhood"
 group: "Law and responsibility"
 groupOrder: 5
 order: 27
-status: "contested"
+status: "established"
 variants: "legal personality of AI; electronic person (an older European proposal)"
 ---
 

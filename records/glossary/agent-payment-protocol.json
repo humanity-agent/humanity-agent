@@ -9,13 +9,13 @@
   "decided_on": "2027-01-01",
   "standard": "0.13",
   "readings": [
-    "suggests not listing",
-    "suggests not listing",
+    "needs a closer look",
+    "needs a closer look",
     "needs a closer look"
   ],
   "source": {
     "version": null,
-    "extent": "AI Agents in Payments: Applications, Risks and Regulations, European Journal of Risk Regulation 17(3), 2026, full text; European Journal of Risk Regulation, Review process page",
+    "extent": "AI Agents in Payments: Applications, Risks and Regulations, European Journal of Risk Regulation 17(3), 2026, full text; European Journal of Risk Regulation, Review process page; Abstracts of A Formal Analysis of Agent Payment Protocols (arXiv, 2026) and Computational Jurisprudence (Future Internet, 2026)",
     "got": null
   },
   "source_opened_by": [
@@ -23,31 +23,32 @@
   ],
   "rests_on": [
     "S2",
-    "TX1"
+    "TX1",
+    "TX2"
   ],
   "questions": [
     {
-      "id": "S2",
-      "held": "2",
-      "because": "The term turns on what a person authorised and who answers for the payment."
-    },
-    {
-      "id": "TX1",
-      "held": "pass",
-      "because": "The entry now cites a peer-reviewed article about agentic payments, a name the entry lists. The specification stays as an example."
+      "id": "S3",
+      "held": "1",
+      "because": "The term names a kind of payment. The person comes in as the one who authorises it."
     },
     {
       "id": "TX2",
-      "held": "unverified",
-      "because": "One of the two works the program found is now the source. The other is a preprint."
+      "held": "pass",
+      "because": "The program found two works by other authors, one of them in a journal, and their abstracts use the term in this sense."
     },
     {
-      "id": "TN2",
-      "held": "no",
-      "because": "The entry claims only that the term is emerging."
+      "id": "TS1",
+      "held": "yes",
+      "because": "The readers judged the older title, Agent payment protocol. The entry is now called Agentic payments, and the source defines that term in one sentence, which the readers quoted."
+    },
+    {
+      "id": "TS2",
+      "held": "yes",
+      "because": "The article is about agentic payments, which is now the entry's title."
     }
   ],
-  "reason": "Two of three readings declined it because the source was one protocol's specification. We replaced it with a peer-reviewed article that defines agentic payments and describes the protocols for them. Use by others has to be searched again, since that article is now the source.",
+  "reason": "A peer-reviewed article defines agentic payments and describes the protocols for them, and other authors use the term. The three readings asked for a closer look and were given the older title.",
   "entry_limits": {
     "must_not_repeat": "That AP2 is the general name for such protocols.",
     "checked": "On 2027-01-01 the entry calls AP2 one example."
@@ -62,11 +63,38 @@
       "standard": "0.10",
       "reason": "The source is the text of a specification for payments an agent makes for a user. It is one example of the kind of protocol the term names, and it turns on what the person authorised.",
       "waits_for": null
+    },
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.13",
+      "reason": "Two of three readings declined it because the source was one protocol's specification. We replaced it with a peer-reviewed article that defines agentic payments and describes the protocols for them. Use by others has to be searched again, since that article is now the source.",
+      "waits_for": null
     }
   ],
   "overturned": {
     "outcome": false,
-    "questions": []
+    "questions": [
+      {
+        "id": "TX2",
+        "readers": [
+          "unverified",
+          "unverified",
+          "unverified"
+        ],
+        "held": "pass"
+      },
+      {
+        "id": "TS1",
+        "readers": [
+          "no",
+          "no",
+          "no"
+        ],
+        "held": "yes"
+      }
+    ]
   },
   "term": {
     "title": "Agentic payments",

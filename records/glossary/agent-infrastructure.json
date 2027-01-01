@@ -7,7 +7,7 @@
   "result": "listed",
   "decided_by": "Yui",
   "decided_on": "2027-01-01",
-  "standard": "0.10",
+  "standard": "0.13",
   "readings": [
     "needs a closer look",
     "needs a closer look",
@@ -15,33 +15,64 @@
   ],
   "source": {
     "version": null,
-    "extent": null,
+    "extent": "https://arxiv.org/abs/2501.10114; https://jmlr.org/tmlr/papers/; https://arxiv.org/abs/2606.30970; https://doi.org/10.55092/blockchain20260005",
     "got": null
   },
-  "source_opened_by": [],
+  "source_opened_by": [
+    "Yui"
+  ],
   "rests_on": [
-    "S2",
-    "S3",
-    "TX1"
+    "TX1",
+    "TX2",
+    "S2"
   ],
   "questions": [
     {
+      "id": "S2",
+      "held": "1",
+      "because": "The source wants a human who can answer for each agent, but its main subject is the systems around agents."
+    },
+    {
+      "id": "S3",
+      "held": "1",
+      "because": "The term is about building systems for agents. What follows for people is a purpose of those systems and not the whole of the term."
+    },
+    {
       "id": "TX2",
-      "held": "unverified",
-      "because": "The program counted the source itself as an independent use. The other work it found means something else by the words."
+      "held": "pass",
+      "because": "The program found two works by other authors, and one of them is in a journal. Their abstracts use the term in a sense that fits the source."
     }
   ],
-  "reason": "The source names and describes the systems outside an agent that let an action be traced to a user or another responsible party. We have not yet found other authors using the term in this sense, so the entry calls it emerging and mentions the other sense.",
+  "reason": "The source is a peer-reviewed paper about the term and defines it in its own words. It describes systems outside an agent that let an action be traced to a user or another responsible party. Other authors now use the term in this sense. The use is recent and the same words also have another sense, so the entry stays emerging and mentions that sense.",
   "entry_limits": {
     "must_not_repeat": "That the term has one settled meaning.",
     "checked": "On 2027-01-01 the entry says that others use the same words for the software around a model."
   },
   "waits_for": null,
   "would_change": null,
-  "history": [],
+  "history": [
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.10",
+      "reason": "The source names and describes the systems outside an agent that let an action be traced to a user or another responsible party. We have not yet found other authors using the term in this sense, so the entry calls it emerging and mentions the other sense.",
+      "waits_for": null
+    }
+  ],
   "overturned": {
     "outcome": false,
-    "questions": []
+    "questions": [
+      {
+        "id": "TX2",
+        "readers": [
+          "unverified",
+          "unverified",
+          "unverified"
+        ],
+        "held": "pass"
+      }
+    ]
   },
   "term": {
     "title": "Agent infrastructure",

@@ -7,7 +7,7 @@
   "result": "listed",
   "decided_by": "Yui",
   "decided_on": "2027-01-01",
-  "standard": "0.12",
+  "standard": "0.13",
   "readings": [
     "suggests listing",
     "suggests listing",
@@ -28,17 +28,12 @@
   ],
   "questions": [
     {
-      "id": "TX1",
-      "held": "pass",
-      "because": "The paper is in peer-reviewed workshop proceedings, and the maintainer confirmed that such papers count. Its main subject is the right to human decision, a name the entry lists."
-    },
-    {
       "id": "TN2",
       "held": "no",
-      "because": "The entry is marked contested, and the paper reports substantial disagreement over the proposal."
+      "because": "The readers judged the old label, contested. The sentence they quoted disputes whether there should be such a right, and no source disputes the word. Several names are still in use side by side, so the entry now says emerging."
     }
   ],
-  "reason": "A peer-reviewed workshop paper has the right to human decision as its subject and treats opting out for a human alternative as one form of it. The paper reports substantial disagreement over the proposal, so the term is marked contested.",
+  "reason": "A peer-reviewed workshop paper has the right to human decision as its subject and treats opting out for a human alternative as one form of it. The entry reports the disagreement over whether there should be such a right.",
   "entry_limits": {
     "must_not_repeat": "That this is a right in force.",
     "checked": "On 2027-01-01 the entry reports the disagreement and the paper's finding that no law sets out an explicit procedure for the right."
@@ -61,6 +56,14 @@
       "standard": "0.12",
       "reason": "A peer-reviewed workshop paper has the right to human decision as its subject and treats opting out for a human alternative as one form of it. The government document the entry used before now stands beside it.",
       "waits_for": null
+    },
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.12",
+      "reason": "A peer-reviewed workshop paper has the right to human decision as its subject and treats opting out for a human alternative as one form of it. The paper reports substantial disagreement over the proposal, so the term is marked contested.",
+      "waits_for": null
     }
   ],
   "overturned": {
@@ -69,7 +72,7 @@
   },
   "term": {
     "title": "Human alternative",
-    "status": "contested",
+    "status": "emerging",
     "used_by_others": "found"
   }
 }

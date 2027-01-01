@@ -7,11 +7,11 @@
   "result": "listed",
   "decided_by": "Yui",
   "decided_on": "2027-01-01",
-  "standard": "0.10",
+  "standard": "0.13",
   "readings": [
-    "suggests listing",
     "needs a closer look",
-    "suggests listing"
+    "suggests listing",
+    "needs a closer look"
   ],
   "source": {
     "version": null,
@@ -28,23 +28,32 @@
     {
       "id": "TN2",
       "held": "no",
-      "because": "The main source does not dispute the term, but the second article in the entry argues that people and AI cannot live together."
+      "because": "Two readers were right that the source does not dispute the word, so the old label, contested, was too strong. The entry now says emerging, which they said the source supports."
     }
   ],
-  "reason": "This is close to the question the library asks. The entry shows that authors disagree about what living together would require.",
+  "reason": "This is close to the question the library asks. Authors disagree about what living together would require, and the entry reports that disagreement.",
   "entry_limits": null,
   "waits_for": null,
   "would_change": null,
-  "history": [],
+  "history": [
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.10",
+      "reason": "This is close to the question the library asks. The entry shows that authors disagree about what living together would require.",
+      "waits_for": null
+    }
+  ],
   "overturned": {
     "outcome": false,
     "questions": [
       {
         "id": "TN2",
         "readers": [
-          "unknown",
           "yes",
-          "unknown"
+          "unknown",
+          "yes"
         ],
         "held": "no"
       }
@@ -52,7 +61,7 @@
   },
   "term": {
     "title": "Human-AI coexistence",
-    "status": "contested",
+    "status": "emerging",
     "used_by_others": "found"
   }
 }

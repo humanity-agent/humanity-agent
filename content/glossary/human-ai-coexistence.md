@@ -3,7 +3,7 @@ title: "Human-AI coexistence"
 group: "Foundations"
 groupOrder: 1
 order: 6
-status: "contested"
+status: "emerging"
 variants: "human-AI symbiosis; living with AI"
 ---
 

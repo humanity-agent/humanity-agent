@@ -7,7 +7,7 @@
   "result": "listed",
   "decided_by": "Yui",
   "decided_on": "2027-01-01",
-  "standard": "0.10",
+  "standard": "0.13",
   "readings": [
     "suggests listing",
     "suggests listing",
@@ -15,35 +15,48 @@
   ],
   "source": {
     "version": null,
-    "extent": null,
+    "extent": "Meaningful Human Control over Autonomous Systems, Frontiers in Robotics and AI, 2018, the passages that state the principle and the problem with it",
     "got": null
   },
-  "source_opened_by": [],
+  "source_opened_by": [
+    "Yui"
+  ],
   "rests_on": [
     "S2",
     "S3",
-    "TX1",
-    "TX2"
+    "TX1"
   ],
   "questions": [
     {
       "id": "TN2",
       "held": "no",
-      "because": "The source sets out to give the principle a content because its meaning was unsettled."
+      "because": "The readers judged the old label, contested. The source reports wide agreement on the principle and a missing account of what it requires. No sentence disputes the word, so the entry now says established."
     }
   ],
-  "reason": "The principle asks that people stay in control of important decisions and answerable for them. All three readings suggested listing it.",
-  "entry_limits": null,
+  "reason": "The principle asks that people stay in control of important decisions and answerable for them. All three readings suggested listing it. The term is in settled use, and the entry says that what it requires is not settled.",
+  "entry_limits": {
+    "must_not_repeat": "That there is one agreed account of what the principle requires.",
+    "checked": "On 2027-01-01 the entry says the source found no detailed account of what the principle requires."
+  },
   "waits_for": null,
   "would_change": null,
-  "history": [],
+  "history": [
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.10",
+      "reason": "The principle asks that people stay in control of important decisions and answerable for them. All three readings suggested listing it.",
+      "waits_for": null
+    }
+  ],
   "overturned": {
     "outcome": false,
     "questions": []
   },
   "term": {
     "title": "Meaningful human control",
-    "status": "contested",
+    "status": "established",
     "used_by_others": "found"
   }
 }
