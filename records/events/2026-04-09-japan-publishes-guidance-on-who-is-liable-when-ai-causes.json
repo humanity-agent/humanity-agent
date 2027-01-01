@@ -3,53 +3,54 @@
   "shelf": "events",
   "id": "2026-04-09-japan-publishes-guidance-on-who-is-liable-when-ai-causes",
   "citation": "Japan's Ministry of Economy, Trade and Industry. Japan publishes guidance on who is liable when AI causes harm. 2026-04-09.",
-  "link": "https://www.meti.go.jp/english/press/2026/0409_002.html",
+  "link": "https://www.meti.go.jp/files/000001682.pdf",
   "result": "listed",
   "decided_by": "Yui",
   "decided_on": "2027-01-01",
-  "standard": "0.10",
+  "standard": "0.11",
   "readings": [
-    "needs a closer look",
-    "needs a closer look",
-    "needs a closer look"
+    "suggests listing",
+    "suggests listing",
+    "suggests listing"
   ],
   "source": {
-    "version": null,
-    "extent": "METI announcement, English page; METI announcement, Japanese page",
+    "version": "Version 1.0, provisional English translation",
+    "extent": "Cover, contents, chapter 1, section 2.2, the opening of chapter 4 and section 4.3, out of 105 pages. Sections 1.1 and 1.2 and most of section 4.3 were compared with the Japanese original. The announcement page was read for the date.",
     "got": null
   },
   "source_opened_by": [
     "Yui"
   ],
   "rests_on": [
+    "S1",
     "S2",
-    "S3"
+    "S3",
+    "EX3"
   ],
   "questions": [
     {
-      "id": "S1",
-      "held": "1",
-      "because": "AI in general, with agents in the appendix."
-    },
-    {
-      "id": "S2",
-      "held": "2",
-      "because": "It is about who is liable to people who are harmed."
-    },
-    {
-      "id": "EX3",
-      "held": "announcement",
-      "because": "The guidance is a separate document and was not opened."
+      "id": "ES4",
+      "held": "no",
+      "because": "The guidance says that it establishes no new rules and that the courts decide."
     }
   ],
-  "reason": "The ministry's own announcement states what the guidance covers, and the entry says no more than that. The guidance itself has not been read, and the entry says so.",
+  "reason": "The guidance itself has now been read in part, including its section on AI agents. It sets out how existing law may apply when AI causes harm, and one of its cases is a customer misled by an agent. All three new readings suggested listing it.",
   "entry_limits": {
-    "must_not_repeat": "Any conclusion of the guidance on who is liable.",
-    "checked": "On 2027-01-01 the entry keeps to the announcement."
+    "must_not_repeat": "That the guidance decides who is liable, makes new rules or binds the courts.",
+    "checked": "On 2027-01-01 the entry says that the guidance makes no new rules and that the courts have the final say."
   },
   "waits_for": null,
   "would_change": null,
-  "history": [],
+  "history": [
+    {
+      "result": "listed",
+      "decided_by": "Yui",
+      "decided_on": "2027-01-01",
+      "standard": "0.10",
+      "reason": "The ministry's own announcement states what the guidance covers, and the entry says no more than that. The guidance itself has not been read, and the entry says so.",
+      "waits_for": null
+    }
+  ],
   "event": {
     "date_from": "the actor's announcement",
     "check_again": null
