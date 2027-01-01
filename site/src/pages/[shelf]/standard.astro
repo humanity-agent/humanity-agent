@@ -1,0 +1,101 @@
+---
+import Base from "../../layouts/Base.astro";
+import { REPO, issueUrl } from "../../lib/site";
+import { standard, bold, byAnswer, named } from "../../lib/standard";
+
+export function getStaticPaths() {
+  return ["papers", "glossary", "events"].map(shelf => ({ params: { shelf } }));
+}
+const SHELVES = {
+  papers: { label: "Papers", many: "papers", one: "a paper", view: "58% 46%" },
+  glossary: { label: "Glossary", many: "terms", one: "a term", view: "32% 48%" },
+  events: { label: "Events", many: "events", one: "an event", view: "50% 62%" },
+};
+const shelf = Astro.params.shelf as keyof typeof SHELVES;
+const { label, many, one, view } = SHELVES[shelf];
+const s = standard(shelf);
+
+// the order a reader needs: does it belong, what must be true, then what weighs for and against
+const groups = [
+  { id: "belongs", name: "Does it belong here", kinds: /^Scope/ },
+  { id: "must-pass", name: "What must be true", kinds: /^Must pass/ },
+  { id: "for", name: "What adds points", kinds: /^Adds points/ },
+  { id: "against", name: "What counts against it", kinds: /^(Takes points away|Flag)/ },
+  { id: "noted", name: "Recorded only", kinds: /^Recorded only/ },
+].map(g => ({ ...g, list: s.questions.filter(q => g.kinds.test(q.kind)) })).filter(g => g.list.length);
+if (groups.flatMap(g => g.list).length !== s.questions.length) throw new Error(`${s.file}: a question has a kind this page does not know`);
+
+const weight = (kind: string) => {
+  const n = kind.match(/[+-]\d+$/)?.[0];
+  return n ? `${n} ${/^[+-]1$/.test(n) ? "point" : "points"}` : kind === "Flag" ? "no points, can lead to a closer look" : "";
+};
+const meta = (q: (typeof s.questions)[number]) =>
+  q.by === "a program that does not check it yet"
+    ? `worth ${weight(q.kind)} when checked, not checked yet, so it changes nothing today`
+    : [weight(q.kind), q.by === "a program" ? "looked up by a program" : "", `answers: ${q.answers}`].filter(Boolean).join(", ");
+---
+<Base title={`How ${many} are chosen`} path={`/${shelf}/standard/`} view={view} description={`The questions we use to decide whether ${one} is listed on humanity-agent.org: what must be true, what adds points, and how the answers are weighed.`}>
+  <div class="shelf">
+    <aside class="rail">
+      <a class="back" href={`/${shelf}/`}>{label}</a>
+      <h1 class="chosen">How {many} are chosen</h1>
+      <p class="lede">These are the questions we use to decide whether {one} is listed. Under most of them is the instruction our AI readings follow. This is version {s.version} of the standard{s.draft ? ", which is a draft and may still change" : ""}. Many decisions on file were made under an earlier version, and each record names the version it used.</p>
+      <nav class="index" aria-label="Parts of the standard">
+        <a href="#who"><span>Who reads, who decides</span></a>
+        {groups.map(g => <a href={`#${g.id}`}><span>{g.name}</span><small>{g.list.length}</small></a>)}
+        <a href="#suggestion"><span>How the answers are weighed</span></a>
+        <a href="#told"><span>What each AI reading is told</span></a>
+      </nav>
+      <nav class="index" aria-label="The other standards">
+        {Object.entries(SHELVES).filter(([k]) => k !== shelf).map(([k, v]) => <a href={`/${k}/standard/`}><span>How {v.many} are chosen</span></a>)}
+      </nav>
+    </aside>
+    <div>
+      <section class="group" id="who" aria-label="Who reads, who decides">
+        <h2>Who reads, who decides</h2>
+        <div class="entry">
+          <p class="how">Three separate AI readings answer most of these questions from the material they are given, and a program looks up some others. Someone then decides and signs. At present that is the person who keeps this library, or one of two AI agents. Each decision is recorded in the repository with its reason, including decisions not to list something. If you see one differently, <a href={issueUrl}>open an issue</a>. <a href={`${REPO}/blob/main/pipeline/README.md`}>How an entry gets in, and the records</a></p>
+        </div>
+      </section>
+      {groups.map(g => (
+        <section class="group" id={g.id} aria-label={g.name}>
+          <h2>{g.name}</h2>
+          {g.list.map(q => (
+            <article class="entry" id={q.id}>
+              <h3>{q.text}</h3>
+              <p class="meta"><b>{q.id}</b>  {meta(q)}</p>
+              {q.how.map(h => <div class="how">{byAnswer(h).map(l => <p set:html={named(l)} />)}</div>)}
+            </article>
+          ))}
+        </section>
+      ))}
+      <section class="group" id="suggestion" aria-label="How the answers are weighed">
+        <h2>How the answers are weighed</h2>
+        <div class="entry">
+          <p class="how">{s.order}</p>
+          <ul class="rules">{s.rules.map(r => <li set:html={bold(r)} />)}</ul>
+          <p class="how">{s.after}</p>
+        </div>
+      </section>
+      <section class="group" id="told" aria-label="What each AI reading is told">
+        <h2>What each AI reading is told</h2>
+        <div class="entry">
+          <p class="how">{s.told}</p>
+          <p class="how"><a href={`${REPO}/blob/main/${s.file}`}>This standard as a file, beside the earlier versions</a></p>
+        </div>
+      </section>
+    </div>
+  </div>
+</Base>
+
+<style>
+.rail .chosen{margin-top:22px}
+.entry h3{text-wrap:pretty}
+.how{margin-top:12px;font-size:17px;line-height:1.55;color:var(--dim);text-wrap:pretty;overflow-wrap:anywhere}
+.how a{color:var(--ink)}
+.how p+p{margin-top:6px}
+.how :global(b){font-weight:500;color:var(--ink)}
+.rules{list-style:none;margin-top:16px;display:grid;gap:14px}
+.rules li{font-size:17px;line-height:1.55;color:var(--dim)}
+.rules :global(b){font-weight:500;color:var(--ink)}
+</style>

@@ -17,7 +17,7 @@ const ld = { "@type": "DefinedTermSet", name: "Glossary of terms about people an
       <nav class="index" aria-label="Groups">
         {groups.map(g => <a href={`#${anchor(g)}`}><span>{g}</span><small>{all.filter(e => e.data.group === g).length}</small></a>)}
       </nav>
-      <p class="change">Each term is one file. Use "Edit" beside a term to correct it, <a href={newUrl("glossary")}>add a term</a>, or <a href={issueUrl}>tell us what is wrong</a>. Whether a term is established, emerging or contested is our reading of the sources. Contested means that a source we cite disputes the word itself.</p>
+      <p class="change">Each term is one file. Use "Edit" beside a term to correct it, <a href={newUrl("glossary")}>add a term</a>, or <a href={issueUrl}>tell us what is wrong</a>. Whether a term is established, emerging or contested is our reading of the sources. Contested means that a source we cite disputes the word itself. <a href="/glossary/standard/">How terms are chosen</a>.</p>
     </aside>
     <div>
       {groups.map(g => (

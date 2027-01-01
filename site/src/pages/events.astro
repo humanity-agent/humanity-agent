@@ -17,7 +17,7 @@ const ld = { "@type": "CollectionPage", name: "Laws, rulings and standards on pe
       <nav class="index" aria-label="Years">
         {years.map(y => <a href={`#y${y}`}><span>{y}</span><small>{all.filter(e => e.data.date.startsWith(y)).length}</small></a>)}
       </nav>
-      <p class="change">Law makes up more than half of this list, because governments and courts keep records that are easy to check. Recent years were searched more closely than early ones. <a href={newUrl("events")}>Add an event</a> or <a href={issueUrl}>tell us what is missing</a>.</p>
+      <p class="change">Law makes up more than half of this list, because governments and courts keep records that are easy to check. Recent years were searched more closely than early ones. <a href="/events/standard/">How events are chosen</a>. <a href={newUrl("events")}>Add an event</a> or <a href={issueUrl}>tell us what is missing</a>.</p>
     </aside>
     <div>
       {years.map(y => (

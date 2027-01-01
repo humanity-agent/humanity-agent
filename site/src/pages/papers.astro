@@ -17,7 +17,7 @@ const ld = { "@type": "CollectionPage", name: "Papers on living and working with
       <nav class="index" aria-label="Fields">
         {fields.map(f => <a href={`#${anchor(f)}`}><span>{f}</span><small>{all.filter(e => e.data.field === f).length}</small></a>)}
       </nav>
-      <p class="change">This shelf is short on purpose. A paper is listed only after its full text has been read against one question: is a person still in the picture, living with the agent and not only using it? More are being read. <a href={newUrl("papers")}>Propose a paper</a> or <a href={issueUrl}>dispute an entry</a>.</p>
+      <p class="change">This shelf is short on purpose. A paper is listed only after its full text has been read against one question: is a person still in the picture, living with the agent and not only using it? More are being read. <a href="/papers/standard/">How papers are chosen</a>. <a href={newUrl("papers")}>Propose a paper</a> or <a href={issueUrl}>dispute an entry</a>.</p>
     </aside>
     <div>
       {fields.map(f => (
