@@ -166,6 +166,7 @@ button[disabled]{opacity:.6;cursor:default}
 .reel{position:absolute;z-index:0;border:0;cursor:pointer;border-radius:2px;display:block;transition:transform .25s cubic-bezier(.16,1,.3,1),filter .25s ease;transform-origin:50% 100%}
 .reel img{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom}
 .reel span{position:absolute;left:50%;bottom:100%;transform:translateX(-50%);margin-bottom:8px;white-space:nowrap;font-family:var(--mono);font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink)}
+@media (max-width:520px){.reel span{left:auto;right:0;transform:none}}
 .reel:hover{transform:scale(1.04);filter:brightness(1.15)}
 .reel:focus-visible{outline:1px solid var(--gold);outline-offset:4px}
 .film{width:min(1120px,calc(100vw - 32px));max-width:none;max-height:none;margin:auto;padding:0;border:0;background:none;color:var(--ink);overflow:visible}
@@ -218,8 +219,8 @@ header{position:relative;z-index:3;align-self:start}
 .dock{grid-area:1/1/2/2}
 .dock .side{position:static;gap:16px}
 .clockbox{display:grid;gap:10px}
-.since{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--dim)}
-.since i{width:5px;height:5px;background:var(--gold)}
+.since{display:flex;align-items:flex-start;gap:8px;text-wrap:balance;font-family:var(--mono);font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--dim)}
+.since i{flex:none;width:5px;height:5px;margin-top:4px;background:var(--gold)}
 .clock{gap:clamp(12px,1.5vw,22px)}
 .unit b{font-size:clamp(22px,2.1vw,32px)}
 form{padding-top:14px}
@@ -400,7 +401,7 @@ input[type=email],.row button{height:40px}
   <div></div>
     <div class="side">
       <div class="clockbox">
-      <p class="since"><i aria-hidden="true"></i>Since 2027</p>
+      <p class="since"><i aria-hidden="true"></i><span>Since 2027, officially the age of the human-AI society.</span></p>
       <div class="clock" id="clock" role="timer" aria-label="Time since the site opened">
         <div class="unit"><b id="d">--</b><small>days</small></div>
         <div class="unit"><b id="h">--</b><small>hours</small></div>
