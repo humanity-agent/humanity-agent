@@ -1,0 +1,59 @@
+{
+  "format": "record/0.1",
+  "shelf": "glossary",
+  "id": "reverse-alignment-problem",
+  "citation": "Reverse alignment problem.",
+  "link": "https://doi.org/10.1007/s00146-026-03043-4",
+  "result": "listed",
+  "decided_by": "Yui",
+  "decided_on": "2027-01-02",
+  "standard": "0.13",
+  "readings": [
+    "needs a closer look",
+    "needs a closer look",
+    "needs a closer look"
+  ],
+  "source": {
+    "version": null,
+    "extent": "https://doi.org/10.1007/s00146-026-03043-4; https://doi.org/10.1007/s44206-026-00299-7",
+    "got": null
+  },
+  "source_opened_by": [
+    "Yui"
+  ],
+  "rests_on": [
+    "TX1",
+    "TS1",
+    "S2",
+    "S3"
+  ],
+  "questions": [
+    {
+      "id": "TX2",
+      "held": "unverified",
+      "because": "We found one work by another author. It uses the shorter name in a sense that fits, and it does not cite the source."
+    },
+    {
+      "id": "TX3",
+      "held": "unverified",
+      "because": "The one work we found uses the words in a fitting sense. The question asks for two."
+    }
+  ],
+  "reason": "The source is a peer-reviewed paper about the term and defines it in its own words. What happens to people is the point of the term. One other author uses the shorter name in a sense that fits, and we have not found a second, so the entry calls the term emerging. A coalition uses the shorter name for something else, and the entry says so and links to that event.",
+  "entry_limits": {
+    "must_not_repeat": "That the term is in settled use, that either paper measured the effect, or that the coalition was formed in 2026.",
+    "checked": "On 2027-01-02 the entry is marked emerging, says that both papers argue from theory, and dates the coalition's use of the words without dating its founding."
+  },
+  "waits_for": null,
+  "would_change": null,
+  "history": [],
+  "overturned": {
+    "outcome": false,
+    "questions": []
+  },
+  "term": {
+    "title": "Reverse alignment problem",
+    "status": "emerging",
+    "used_by_others": "one work only"
+  }
+}
